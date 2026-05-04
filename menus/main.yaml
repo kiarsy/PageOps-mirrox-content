@@ -1,13 +1,5 @@
-items:
-  - label: Home
-    to: /home
-  - label: Dashboard
-    to: /dashboard
-  - label: Services
-    to: /services
-  - label: Scratch
-    to: /scratch
-  - label: External
-    children:
-      - label: Anthropic
-        href: https://www.anthropic.com
+---
+{}
+---
+
+
