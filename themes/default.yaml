@@ -1,0 +1,5 @@
+# Theme tokens. Edit to change accent / radius / scaling globally.
+accent: indigo
+gray: slate
+radius: medium
+scaling: 100%

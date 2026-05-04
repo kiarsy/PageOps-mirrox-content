@@ -1,0 +1,2 @@
+# Global PageOps config (kept in git so each environment knows its own setup).
+defaultBranch: main

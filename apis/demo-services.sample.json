@@ -1,0 +1,5 @@
+{
+  "items": [
+    { "id": "svc-1", "name": "auth", "status": "ok", "version": "1.4.2" }
+  ]
+}

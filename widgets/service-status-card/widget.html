@@ -1,0 +1,19 @@
+---
+name: ServiceStatusCard
+props:
+  name: string!
+  status: string!
+  version: string
+---
+
+<Card pad="md">
+  <Stack gap="xs">
+    <Row justify="between">
+      <Heading size="sm">{{name}}</Heading>
+      <Badge tone="{{ status == 'ok' ? 'success' : (status == 'degraded' ? 'warn' : 'danger') }}">
+        {{status}}
+      </Badge>
+    </Row>
+    <Text tone="muted" size="xs">v{{version}}</Text>
+  </Stack>
+</Card>

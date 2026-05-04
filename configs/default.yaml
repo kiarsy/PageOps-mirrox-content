@@ -1,0 +1,6 @@
+# Non-secret shared configuration. Available in templates as `{{cfg.x}}`.
+roles:
+  - admin
+  - editor
+  - viewer
+api_base: https://api.example.com

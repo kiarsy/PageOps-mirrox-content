@@ -1,0 +1,28 @@
+name: demo-dashboard
+method: GET
+url: ""
+cache: none
+description: Static demo data for the operations dashboard.
+static:
+  metrics:
+    users: 1247
+    sessions: 89
+    apiCalls: 18432
+    errorRate: 0.42
+  servers:
+    - { id: 1, name: "web-01",      status: "ok",       region: "us-east", cpu: 12, memory: 38 }
+    - { id: 2, name: "web-02",      status: "ok",       region: "us-east", cpu: 21, memory: 45 }
+    - { id: 3, name: "db-primary",  status: "degraded", region: "us-east", cpu: 78, memory: 91 }
+    - { id: 4, name: "cache-01",    status: "ok",       region: "eu-west", cpu: 8,  memory: 22 }
+    - { id: 5, name: "queue-01",    status: "down",     region: "us-west", cpu: 0,  memory: 0  }
+  deployments:
+    - { id: "dep-1", service: "auth",    version: "v2.4.1", status: "success",     user: "alice@example.com" }
+    - { id: "dep-2", service: "billing", version: "v1.9.0", status: "success",     user: "bob@example.com" }
+    - { id: "dep-3", service: "search",  version: "v2.0.0", status: "rolled-back", user: "carol@example.com" }
+    - { id: "dep-4", service: "media",   version: "v1.0.0", status: "in-progress", user: "dave@example.com" }
+  activity:
+    - { kind: "login",  who: "alice@example.com", what: "signed in",                     at: 12 }
+    - { kind: "deploy", who: "bob@example.com",   what: "deployed billing v1.9.0",       at: 1820 }
+    - { kind: "alert",  who: "system",            what: "db-primary CPU > 75%",          at: 109 }
+    - { kind: "login",  who: "carol@example.com", what: "signed in from new device",     at: 3640 }
+    - { kind: "deploy", who: "dave@example.com",  what: "started deploy of media v1.0.0", at: 30 }

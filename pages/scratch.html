@@ -1,0 +1,38 @@
+---
+title: Scratch
+path: /scratch
+layout: document
+state:
+  count: 0
+on:
+  load: |
+    toast.info('Scratch page loaded');
+  inc: |
+    set({ count: state.count + 1 });
+---
+
+<Heading size="md">Scratch</Heading>
+
+<Text>A place to play with primitives.</Text>
+
+<Card pad="md">
+  <Stack gap="sm">
+    <Heading size="sm">Counter</Heading>
+    <Metric label="Clicks" value="{{state.count}}" />
+    <Row gap="sm">
+      <Button onClick="inc">+1</Button>
+      <Button variant="soft" onClick="set { count: 0 }">Reset</Button>
+    </Row>
+  </Stack>
+</Card>
+
+<Card pad="md">
+  <Stack gap="sm">
+    <Heading size="sm">Form example</Heading>
+    <Form onSubmit="async () => toast.success('Submitted: ' + form.email)">
+      <Field name="email" label="Email" type="email" required />
+      <Field name="role" label="Role" type="select" options="{{cfg.roles}}" />
+      <Button type="submit">Submit</Button>
+    </Form>
+  </Stack>
+</Card>
