@@ -77,20 +77,9 @@
                               "as": "action",
                               "children": [
                                 {
-                                  "type": "Row",
-                                  "deck": true,
-                                  "children": [
-                                    {
-                                      "type": "Col",
-                                      "lg": 12,
-                                      "children": [
-                                        {
-                                          "type": "Html",
-                                          "content": "{{ action.name+\"/\"+action.head_branch+\"</br>\"+action.display_title }}"
-                                        }
-                                      ]
-                                    }
-                                  ]
+                                  "type": "Html",
+                                  "content": "{{ action.name+\"/\"+action.head_branch+\"</br>\"+action.display_title }}",
+                                  "children": []
                                 }
                               ]
                             },
