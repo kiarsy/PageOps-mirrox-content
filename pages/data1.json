@@ -78,7 +78,7 @@
                               "children": [
                                 {
                                   "type": "Link",
-                                  "label": "{{ action.name + \" \" + action.head_branch }}",
+                                  "label": "{{ action.name + \"<br/> \" + action.head_branch }}",
                                   "href": "#",
                                   "tone": "primary"
                                 },
