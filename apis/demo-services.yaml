@@ -2,22 +2,2691 @@ name: demo-services
 method: GET
 description: Static demo services list — replace with a real URL when ready.
 static:
-  metrics:
-    users: Hi
-  items:
-    - id: svc-1
-      name: auth
-      status: ok
-      version: 1.4.2
-    - id: svc-2
-      name: billing
-      status: ok
-      version: 0.9.1
-    - id: svc-3
-      name: search
-      status: degraded
-      version: 2.0.0
-    - id: svc-4
-      name: media
-      status: down
-      version: 1.0.0
+  - name: CNema.Shared
+    html_url: https://github.com/eleos-cnema/CNema.Shared
+    updated_at: 2026-05-04T22:38:16Z
+    created_at: 2026-04-26T16:55:40Z
+    lastActions:
+      - name: Build and Publish NuGet Packages
+        head_branch: main
+        display_title: "fix(messagebus): rename {@Message}/{@Headers} to avoid Elastic
+          mappin…"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.Shared/actions/runs/25347385023
+        run_started_at: 2026-05-04T22:38:15Z
+        commit:
+          id: a9c8e87019944b738d415f857a62e49622ea2ee0
+          message: >-
+            fix(messagebus): rename {@Message}/{@Headers} to avoid Elastic
+            mapping clash (#17)
+
+
+            Elasticsearch dynamic mapping had auto-mapped Attributes.Message as
+
+            text from earlier logs. The new RetryableConsumer / EventPublisher
+
+            templates send a destructured object under the same key, which
+            Elastic
+
+            rejects with document_parsing_exception status 400 — silently
+            dropping
+
+            those specific log lines while the rest ship. Result: console shows
+            the
+
+            "Received by" / "Published" lines, Kibana doesn't.
+
+
+            - {@Message}  -> {@MessagePayload}
+
+            - {@Headers}  -> {@MessageHeaders}
+
+
+            Brand-new field paths get fresh dynamic mapping as objects; no
+            reindex
+
+            or template needed. The rendered console output is unchanged.
+
+
+            Bump CNema.Shared.MessageBus 1.0.3 -> 1.0.4. Per the Propagating
+
+            Shared Changes Downstream rule every service repo will get a chore
+            PR
+
+            to bump the package reference.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: main
+        display_title: "fix(messagebus): rename {@Message}/{@Headers} to avoid Elastic
+          mappin…"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.Shared/actions/runs/25347385019
+        run_started_at: 2026-05-04T22:38:15Z
+        commit:
+          id: a9c8e87019944b738d415f857a62e49622ea2ee0
+          message: >-
+            fix(messagebus): rename {@Message}/{@Headers} to avoid Elastic
+            mapping clash (#17)
+
+
+            Elasticsearch dynamic mapping had auto-mapped Attributes.Message as
+
+            text from earlier logs. The new RetryableConsumer / EventPublisher
+
+            templates send a destructured object under the same key, which
+            Elastic
+
+            rejects with document_parsing_exception status 400 — silently
+            dropping
+
+            those specific log lines while the rest ship. Result: console shows
+            the
+
+            "Received by" / "Published" lines, Kibana doesn't.
+
+
+            - {@Message}  -> {@MessagePayload}
+
+            - {@Headers}  -> {@MessageHeaders}
+
+
+            Brand-new field paths get fresh dynamic mapping as objects; no
+            reindex
+
+            or template needed. The rendered console output is unchanged.
+
+
+            Bump CNema.Shared.MessageBus 1.0.3 -> 1.0.4. Per the Propagating
+
+            Shared Changes Downstream rule every service repo will get a chore
+            PR
+
+            to bump the package reference.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: fix/messagebus-elastic-mapping-collision
+        display_title: "[Platform][fix][messagebus 1.0.4 — rename {@Message} to dodge
+          Elastic mapping clash]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.Shared/actions/runs/25347359449
+        run_started_at: 2026-05-04T22:37:35Z
+        commit:
+          id: a1dc7e3d604823e080d306df6bfb59ae7becee30
+          message: >-
+            fix(messagebus): rename {@Message}/{@Headers} to avoid Elastic
+            mapping clash
+
+
+            Elasticsearch dynamic mapping had auto-mapped Attributes.Message as
+
+            text from earlier logs. The new RetryableConsumer / EventPublisher
+
+            templates send a destructured object under the same key, which
+            Elastic
+
+            rejects with document_parsing_exception status 400 — silently
+            dropping
+
+            those specific log lines while the rest ship. Result: console shows
+            the
+
+            "Received by" / "Published" lines, Kibana doesn't.
+
+
+            - {@Message}  -> {@MessagePayload}
+
+            - {@Headers}  -> {@MessageHeaders}
+
+
+            Brand-new field paths get fresh dynamic mapping as objects; no
+            reindex
+
+            or template needed. The rendered console output is unchanged.
+
+
+            Bump CNema.Shared.MessageBus 1.0.3 -> 1.0.4. Per the Propagating
+
+            Shared Changes Downstream rule every service repo will get a chore
+            PR
+
+            to bump the package reference.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: main
+        display_title: Improve logs
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.Shared/actions/runs/25345768129
+        run_started_at: 2026-05-04T21:58:25Z
+        commit:
+          id: 3b5fb4a12e79119996f5af5de534af3343dc44d6
+          message: Improve logs
+      - name: Build and Publish NuGet Packages
+        head_branch: main
+        display_title: Improve logs
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.Shared/actions/runs/25345768127
+        run_started_at: 2026-05-04T21:58:25Z
+        commit:
+          id: 3b5fb4a12e79119996f5af5de534af3343dc44d6
+          message: Improve logs
+    openPullRequests: []
+  - name: CNema.IdentityService
+    html_url: https://github.com/eleos-cnema/CNema.IdentityService
+    updated_at: 2026-04-27T11:29:07Z
+    created_at: 2026-04-26T16:56:09Z
+    lastActions:
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.IdentityService/actions/runs/25347609773
+        run_started_at: 2026-05-04T22:44:17Z
+        commit:
+          id: 667f4f01099203f74a888bc3990a36d42218c867
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.IdentityService/actions/runs/25347470307
+        run_started_at: 2026-05-04T22:40:32Z
+        commit:
+          id: 13477df52cf3c19944aea54a2a914a2af3f3dca7
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension (#18)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.IdentityService/actions/runs/25265977858
+        run_started_at: 2026-05-03T00:48:46Z
+        commit:
+          id: 464442993abdc57de5635679cd17a4ff377c0c46
+          message: >-
+            [Staging][chore] switch to AddCnemaRabbitMq extension (#18)
+
+
+            * feat: admin User CRUD endpoints
+
+
+            New AdminController + IAdminUserService backing the Users page in
+            the
+
+            admin panel. All endpoints are AdminOnly:
+
+              GET    /api/admin/users?q=&role=&page=&pageSize=
+              GET    /api/admin/users/{id}
+              PUT    /api/admin/users/{id}                  (Name, Email, Username, Role, IsActive, EmailVerified)
+              DELETE /api/admin/users/{id}                  hard delete (refresh tokens cascade)
+              POST   /api/admin/users/{id}/reset-password   returns one-time temp password
+              GET    /api/admin/stats                       { total, active, locked, admins, recentSignups }
+
+            Search matches against email, username, and name with ILIKE.
+
+
+            Reset-password generates a 12-char base64url token, BCrypt-hashes
+            it,
+
+            and returns the plaintext to the admin so they can deliver it
+
+            out-of-band. The user is expected to change it on first login.
+
+
+            DI registration added in Program.cs alongside IUserService.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            * fix: move admin stats under users/ prefix for gateway routing
+
+
+            API gateway has /api/admin/{**rest} → catalog as a catch-all. To let
+            identity own all of /api/admin/users/* without conflict, the stats
+            endpoint moves from /api/admin/stats to /api/admin/users/stats so a
+            single gateway rule (/api/admin/users/{**rest} → identity) covers
+            everything.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            * chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq
+            extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            ---------
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.IdentityService/actions/runs/25265928210
+        run_started_at: 2026-05-03T00:46:05Z
+        commit:
+          id: 13477df52cf3c19944aea54a2a914a2af3f3dca7
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][feat][admin User CRUD endpoints] (#17)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.IdentityService/actions/runs/25255813205
+        run_started_at: 2026-05-02T15:55:20Z
+        commit:
+          id: 6d05268f5275fb19385788a5c779095369500e7b
+          message: >-
+            [Staging][feat][admin User CRUD endpoints] (#17)
+
+
+            * feat: admin User CRUD endpoints
+
+
+            New AdminController + IAdminUserService backing the Users page in
+            the
+
+            admin panel. All endpoints are AdminOnly:
+
+              GET    /api/admin/users?q=&role=&page=&pageSize=
+              GET    /api/admin/users/{id}
+              PUT    /api/admin/users/{id}                  (Name, Email, Username, Role, IsActive, EmailVerified)
+              DELETE /api/admin/users/{id}                  hard delete (refresh tokens cascade)
+              POST   /api/admin/users/{id}/reset-password   returns one-time temp password
+              GET    /api/admin/stats                       { total, active, locked, admins, recentSignups }
+
+            Search matches against email, username, and name with ILIKE.
+
+
+            Reset-password generates a 12-char base64url token, BCrypt-hashes
+            it,
+
+            and returns the plaintext to the admin so they can deliver it
+
+            out-of-band. The user is expected to change it on first login.
+
+
+            DI registration added in Program.cs alongside IUserService.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            * fix: move admin stats under users/ prefix for gateway routing
+
+
+            API gateway has /api/admin/{**rest} → catalog as a catch-all. To let
+            identity own all of /api/admin/users/* without conflict, the stats
+            endpoint moves from /api/admin/stats to /api/admin/users/stats so a
+            single gateway rule (/api/admin/users/{**rest} → identity) covers
+            everything.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            ---------
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:13Z
+        html_url: https://github.com/eleos-cnema/CNema.IdentityService/pull/20
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:40:29Z
+        html_url: https://github.com/eleos-cnema/CNema.IdentityService/pull/19
+        head: chore/use-cnema-rabbitmq-extension
+        base: staging
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:54:51Z
+        html_url: https://github.com/eleos-cnema/CNema.IdentityService/pull/11
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.ApiGateway
+    html_url: https://github.com/eleos-cnema/CNema.ApiGateway
+    updated_at: 2026-04-27T11:29:07Z
+    created_at: 2026-04-26T16:56:21Z
+    lastActions:
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "feat: route /api/admin/users/* to identity cluster (#15)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.ApiGateway/actions/runs/25255814175
+        run_started_at: 2026-05-02T15:55:23Z
+        commit:
+          id: b33611b0c5c86710e9dda614ef57bbdee47ecebc
+          message: >-
+            feat: route /api/admin/users/* to identity cluster (#15)
+
+
+            The catalog catch-all (/api/admin/{**rest}) was previously eating
+            identity
+
+            admin user endpoints. Adding a more specific rule before it sends
+
+            /api/admin/users/* (list, get, update, delete, reset-password,
+
+            users/stats) to the identity service while leaving every other admin
+
+            path on catalog.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: feature/admin-users-gateway-route
+        display_title: "[Staging][feat][route /api/admin/users/* to identity cluster]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.ApiGateway/actions/runs/25255727194
+        run_started_at: 2026-05-02T15:50:56Z
+        commit:
+          id: 726d6eb135193e8f766409b0672f71f269821753
+          message: >-
+            feat: route /api/admin/users/* to identity cluster
+
+
+            The catalog catch-all (/api/admin/{**rest}) was previously eating
+            identity
+
+            admin user endpoints. Adding a more specific rule before it sends
+
+            /api/admin/users/* (list, get, update, delete, reset-password,
+
+            users/stats) to the identity service while leaving every other admin
+
+            path on catalog.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "fix: raise YARP ActivityTimeout for notification cluster (SSE) (#14)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.ApiGateway/actions/runs/25214618438
+        run_started_at: 2026-05-01T12:41:09Z
+        commit:
+          id: 67dbe4270a0a33d7f670ce5e913d7017ab943955
+          message: >-
+            fix: raise YARP ActivityTimeout for notification cluster (SSE) (#14)
+
+
+            NotificationService now sends 25s heartbeats so the connection is
+
+            never truly idle, but defense-in-depth: bump the gateway's
+            per-cluster
+
+            HttpRequest.ActivityTimeout to 1 hour so a brief heartbeat hiccup
+
+            doesn't immediately translate to a 504. The 100s default is meant
+
+            for short request/response APIs and is wrong for SSE.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+      - name: CI
+        head_branch: fix/sse-heartbeat-and-empty-state-200s
+        display_title: "[Staging][fix][raise YARP ActivityTimeout for notification cluster]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.ApiGateway/actions/runs/25214593909
+        run_started_at: 2026-05-01T12:40:20Z
+        commit:
+          id: 79327e58f5c3583d7058356284742baaa98d21b5
+          message: >-
+            fix: raise YARP ActivityTimeout for notification cluster (SSE)
+
+
+            NotificationService now sends 25s heartbeats so the connection is
+
+            never truly idle, but defense-in-depth: bump the gateway's
+            per-cluster
+
+            HttpRequest.ActivityTimeout to 1 hour so a brief heartbeat hiccup
+
+            doesn't immediately translate to a 504. The 100s default is meant
+
+            for short request/response APIs and is wrong for SSE.
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: point appsettings defaults at platform.eleos.tools (#13)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.ApiGateway/actions/runs/25186517040
+        run_started_at: 2026-04-30T20:00:36Z
+        commit:
+          id: 588c100c840d1c3b6b3cb4392f1f760b76e6f3d1
+          message: |-
+            chore: point appsettings defaults at platform.eleos.tools (#13)
+
+            - Postgres host: postgress.staging.platform.eleos.tools (where applicable)
+            - RabbitMQ:     amqp://cnema:changeme@rabbitmq.platform.eleos.tools:5672
+            - Redis:        redis.platform.eleos.tools:6379
+            - OTLP:         http://otelco.platform.eleos.tools:4317
+            - Identity URL: http://identity.stage.cnema.eleos.tools
+
+            🤖 Generated with Claude Code
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+    openPullRequests:
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:54:29Z
+        html_url: https://github.com/eleos-cnema/CNema.ApiGateway/pull/9
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.CatalogService
+    html_url: https://github.com/eleos-cnema/CNema.CatalogService
+    updated_at: 2026-04-27T11:29:08Z
+    created_at: 2026-04-26T16:56:40Z
+    lastActions:
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.CatalogService/actions/runs/25347608880
+        run_started_at: 2026-05-04T22:44:15Z
+        commit:
+          id: 31e7e10fec5846ce42513784a91353e6b69d69e7
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: Fix Plex limit
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.CatalogService/actions/runs/25294646222
+        run_started_at: 2026-05-04T00:03:39Z
+        commit:
+          id: b0f12becabf4d5f852a4648b4ce4f3a886a66311
+          message: Fix Plex limit
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: Fix Plex limit
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.CatalogService/actions/runs/25294467634
+        run_started_at: 2026-05-03T23:55:17Z
+        commit:
+          id: 153685f71f7791db66e6d95b6691a65e528a3078
+          message: Fix Plex limit
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension (#30)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.CatalogService/actions/runs/25265976497
+        run_started_at: 2026-05-03T00:48:40Z
+        commit:
+          id: 19772cddfa9e78a7f550f79ffadc0835caaaea97
+          message: >-
+            [Staging][chore] switch to AddCnemaRabbitMq extension (#30)
+
+
+            * feat: public lookup-by-Guid catalog endpoint for service callers
+
+
+            DownloadService needs to fetch MediaItem metadata by Guid before
+
+            publishing TorrentSearchRequested. The only existing by-Guid route
+
+            is /api/admin/items/{id}, which is [AdminOnly] — service-to-service
+
+            HTTP without an admin JWT silently returns 401, the client falls
+            back
+
+            to null, and the saga ends up published with empty Title.
+
+
+            Add GET /api/catalog/items/by-id/{id:guid}. No auth gate — the same
+
+            row is already reachable via the public /items/{publicId} route, so
+
+            exposing it by Guid doesn't widen the data surface; it just removes
+
+            the need for service callers to resolve the publicId first.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            * chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq
+            extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            ---------
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.CatalogService/actions/runs/25265926472
+        run_started_at: 2026-05-03T00:45:59Z
+        commit:
+          id: 200d640b07597eef1cec9a7600585447c28d26be
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:12Z
+        html_url: https://github.com/eleos-cnema/CNema.CatalogService/pull/31
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:54:40Z
+        html_url: https://github.com/eleos-cnema/CNema.CatalogService/pull/11
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.SearchService
+    html_url: https://github.com/eleos-cnema/CNema.SearchService
+    updated_at: 2026-04-27T11:29:09Z
+    created_at: 2026-04-26T16:56:52Z
+    lastActions:
+      - name: CI
+        head_branch: staging
+        display_title: CI
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SearchService/actions/runs/25403073108
+        run_started_at: 2026-05-05T21:23:03Z
+        commit:
+          id: 8dbc89de2e201c5468d886fed2219d0dab745bc5
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+            (#22)
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: Publish Docker Image
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SearchService/actions/runs/25403059051
+        run_started_at: 2026-05-05T21:22:43Z
+        commit:
+          id: 8dbc89de2e201c5468d886fed2219d0dab745bc5
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+            (#22)
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.SearchService/actions/runs/25347613725
+        run_started_at: 2026-05-04T22:44:23Z
+        commit:
+          id: e2034f3b78cee14c3e83f91c7d6d03c8fb2d3e19
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq
+          extension (…"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SearchService/actions/runs/25265972386
+        run_started_at: 2026-05-03T00:48:24Z
+        commit:
+          id: 8dbc89de2e201c5468d886fed2219d0dab745bc5
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+            (#22)
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SearchService/actions/runs/25265933120
+        run_started_at: 2026-05-03T00:46:21Z
+        commit:
+          id: 3bf7b9abe74a60c07e2231d29a198f72df5e384a
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:19Z
+        html_url: https://github.com/eleos-cnema/CNema.SearchService/pull/23
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:55:09Z
+        html_url: https://github.com/eleos-cnema/CNema.SearchService/pull/11
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.SubscriptionService
+    html_url: https://github.com/eleos-cnema/CNema.SubscriptionService
+    updated_at: 2026-04-27T11:29:11Z
+    created_at: 2026-04-26T16:57:02Z
+    lastActions:
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.SubscriptionService/actions/runs/25347617613
+        run_started_at: 2026-05-04T22:44:30Z
+        commit:
+          id: 0ab0485b99a76bb82bcd4c2ece06db00abf9adbd
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SubscriptionService/actions/runs/25347486646
+        run_started_at: 2026-05-04T22:40:57Z
+        commit:
+          id: 6fead44e333856a8e36adba2972866f554c10229
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq
+          extension (…"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SubscriptionService/actions/runs/25265968061
+        run_started_at: 2026-05-03T00:48:09Z
+        commit:
+          id: a20a2159b5f57955845574fc1e20b02c2a2daacd
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+            (#20)
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SubscriptionService/actions/runs/25265937471
+        run_started_at: 2026-05-03T00:46:34Z
+        commit:
+          id: 6fead44e333856a8e36adba2972866f554c10229
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: 'fix: return 200 status="none" instead of 404 for
+          /api/subscriptions/m…'
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SubscriptionService/actions/runs/25214618257
+        run_started_at: 2026-05-01T12:41:09Z
+        commit:
+          id: c4f68159813c7f5e4dcf0786be916644d5f7bed4
+          message: >-
+            fix: return 200 status="none" instead of 404 for
+            /api/subscriptions/me (#19)
+
+
+            Free-tier users (and every newly-registered account) have no
+
+            subscription row, and that's the canonical state, not an error.
+
+            Switch GET /api/subscriptions/me to 200 with body { status: "none" }
+
+            when no row exists; existing subscriptions are unchanged.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:25Z
+        html_url: https://github.com/eleos-cnema/CNema.SubscriptionService/pull/22
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:40:53Z
+        html_url: https://github.com/eleos-cnema/CNema.SubscriptionService/pull/21
+        head: chore/use-cnema-rabbitmq-extension
+        base: staging
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:55:21Z
+        html_url: https://github.com/eleos-cnema/CNema.SubscriptionService/pull/11
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.TorrentService
+    html_url: https://github.com/eleos-cnema/CNema.TorrentService
+    updated_at: 2026-04-27T11:29:21Z
+    created_at: 2026-04-26T16:57:14Z
+    lastActions:
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: bump CNema.Shared.MessageBus to 1.0.4 (#21)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.TorrentService/actions/runs/25347863208
+        run_started_at: 2026-05-04T22:51:12Z
+        commit:
+          id: 225e95082a06d88144b4f5f67bbfb2d35ab9bb96
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4 (#21)
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.TorrentService/actions/runs/25347692204
+        run_started_at: 2026-05-04T22:46:29Z
+        commit:
+          id: d5eccbcb34a3dcb3ee19bdd854a1b5eba83a91fc
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: Fix Backgroundjob correlation
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.TorrentService/actions/runs/25347667293
+        run_started_at: 2026-05-04T22:45:48Z
+        commit:
+          id: 9cc31d8baa767e7915c4d69ca9754c3ca8f270ce
+          message: Fix Backgroundjob correlation
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: improve
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.TorrentService/actions/runs/25346177943
+        run_started_at: 2026-05-04T22:08:11Z
+        commit:
+          id: 8acf67108cb9b248b477522ed30ad14659398646
+          message: improve
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: improve
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.TorrentService/actions/runs/25343603054
+        run_started_at: 2026-05-04T21:07:36Z
+        commit:
+          id: 96c00194d7fbaec619a36dd098b69d2ff9e50bb6
+          message: improve
+    openPullRequests: []
+  - name: CNema.TranscodeService
+    html_url: https://github.com/eleos-cnema/CNema.TranscodeService
+    updated_at: 2026-04-27T11:29:21Z
+    created_at: 2026-04-26T16:57:25Z
+    lastActions:
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.TranscodeService/actions/runs/25347618808
+        run_started_at: 2026-05-04T22:44:32Z
+        commit:
+          id: 70202d86c54fb8cd34edda77959e3b8687eb53d8
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: add log
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.TranscodeService/actions/runs/25266513604
+        run_started_at: 2026-05-03T01:18:13Z
+        commit:
+          id: 00e67508e8c04123bd868d908ed8d5b18306312b
+          message: add log
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: add log
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.TranscodeService/actions/runs/25266480731
+        run_started_at: 2026-05-03T01:16:27Z
+        commit:
+          id: 66cbf150aa1fec91d369e16fa93c32f200994ae5
+          message: add log
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: add log
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.TranscodeService/actions/runs/25266434176
+        run_started_at: 2026-05-03T01:14:20Z
+        commit:
+          id: c989ff50fcd43c252b7a93b6a95d91f5d72a8a83
+          message: add log
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: add log
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.TranscodeService/actions/runs/25266384461
+        run_started_at: 2026-05-03T01:11:41Z
+        commit:
+          id: 566d7af8759597aca0d3d68687ae3bd9c37e142f
+          message: add log
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:29Z
+        html_url: https://github.com/eleos-cnema/CNema.TranscodeService/pull/11
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+  - name: CNema.StorageService
+    html_url: https://github.com/eleos-cnema/CNema.StorageService
+    updated_at: 2026-04-27T11:29:23Z
+    created_at: 2026-04-26T16:57:32Z
+    lastActions:
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.StorageService/actions/runs/25347614358
+        run_started_at: 2026-05-04T22:44:24Z
+        commit:
+          id: 7ba6f9fe5aa6d58e48f13f065cfb46b12de2e9d5
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.StorageService/actions/runs/25347479898
+        run_started_at: 2026-05-04T22:40:47Z
+        commit:
+          id: 30193dc3593db3c859ffb2b5928ba160b208ca0d
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension (#14)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.StorageService/actions/runs/25265971146
+        run_started_at: 2026-05-03T00:48:19Z
+        commit:
+          id: 5adc54915f9170256cc70998fe87fc406f43a1b6
+          message: >-
+            [Staging][chore] switch to AddCnemaRabbitMq extension (#14)
+
+
+            * chore: redeploy now that qbittorrent-downloads PVC is in the right
+            namespace
+
+
+            Earlier chore PR's deploy failed at scheduling because the
+
+            qbittorrent-downloads PVC lived in a different namespace than the
+
+            service pod. Operator has moved the PVC; this empty commit
+            retriggers
+
+            CI to re-run the deploy.
+
+
+            No code change.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            * chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq
+            extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            ---------
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.StorageService/actions/runs/25265934160
+        run_started_at: 2026-05-03T00:46:24Z
+        commit:
+          id: 30193dc3593db3c859ffb2b5928ba160b208ca0d
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: redeploy now that qbittorrent-downloads PVC is in the
+          right na…"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.StorageService/actions/runs/25259155232
+        run_started_at: 2026-05-02T18:45:53Z
+        commit:
+          id: 63ec9075daa2f8d6875c35144768cd428d2c0843
+          message: >-
+            chore: redeploy now that qbittorrent-downloads PVC is in the right
+            namespace (#13)
+
+
+            Earlier chore PR's deploy failed at scheduling because the
+
+            qbittorrent-downloads PVC lived in a different namespace than the
+
+            service pod. Operator has moved the PVC; this empty commit
+            retriggers
+
+            CI to re-run the deploy.
+
+
+            No code change.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:21Z
+        html_url: https://github.com/eleos-cnema/CNema.StorageService/pull/16
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:40:44Z
+        html_url: https://github.com/eleos-cnema/CNema.StorageService/pull/15
+        head: chore/use-cnema-rabbitmq-extension
+        base: staging
+  - name: CNema.DownloadService
+    html_url: https://github.com/eleos-cnema/CNema.DownloadService
+    updated_at: 2026-04-27T11:29:20Z
+    created_at: 2026-04-26T16:57:40Z
+    lastActions:
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: bump CNema.Shared.MessageBus to 1.0.4 (#28)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.DownloadService/actions/runs/25347855545
+        run_started_at: 2026-05-04T22:50:59Z
+        commit:
+          id: 6b2fceaa810d4b2b70d1e1b0fb37bce698ccf273
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4 (#28)
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.DownloadService/actions/runs/25347792784
+        run_started_at: 2026-05-04T22:49:16Z
+        commit:
+          id: ce76a4919112a965434247c756c905428bd6a2af
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: improve shared
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.DownloadService/actions/runs/25346034862
+        run_started_at: 2026-05-04T22:04:49Z
+        commit:
+          id: 6279e08cffbd68eaabc08883af87d8561048423d
+          message: improve shared
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: improve
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.DownloadService/actions/runs/25343607759
+        run_started_at: 2026-05-04T21:07:43Z
+        commit:
+          id: ef269935abd27c7d3436f6e729079ba4708e9d52
+          message: improve
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: improve
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.DownloadService/actions/runs/25342268885
+        run_started_at: 2026-05-04T20:38:28Z
+        commit:
+          id: a7959fa4678df40835109b389e3580cbc7f9a68e
+          message: improve
+    openPullRequests:
+      - title: "[Staging][feat] Live download progress + admin enrichment"
+        created_at: 2026-05-03T16:13:51Z
+        html_url: https://github.com/eleos-cnema/CNema.DownloadService/pull/27
+        head: feature/download-progress-fields
+        base: staging
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:54:45Z
+        html_url: https://github.com/eleos-cnema/CNema.DownloadService/pull/11
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.StreamingService
+    html_url: https://github.com/eleos-cnema/CNema.StreamingService
+    updated_at: 2026-04-27T11:29:24Z
+    created_at: 2026-04-26T16:57:49Z
+    lastActions:
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.StreamingService/actions/runs/25347615404
+        run_started_at: 2026-05-04T22:44:26Z
+        commit:
+          id: 3c77164ea217338bd1ecbdb88da2c4b31a227484
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: fix/stream-return-json-url
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.StreamingService/actions/runs/25347483446
+        run_started_at: 2026-05-04T22:40:52Z
+        commit:
+          id: 24c9b9aac15d2af34bccac59fd08a7d3b81dbe6b
+          message: >-
+            [Staging][fix] Return presigned URL as JSON instead of 302
+
+
+            A 302 to a different origin makes the browser drop Origin to null on
+
+            the redirected request (Fetch spec security default). The bucket's
+
+            CORS allow-list doesn't match null, so playback fails with a CORS
+
+            error even when the bucket is correctly configured.
+
+
+            Returning JSON keeps the request on a single hop. The frontend
+            fetches
+
+            the URL via axios (Origin preserved against the gateway), then
+            assigns
+
+            it to video.src (Origin preserved against the bucket).
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][fix] Return presigned URL as JSON instead of 302 (#14)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.StreamingService/actions/runs/25279689482
+        run_started_at: 2026-05-03T12:52:10Z
+        commit:
+          id: 6fba5251f516cbc36ecefb163b5f82dfee75d5c7
+          message: >-
+            [Staging][fix] Return presigned URL as JSON instead of 302 (#14)
+
+
+            A 302 to a different origin makes the browser drop Origin to null on
+
+            the redirected request (Fetch spec security default). The bucket's
+
+            CORS allow-list doesn't match null, so playback fails with a CORS
+
+            error even when the bucket is correctly configured.
+
+
+            Returning JSON keeps the request on a single hop. The frontend
+            fetches
+
+            the URL via axios (Origin preserved against the gateway), then
+            assigns
+
+            it to video.src (Origin preserved against the bucket).
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: fix/stream-return-json-url
+        display_title: "[Staging][fix] Return presigned URL as JSON instead of 302"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.StreamingService/actions/runs/25279608647
+        run_started_at: 2026-05-03T12:48:32Z
+        commit:
+          id: 24c9b9aac15d2af34bccac59fd08a7d3b81dbe6b
+          message: >-
+            [Staging][fix] Return presigned URL as JSON instead of 302
+
+
+            A 302 to a different origin makes the browser drop Origin to null on
+
+            the redirected request (Fetch spec security default). The bucket's
+
+            CORS allow-list doesn't match null, so playback fails with a CORS
+
+            error even when the bucket is correctly configured.
+
+
+            Returning JSON keeps the request on a single hop. The frontend
+            fetches
+
+            the URL via axios (Origin preserved against the gateway), then
+            assigns
+
+            it to video.src (Origin preserved against the bucket).
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: Fix env
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.StreamingService/actions/runs/25278768912
+        run_started_at: 2026-05-03T12:09:13Z
+        commit:
+          id: ed99291be2bfd0d69dfb944fb27921fca050f9a7
+          message: Fix env
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:23Z
+        html_url: https://github.com/eleos-cnema/CNema.StreamingService/pull/16
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:40:48Z
+        html_url: https://github.com/eleos-cnema/CNema.StreamingService/pull/15
+        head: fix/stream-return-json-url
+        base: staging
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:55:15Z
+        html_url: https://github.com/eleos-cnema/CNema.StreamingService/pull/10
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.SubtitleService
+    html_url: https://github.com/eleos-cnema/CNema.SubtitleService
+    updated_at: 2026-04-27T11:29:33Z
+    created_at: 2026-04-26T16:57:58Z
+    lastActions:
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.SubtitleService/actions/runs/25347618133
+        run_started_at: 2026-05-04T22:44:31Z
+        commit:
+          id: 6fd3750360cd8bbd8c6cbae571a839ec73355cd0
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: add env
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SubtitleService/actions/runs/25282753674
+        run_started_at: 2026-05-03T15:10:53Z
+        commit:
+          id: 7cbb41da3a25e13ad52b9cf8d10f8fe051d7d7e3
+          message: add env
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][feat] Subtitle search via subdl (#15)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SubtitleService/actions/runs/25282643324
+        run_started_at: 2026-05-03T15:05:59Z
+        commit:
+          id: 1532ff6dfb4c071abad9a3e1d50a8ff28c6c8a8e
+          message: >-
+            [Staging][feat] Subtitle search via subdl (#15)
+
+
+            Implements the spec "Subtitle search via subdl" in CNema.docs.
+
+
+            - SubdlClient: 1:1 port of the old project's subdl integration:
+              search, zip extraction, episode-pack scoring, multi-charset decode
+              (UTF-8 -> windows-1256 -> windows-1252 -> iso-8859-1), SRT->VTT.
+            - CatalogClient: HTTP lookup against CatalogService for imdb id /
+              title / year / season / episode. Walks parent for episodes.
+            - Endpoints under /api/subtitles/{publicId} keyed by publicId, not
+              the legacy ratingKey:
+                GET    /                       list cached
+                GET    /search?lang=fa         live subdl search
+                POST   /select                 download + cache + return inline VTT
+                GET    /{subtitleId}           serve cached VTT
+            - Schema: drop legacy table, recreate keyed by media_item_id with
+              subdl_id, release_name, url, hit_count. Old rows were stub junk
+              (lookup field never matched what the frontend was sending).
+            - Bumps CNema.Shared.Web 1.2.1 -> 1.4.3 to pick up the exception
+              middleware. Adds System.Text.Encoding.CodePages for the charset
+              fallback chain on Linux containers.
+            - Subdl:ApiKey config in appsettings.json with empty placeholder
+              for staging; production should move it to the shared secret as
+              Subdl__ApiKey (follow-up).
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: feature/subdl-search-and-cache
+        display_title: "[Staging][feat] Subtitle search via subdl"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SubtitleService/actions/runs/25282452364
+        run_started_at: 2026-05-03T14:57:07Z
+        commit:
+          id: 1dba462b6e13564c6d753a3128a1e64aeb0dcd5f
+          message: >-
+            [Staging][feat] Subtitle search via subdl
+
+
+            Implements the spec "Subtitle search via subdl" in CNema.docs.
+
+
+            - SubdlClient: 1:1 port of the old project's subdl integration:
+              search, zip extraction, episode-pack scoring, multi-charset decode
+              (UTF-8 -> windows-1256 -> windows-1252 -> iso-8859-1), SRT->VTT.
+            - CatalogClient: HTTP lookup against CatalogService for imdb id /
+              title / year / season / episode. Walks parent for episodes.
+            - Endpoints under /api/subtitles/{publicId} keyed by publicId, not
+              the legacy ratingKey:
+                GET    /                       list cached
+                GET    /search?lang=fa         live subdl search
+                POST   /select                 download + cache + return inline VTT
+                GET    /{subtitleId}           serve cached VTT
+            - Schema: drop legacy table, recreate keyed by media_item_id with
+              subdl_id, release_name, url, hit_count. Old rows were stub junk
+              (lookup field never matched what the frontend was sending).
+            - Bumps CNema.Shared.Web 1.2.1 -> 1.4.3 to pick up the exception
+              middleware. Adds System.Text.Encoding.CodePages for the charset
+              fallback chain on Linux containers.
+            - Subdl:ApiKey config in appsettings.json with empty placeholder
+              for staging; production should move it to the shared secret as
+              Subdl__ApiKey (follow-up).
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq
+          extension (…"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.SubtitleService/actions/runs/25265965991
+        run_started_at: 2026-05-03T00:48:03Z
+        commit:
+          id: 3098781e7d586b390ce6a4213a3138b1ba755dfd
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+            (#14)
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:27Z
+        html_url: https://github.com/eleos-cnema/CNema.SubtitleService/pull/16
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:55:27Z
+        html_url: https://github.com/eleos-cnema/CNema.SubtitleService/pull/11
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.AnalyticsService
+    html_url: https://github.com/eleos-cnema/CNema.AnalyticsService
+    updated_at: 2026-04-27T11:29:34Z
+    created_at: 2026-04-26T16:58:09Z
+    lastActions:
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.AnalyticsService/actions/runs/25347607597
+        run_started_at: 2026-05-04T22:44:13Z
+        commit:
+          id: 50f9d6522e9c381739567c2c9b456f1f5f983fce
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.AnalyticsService/actions/runs/25347465430
+        run_started_at: 2026-05-04T22:40:24Z
+        commit:
+          id: 7bc647e4fb630198bff6ebab2312edfff8c25d4c
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq
+          extension (…"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.AnalyticsService/actions/runs/25265975311
+        run_started_at: 2026-05-03T00:48:35Z
+        commit:
+          id: 6b625755def8e3f3824904ef743ea2e77f3dff78
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+            (#17)
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.AnalyticsService/actions/runs/25265925025
+        run_started_at: 2026-05-03T00:45:54Z
+        commit:
+          id: 7bc647e4fb630198bff6ebab2312edfff8c25d4c
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: point appsettings defaults at platform.eleos.tools (#16)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.AnalyticsService/actions/runs/25186501069
+        run_started_at: 2026-04-30T20:00:16Z
+        commit:
+          id: c7b7073617fe18643c59980ff405059f34af7480
+          message: |-
+            chore: point appsettings defaults at platform.eleos.tools (#16)
+
+            - Postgres host: postgress.staging.platform.eleos.tools
+            - RabbitMQ:     amqp://cnema:changeme@rabbitmq.platform.eleos.tools:5672
+            - Redis:        redis.platform.eleos.tools:6379
+            - OTLP:         http://otelco.platform.eleos.tools:4317
+            - Identity URL: http://identity.stage.cnema.eleos.tools (Subtitle JwksUri)
+
+            🤖 Generated with Claude Code
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:10Z
+        html_url: https://github.com/eleos-cnema/CNema.AnalyticsService/pull/19
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:40:20Z
+        html_url: https://github.com/eleos-cnema/CNema.AnalyticsService/pull/18
+        head: chore/use-cnema-rabbitmq-extension
+        base: staging
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:54:35Z
+        html_url: https://github.com/eleos-cnema/CNema.AnalyticsService/pull/11
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.NotificationService
+    html_url: https://github.com/eleos-cnema/CNema.NotificationService
+    updated_at: 2026-04-27T11:29:35Z
+    created_at: 2026-04-26T16:58:19Z
+    lastActions:
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.NotificationService/actions/runs/25347613211
+        run_started_at: 2026-05-04T22:44:22Z
+        commit:
+          id: 0334f74c70c2fd6d999298a450e763607a8bfac9
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension (#19)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.NotificationService/actions/runs/25265988827
+        run_started_at: 2026-05-03T00:49:26Z
+        commit:
+          id: 78eaf23414a320a767e060cc9ecbd87343ae90af
+          message: >-
+            [Staging][chore] switch to AddCnemaRabbitMq extension (#19)
+
+
+            * feat: persist download notifications to bell + bump Contracts to
+            1.1.0
+
+
+            Implements step 8 of *Spec: Download v2 — content-shared sagas with
+
+            subscribers* in CNema.docs/CLAUDE.md.
+
+
+            DownloadProgressConsumer now does two things on each per-subscriber
+
+            event from DownloadService:
+
+
+            1. Persists a Notification row (channel=in_app, type=download.*) so
+               the bell can list the entry. Title is friendly ("Download started",
+               "Downloading — 50%", "Download ready to watch", "Download failed");
+               Body is a compact summary line (rate · step ETA · pipeline ETA ·
+               message); Data is the full machine-readable payload as JSON for
+               the frontend to render rich progress widgets.
+
+            2. Publishes to Redis Pub/Sub `cnema:notifications` so any
+               SSE-connected client tab updates live without polling. Wire payload
+               carries everything the frontend's progress widget needs (step
+               name, step %, overall %, speed, ETAs, retryable flag).
+
+            Bumps CNema.Shared.Contracts package reference 1.0.0 → 1.1.0 to pick
+
+            up the per-subscriber DownloadProgressNotification shape.
+
+
+            The legacy SendPushConsumer is left in place untouched — push
+
+            notifications are out of scope for v1, but the consumer registration
+
+            keeps the queue from filling up if anyone publishes them.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            * chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq
+            extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+
+            ---------
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.NotificationService/actions/runs/25265986497
+        run_started_at: 2026-05-03T00:49:17Z
+        commit:
+          id: e4dd1d5360d0ff53ba02a8f5c8f186e6577e3bf6
+          message: Merge branch 'staging' into chore/use-cnema-rabbitmq-extension
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "feat: persist download notifications to bell + bump Contracts to
+          1.1.…"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.NotificationService/actions/runs/25258349277
+        run_started_at: 2026-05-02T18:04:25Z
+        commit:
+          id: 21376e24e721cb246f7cb32c081a1f6eb3391eb8
+          message: >-
+            feat: persist download notifications to bell + bump Contracts to
+            1.1.0 (#18)
+
+
+            Implements step 8 of *Spec: Download v2 — content-shared sagas with
+
+            subscribers* in CNema.docs/CLAUDE.md.
+
+
+            DownloadProgressConsumer now does two things on each per-subscriber
+
+            event from DownloadService:
+
+
+            1. Persists a Notification row (channel=in_app, type=download.*) so
+               the bell can list the entry. Title is friendly ("Download started",
+               "Downloading — 50%", "Download ready to watch", "Download failed");
+               Body is a compact summary line (rate · step ETA · pipeline ETA ·
+               message); Data is the full machine-readable payload as JSON for
+               the frontend to render rich progress widgets.
+
+            2. Publishes to Redis Pub/Sub `cnema:notifications` so any
+               SSE-connected client tab updates live without polling. Wire payload
+               carries everything the frontend's progress widget needs (step
+               name, step %, overall %, speed, ETAs, retryable flag).
+
+            Bumps CNema.Shared.Contracts package reference 1.0.0 → 1.1.0 to pick
+
+            up the per-subscriber DownloadProgressNotification shape.
+
+
+            The legacy SendPushConsumer is left in place untouched — push
+
+            notifications are out of scope for v1, but the consumer registration
+
+            keeps the queue from filling up if anyone publishes them.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: feature/download-notification-consumer
+        display_title: "[Staging][feat][persist download notifications + Contracts 1.1.0]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.NotificationService/actions/runs/25258129209
+        run_started_at: 2026-05-02T17:53:34Z
+        commit:
+          id: f5c1261d5e69e7a34b776df3344f2d24e9f18056
+          message: >-
+            feat: persist download notifications to bell + bump Contracts to
+            1.1.0
+
+
+            Implements step 8 of *Spec: Download v2 — content-shared sagas with
+
+            subscribers* in CNema.docs/CLAUDE.md.
+
+
+            DownloadProgressConsumer now does two things on each per-subscriber
+
+            event from DownloadService:
+
+
+            1. Persists a Notification row (channel=in_app, type=download.*) so
+               the bell can list the entry. Title is friendly ("Download started",
+               "Downloading — 50%", "Download ready to watch", "Download failed");
+               Body is a compact summary line (rate · step ETA · pipeline ETA ·
+               message); Data is the full machine-readable payload as JSON for
+               the frontend to render rich progress widgets.
+
+            2. Publishes to Redis Pub/Sub `cnema:notifications` so any
+               SSE-connected client tab updates live without polling. Wire payload
+               carries everything the frontend's progress widget needs (step
+               name, step %, overall %, speed, ETAs, retryable flag).
+
+            Bumps CNema.Shared.Contracts package reference 1.0.0 → 1.1.0 to pick
+
+            up the per-subscriber DownloadProgressNotification shape.
+
+
+            The legacy SendPushConsumer is left in place untouched — push
+
+            notifications are out of scope for v1, but the consumer registration
+
+            keeps the queue from filling up if anyone publishes them.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:17Z
+        html_url: https://github.com/eleos-cnema/CNema.NotificationService/pull/20
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:55:03Z
+        html_url: https://github.com/eleos-cnema/CNema.NotificationService/pull/10
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.ManagementService
+    html_url: https://github.com/eleos-cnema/CNema.ManagementService
+    updated_at: 2026-04-27T11:29:36Z
+    created_at: 2026-04-26T16:58:28Z
+    lastActions:
+      - name: CI
+        head_branch: chore/bump-shared-messagebus-1.0.4
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.ManagementService/actions/runs/25347611099
+        run_started_at: 2026-05-04T22:44:19Z
+        commit:
+          id: 79bad59253e1e52b567f26762ef7a0f41e9df353
+          message: >-
+            chore: bump CNema.Shared.MessageBus to 1.0.4
+
+
+            Picks up the {@Message}/{@Headers} ->
+            {@MessagePayload}/{@MessageHeaders}
+
+            rename so consumer / publisher logs stop being silently dropped by
+
+            Elastic on the document_parsing_exception clash with the existing
+
+            Attributes.Message text mapping.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.ManagementService/actions/runs/25347473185
+        run_started_at: 2026-05-04T22:40:37Z
+        commit:
+          id: 13e240460cc7dd95aba99603d94f9d8c4e4787f7
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq
+          extension (…"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.ManagementService/actions/runs/25265979028
+        run_started_at: 2026-05-03T00:48:50Z
+        commit:
+          id: 104347872ac34707b4b89cfe2e791ec347b1c20f
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+            (#18)
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: CI
+        head_branch: chore/use-cnema-rabbitmq-extension
+        display_title: "[Staging][chore] switch to AddCnemaRabbitMq extension"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.ManagementService/actions/runs/25265929703
+        run_started_at: 2026-05-03T00:46:09Z
+        commit:
+          id: 13e240460cc7dd95aba99603d94f9d8c4e4787f7
+          message: >-
+            chore: switch to CNema.Shared.MessageBus AddCnemaRabbitMq extension
+
+
+            Drop the per-service AddMassTransit + UsingRabbitMq +
+            UseCnemaCorrelation
+
+            boilerplate. Use the shared one-call extension that owns
+            correlation,
+
+            publisher headers, log enrichment, and Publish/Consume bus-traffic
+
+            logging — single source of truth across every CNema service.
+
+
+            Implements *Rule: Message Bus Wiring* in CNema.docs/CLAUDE.md
+
+            (introduced by CNema.Shared#16). Depends on CNema.Shared.MessageBus
+
+            1.0.0 being published.
+
+
+            Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "chore: point appsettings defaults at platform.eleos.tools (#17)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.ManagementService/actions/runs/25186546322
+        run_started_at: 2026-04-30T20:01:17Z
+        commit:
+          id: 3c90de6bfdd1c1670903ed1061687e841f3c5e28
+          message: |-
+            chore: point appsettings defaults at platform.eleos.tools (#17)
+
+            - Postgres host: postgress.staging.platform.eleos.tools
+            - RabbitMQ:     amqp://cnema:changeme@rabbitmq.platform.eleos.tools:5672
+            - Redis:        redis.platform.eleos.tools:6379
+            - OTLP:         http://otelco.platform.eleos.tools:4317
+            - Identity URL: http://identity.stage.cnema.eleos.tools (Subtitle JwksUri)
+
+            🤖 Generated with Claude Code
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+    openPullRequests:
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:44:15Z
+        html_url: https://github.com/eleos-cnema/CNema.ManagementService/pull/20
+        head: chore/bump-shared-messagebus-1.0.4
+        base: staging
+      - title: "[Staging][chore][bump CNema.Shared.MessageBus to 1.0.4]"
+        created_at: 2026-05-04T22:40:33Z
+        html_url: https://github.com/eleos-cnema/CNema.ManagementService/pull/19
+        head: chore/use-cnema-rabbitmq-extension
+        base: staging
+      - title: "chore: bump CNema.Shared.Web to 1.3.0"
+        created_at: 2026-04-30T10:54:57Z
+        html_url: https://github.com/eleos-cnema/CNema.ManagementService/pull/11
+        head: chore/bump-shared-web-1.3.0
+        base: staging
+  - name: CNema.web
+    html_url: https://github.com/eleos-cnema/CNema.web
+    updated_at: 2026-04-30T18:15:05Z
+    created_at: 2026-04-26T16:58:53Z
+    lastActions:
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][feat] Live download progress widget + admin enrichment
+          + Ad…"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.web/actions/runs/25284495110
+        run_started_at: 2026-05-03T16:26:17Z
+        commit:
+          id: a2eb1c9aa498ca6d1e7e4a1a3375e67cb9ccd824
+          message: >-
+            [Staging][feat] Live download progress widget + admin enrichment +
+            Add to library rename (#29)
+
+
+            Implements *Spec: Download progress + admin enrichment + UI rename*
+
+            (frontend half).
+
+
+            - DownloadSagaView TS: add currentStepPct, bytesPerSec, etaSeconds,
+              overallProgressPct, content (CatalogRefDto). Mirrors the backend.
+            - Widget rewrite: per-step bar with current_step_pct, thinner
+            overall
+              bar, speed (formatted MB/s) and ETA below. Polling cadence dropped
+              from 5s to 3s while in active states.
+            - AdminDownloads: new column layout — Title (links to /item/...,
+              with episode subtitle "ShowTitle · S01E05"), State (friendly
+              label), Progress (bar + "X% overall · Y% step"), Speed.
+            - Rename "Download" -> "Add to library" everywhere user-facing
+              (button, hint message, download_in_progress label). Pipeline state
+              labels: Downloading -> Fetching, Transcoding -> Processing,
+              Uploading -> Storing, Completed -> Ready. Backend names stay.
+            - en.ts + fa.ts updated with the new keys; all defaultValue
+            fallbacks
+              removed in favour of the central i18n bundle.
+            - Sidebar "Downloads" label in /admin stays — admin context,
+            operators
+              know the technical term.
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][fix] Match admin saga DTO to Download v2 backend shape
+          (#28)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.web/actions/runs/25283658390
+        run_started_at: 2026-05-03T15:49:55Z
+        commit:
+          id: f542f31846b0661615dadf28f2a6d1b1d48e4a28
+          message: >-
+            [Staging][fix] Match admin saga DTO to Download v2 backend shape
+            (#28)
+
+
+            The admin pages still expected the legacy saga shape ({ id,
+            ratingKey,
+
+            startedAt, completedAt }) but DownloadService now returns
+
+            DownloadSagaView ({ sagaId, mediaItemId, queuedAt, updatedAt,
+
+            subscriberCount, ... }). Result: s.id was undefined and
+
+            s.id.slice(0, 8) crashed the whole React tree, leaving /admin black.
+
+
+            - Drop the stale SagaDto type. Both /api/sagas and /api/sagas/{id}
+              return DownloadSagaView; reuse it.
+            - AdminDownloads table: replace Rating Key / Started / Completed
+            with
+              Media item / Subscribers / Queued / Updated.
+            - Dashboard recent-sagas list: switch the second cell from ratingKey
+              to mediaItemId.
+            - Defensive ?.slice(0, 8) ?? '—' guards on Guid fields so a partial
+              payload can't blank the page again.
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][fix] Re-search subtitles on language change (#27)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.web/actions/runs/25283558735
+        run_started_at: 2026-05-03T15:45:42Z
+        commit:
+          id: ae75aeac57eddd9342b6913b98856774d2993ba7
+          message: >-
+            [Staging][fix] Re-search subtitles on language change (#27)
+
+
+            Picking a new language in the SubtitlePanel dropdown did nothing —
+            the
+
+            search only ran on initial open and on an explicit Search-button
+            click.
+
+            Move the search into a useEffect keyed on (searchOpen, searchLang,
+
+            publicId) so changing language fires a fresh search automatically. A
+
+            cancelled flag prevents a slow in-flight request from overwriting a
+
+            fresher one.
+
+
+            Drops the now-redundant manual Search button.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][fix] Narrow subtitleTrackId before async closure (#26)"
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.web/actions/runs/25282764306
+        run_started_at: 2026-05-03T15:11:23Z
+        commit:
+          id: 39b0b714ebd09b7c4f901d1bdd38534c7f4ef7b8
+          message: >-
+            [Staging][fix] Narrow subtitleTrackId before async closure (#26)
+
+
+            TypeScript can't carry the early-return narrowing of
+            s.subtitleTrackId
+
+            into the async closure (the store property could in principle be
+
+            reassigned between the check and the await). Capture it in a local
+
+            const so the narrowing sticks.
+
+
+            Caused the staging Docker build to fail with TS2345 in
+            Player.tsx:139.
+
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+      - name: Publish Docker Image
+        head_branch: staging
+        display_title: "[Staging][feat] Subtitle search panel via subdl (#25)"
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.web/actions/runs/25282641854
+        run_started_at: 2026-05-03T15:05:55Z
+        commit:
+          id: 405e38c765b8461062dfd5ab67a0a719a75aac53
+          message: >-
+            [Staging][feat] Subtitle search panel via subdl (#25)
+
+
+            Implements *Spec: Subtitle search via subdl* (frontend half).
+
+
+            - api/subtitles.ts: add listCachedSubtitles, searchSubtitles,
+              selectSubtitle, getCachedVtt. Drop the never-implemented
+              searchOnline/recordSelection stubs. vttUrl now takes a subtitleId
+              (Guid) — backend route is /{publicId}/{subtitleId}.
+            - SubtitlePanel: fetches cached subtitles on open. New "Search
+            online"
+              collapsible with a language dropdown (en/fa/ar/...). Click a result
+              -> POST /select -> backend caches + returns inline VTT -> activate.
+              Existing offset/font/color/bg/position controls untouched.
+            - Player.tsx: subtitleTrackId is now a subtitle row id (Guid
+            string),
+              not a language code. Effect refetches the cached VTT on change.
+              Drop the <track> accessibility fallback that was passing lang as
+              the new vttUrl signature wouldn't accept anyway.
+            - Add translations: subtitle_search_failed, subtitle_not_configured,
+              common.search.
+
+            Co-authored-by: root <root@vmi3268587.contaboserver.net>
+
+            Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+    openPullRequests: []
+  - name: CNema.docs
+    html_url: https://github.com/eleos-cnema/CNema.docs
+    updated_at: 2026-05-03T16:07:15Z
+    created_at: 2026-04-27T11:35:20Z
+    lastActions:
+      - name: Deploy docs
+        head_branch: main
+        display_title: Add docs deployment workflow
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.docs/actions/runs/24992704949
+        run_started_at: 2026-04-27T11:36:16Z
+        commit:
+          id: 5b9803b8b9f1129445d49c0d42349e515e9e2eec
+          message: Add docs deployment workflow
+    openPullRequests: []
+  - name: CNema.CI-CD
+    html_url: https://github.com/eleos-cnema/CNema.CI-CD
+    updated_at: 2026-05-04T22:26:47Z
+    created_at: 2026-04-27T20:17:25Z
+    lastActions:
+      - name: dynamic
+        head_branch: copilot/add-monitor-kubernetes-rollout-status
+        display_title: dynamic
+        status: completed
+        conclusion: startup_failure
+        html_url: https://github.com/eleos-cnema/CNema.CI-CD/actions/runs/25160263633
+        run_started_at: 2026-04-30T10:22:46Z
+        commit:
+          id: 7f36cd95ec365c133cd8739fdfede0316caa7020
+          message: Initial plan
+      - name: k8s Validate
+        head_branch: main
+        display_title: add ci check for kubectl
+        status: completed
+        conclusion: success
+        html_url: https://github.com/eleos-cnema/CNema.CI-CD/actions/runs/25047309264
+        run_started_at: 2026-04-28T10:19:52Z
+        commit:
+          id: ea5444782358c6893f0d21a2875bb6fce60d2f23
+          message: add ci check for kubectl
+      - name: k8s Validate
+        head_branch: main
+        display_title: add ci check for kubectl
+        status: completed
+        conclusion: startup_failure
+        html_url: https://github.com/eleos-cnema/CNema.CI-CD/actions/runs/25047266015
+        run_started_at: 2026-04-28T10:18:48Z
+        commit:
+          id: 4bc7fd5eda94acc7c9784679e25cc94339fb247e
+          message: add ci check for kubectl
+      - name: .github/workflows/docker-publish.yml
+        head_branch: main
+        display_title: kube
+        status: completed
+        conclusion: failure
+        html_url: https://github.com/eleos-cnema/CNema.CI-CD/actions/runs/25023603642
+        run_started_at: 2026-04-27T22:46:31Z
+        commit:
+          id: 169aaa8277a441e29bd702b1947b51025d6823ae
+          message: kube
+    openPullRequests:
+      - title: "[WIP] Add step to monitor Kubernetes rollout status"
+        created_at: 2026-04-30T10:22:42Z
+        html_url: https://github.com/eleos-cnema/CNema.CI-CD/pull/15
+        head: copilot/add-monitor-kubernetes-rollout-status
+        base: main
