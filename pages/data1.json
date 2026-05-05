@@ -65,6 +65,14 @@
           "children": []
         }
       ]
+    },
+    {
+      "type": "Modal",
+      "open": "modalOpen",
+      "title": "Modal title",
+      "body": "Modal body content.",
+      "size": "md",
+      "children": []
     }
   ]
 }
