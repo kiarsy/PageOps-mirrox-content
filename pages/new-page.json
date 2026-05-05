@@ -28,6 +28,21 @@
           "children": []
         },
         {
+          "type": "Breadcrumb",
+          "items": [
+            {
+              "label": "Home",
+              "href": "/"
+            },
+            {
+              "label": "Section"
+            },
+            {
+              "label": "Page"
+            }
+          ]
+        },
+        {
           "type": "Row",
           "deck": true,
           "children": [
@@ -79,7 +94,13 @@
                     {
                       "type": "Row",
                       "deck": true,
-                      "children": []
+                      "children": [
+                        {
+                          "type": "Tag",
+                          "label": "tag",
+                          "tone": "secondary"
+                        }
+                      ]
                     }
                   ]
                 },
