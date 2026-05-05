@@ -151,7 +151,7 @@
       "children": [
         {
           "type": "Col",
-          "lg": 6,
+          "lg": 2,
           "children": [
             {
               "type": "Empty",
@@ -163,7 +163,7 @@
         },
         {
           "type": "Col",
-          "lg": 6,
+          "lg": 2,
           "children": [
             {
               "type": "Spinner",
