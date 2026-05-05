@@ -1,3 +1,4 @@
 name: new-api
 method: GET
-url: ""
+static:
+  ok: true
