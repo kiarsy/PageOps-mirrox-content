@@ -80,6 +80,11 @@
                               "type": "Divider"
                             },
                             {
+                              "type": "Heading",
+                              "content": "Opem PRs",
+                              "level": 2
+                            },
+                            {
                               "type": "For",
                               "items": "{{ row.openPullRequests }}",
                               "as": "pr",
