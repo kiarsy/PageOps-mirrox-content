@@ -75,7 +75,34 @@
                               "type": "For",
                               "items": "{{ row.lastActions }}",
                               "as": "action",
-                              "children": []
+                              "children": [
+                                {
+                                  "type": "Row",
+                                  "deck": true,
+                                  "children": [
+                                    {
+                                      "type": "Col",
+                                      "lg": 3,
+                                      "children": [
+                                        {
+                                          "type": "Text",
+                                          "content": "{{ action.name }}"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "Col",
+                                      "lg": 3,
+                                      "children": [
+                                        {
+                                          "type": "Text",
+                                          "content": "{{ action.head_branch }}"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
                             },
                             {
                               "type": "Heading",
