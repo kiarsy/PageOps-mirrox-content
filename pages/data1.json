@@ -77,7 +77,7 @@
                               "children": [
                                 {
                                   "type": "Text",
-                                  "content": "action.name @ action.head_branch"
+                                  "content": "{{ action.name + \"@\" + action.head_branch }}"
                                 },
                                 {
                                   "type": "Text",
