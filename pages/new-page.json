@@ -11,7 +11,7 @@
       "children": [
         {
           "type": "Col",
-          "lg": 5,
+          "lg": 2,
           "children": [
             {
               "type": "Avatar",
@@ -19,13 +19,13 @@
               "tone": "primary"
             }
           ],
-          "span": 5,
-          "md": 5,
-          "sm": 5
+          "span": 2,
+          "md": 2,
+          "sm": 2
         },
         {
           "type": "Col",
-          "lg": 5,
+          "lg": 2,
           "children": [
             {
               "type": "Avatar",
@@ -33,9 +33,9 @@
               "tone": "primary"
             }
           ],
-          "span": 5,
-          "md": 5,
-          "sm": 5
+          "span": 2,
+          "md": 2,
+          "sm": 2
         },
         {
           "type": "Button",
