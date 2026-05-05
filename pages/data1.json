@@ -52,7 +52,30 @@
                         {
                           "type": "Card",
                           "title": "{{ row.name }}",
-                          "children": []
+                          "children": [
+                            {
+                              "type": "For",
+                              "items": "{{ row.lastActions }}",
+                              "as": "actions",
+                              "children": [
+                                {
+                                  "type": "Text",
+                                  "content": "{{ action.name }}"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "For",
+                              "items": "{{ row.openPullRequests }}",
+                              "as": "pr",
+                              "children": [
+                                {
+                                  "type": "Text",
+                                  "content": "{{ pr.title }}"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
