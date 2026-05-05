@@ -65,6 +65,12 @@
           "tone": "success"
         }
       ]
+    },
+    {
+      "type": "Indicator",
+      "icon": "bell",
+      "count": 3,
+      "tone": "danger"
     }
   ]
 }
