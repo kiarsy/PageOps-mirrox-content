@@ -37,7 +37,7 @@
       "type": "Button",
       "label": "Click me",
       "tone": "primary",
-      "onClick": "handler1()"
+      "onClick": "loadGithub()"
     },
     {
       "type": "Row",
@@ -45,7 +45,7 @@
       "children": [
         {
           "type": "For",
-          "items": "{{ handler1() }}",
+          "items": "{{ loadGithub() }}",
           "as": "row",
           "children": [
             {
