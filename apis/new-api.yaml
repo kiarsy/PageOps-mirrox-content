@@ -1,4 +1,0 @@
-name: new-api
-method: GET
-static:
-  ok: true
