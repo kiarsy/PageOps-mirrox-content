@@ -45,7 +45,7 @@
       "children": [
         {
           "type": "For",
-          "items": "{{ handler1() }}",
+          "items": "{{ await handler1() }}",
           "as": "row",
           "children": [
             {
