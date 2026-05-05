@@ -16,7 +16,12 @@
             {
               "type": "Card",
               "title": "Repos",
-              "children": []
+              "children": [
+                {
+                  "type": "Text",
+                  "content": "Some text"
+                }
+              ]
             }
           ],
           "span": 2,
@@ -30,18 +35,17 @@
             {
               "type": "Card",
               "title": "Services",
-              "children": []
+              "children": [
+                {
+                  "type": "Text",
+                  "content": "Some text"
+                }
+              ]
             }
           ],
           "span": 2,
           "md": 2,
           "sm": 2
-        },
-        {
-          "type": "Button",
-          "label": "Click me",
-          "tone": "info",
-          "icon": "check"
         }
       ]
     },
