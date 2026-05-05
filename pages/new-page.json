@@ -144,6 +144,34 @@
         }
       ],
       "size": "md"
+    },
+    {
+      "type": "Row",
+      "deck": true,
+      "children": [
+        {
+          "type": "Col",
+          "lg": 6,
+          "children": [
+            {
+              "type": "Empty",
+              "title": "Nothing here yet",
+              "description": "Get started by adding an item.",
+              "icon": "file"
+            }
+          ]
+        },
+        {
+          "type": "Col",
+          "lg": 6,
+          "children": [
+            {
+              "type": "Spinner",
+              "tone": "primary"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
