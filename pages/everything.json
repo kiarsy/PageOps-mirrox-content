@@ -1,0 +1,1802 @@
+{
+  "title": "Component gallery",
+  "path": "/everything",
+  "state": {
+    "modalOpen": false,
+    "formName": "",
+    "formMessage": "",
+    "formColor": "blue",
+    "formAgree": false,
+    "formNotify": true,
+    "currentPage": 1,
+    "filterText": ""
+  },
+  "data": {
+    "d": {
+      "source": "/demo-dashboard",
+      "refresh": "60s"
+    }
+  },
+  "on": {
+    "openModal": "set({ modalOpen: true })",
+    "refreshAll": "await refresh('d'); toast.success('Refreshed dashboard data')",
+    "submitForm": "if (!state.formName) { toast.error('Name is required'); return; } toast.success('Hello ' + state.formName + '!'); set({ formName: '', formMessage: '' })",
+    "saySomething": "toast.info('Action triggered from a component handler.')",
+    "deleteThing": "if (!await confirm('Are you sure?')) return; toast.warn('Deleted (pretend)')",
+    "changePage": "set({ currentPage: page })"
+  },
+  "tree": [
+    {
+      "type": "Page",
+      "pretitle": "Demo",
+      "title": "Component gallery",
+      "subtitle": "Every component the builder ships with — bound to a real API and wired up with JS handlers.",
+      "actions": [
+        {
+          "type": "Button",
+          "label": "Open modal",
+          "tone": "secondary",
+          "variant": "outline",
+          "icon": "info",
+          "onClick": "openModal"
+        },
+        {
+          "type": "Button",
+          "label": "Refresh data",
+          "tone": "primary",
+          "icon": "bolt",
+          "onClick": "refreshAll"
+        }
+      ],
+      "children": [
+        {
+          "type": "Breadcrumb",
+          "items": [
+            {
+              "label": "Home",
+              "href": "/"
+            },
+            {
+              "label": "Demo"
+            },
+            {
+              "label": "Everything"
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Stat cards",
+          "description": "Bound to the demo-dashboard API.",
+          "children": [
+            {
+              "type": "Row",
+              "deck": true,
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 3,
+                  "children": [
+                    {
+                      "type": "StatCard",
+                      "label": "Users",
+                      "value": "{{ data.d.metrics.users }}",
+                      "icon": "users",
+                      "tone": "primary",
+                      "delta": 4.2,
+                      "deltaLabel": "vs. last week"
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 3,
+                  "children": [
+                    {
+                      "type": "StatCard",
+                      "label": "Active sessions",
+                      "value": "{{ data.d.metrics.sessions }}",
+                      "icon": "activity",
+                      "tone": "success",
+                      "delta": 1.1,
+                      "deltaLabel": "last hour"
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 3,
+                  "children": [
+                    {
+                      "type": "StatCard",
+                      "label": "API calls",
+                      "value": "{{ data.d.metrics.apiCalls }}",
+                      "icon": "chart",
+                      "tone": "info",
+                      "delta": -2.3,
+                      "deltaLabel": "vs. yesterday"
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 3,
+                  "children": [
+                    {
+                      "type": "StatCard",
+                      "label": "Error rate",
+                      "value": "{{ data.d.metrics.errorRate }}",
+                      "icon": "alert",
+                      "tone": "warning",
+                      "subtitle": "% of total requests"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Charts",
+          "description": "All ApexCharts modes.",
+          "children": [
+            {
+              "type": "Row",
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Line chart",
+                      "children": [
+                        {
+                          "type": "Chart",
+                          "mode": "line",
+                          "height": 240,
+                          "tone": "primary",
+                          "series": [
+                            {
+                              "name": "Visitors",
+                              "data": [
+                                12,
+                                18,
+                                22,
+                                28,
+                                35,
+                                31,
+                                40,
+                                36,
+                                42,
+                                48
+                              ],
+                              "group": "apexcharts-axis-0"
+                            }
+                          ],
+                          "labels": [
+                            "Mon",
+                            "Tue",
+                            "Wed",
+                            "Thu",
+                            "Fri",
+                            "Sat",
+                            "Sun",
+                            "Mon",
+                            "Tue",
+                            "Wed"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Area chart (smooth)",
+                      "children": [
+                        {
+                          "type": "Chart",
+                          "mode": "area",
+                          "height": 240,
+                          "tone": "success",
+                          "smooth": true,
+                          "series": [
+                            {
+                              "name": "Sales",
+                              "data": [
+                                12,
+                                18,
+                                22,
+                                28,
+                                35,
+                                31,
+                                40
+                              ],
+                              "group": "apexcharts-axis-0"
+                            },
+                            {
+                              "name": "Refunds",
+                              "data": [
+                                3,
+                                4,
+                                2,
+                                5,
+                                4,
+                                5,
+                                3
+                              ],
+                              "group": "apexcharts-axis-0"
+                            }
+                          ],
+                          "labels": [
+                            "Mon",
+                            "Tue",
+                            "Wed",
+                            "Thu",
+                            "Fri",
+                            "Sat",
+                            "Sun"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Row",
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Bar chart",
+                      "children": [
+                        {
+                          "type": "Chart",
+                          "mode": "bar",
+                          "height": 220,
+                          "tone": "info",
+                          "series": [
+                            {
+                              "name": "Sales",
+                              "data": [
+                                44,
+                                55,
+                                57,
+                                56,
+                                61,
+                                58
+                              ]
+                            }
+                          ],
+                          "labels": [
+                            "Q1",
+                            "Q2",
+                            "Q3",
+                            "Q4",
+                            "Q5",
+                            "Q6"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Donut chart",
+                      "children": [
+                        {
+                          "type": "Chart",
+                          "mode": "donut",
+                          "height": 240,
+                          "tone": [
+                            "primary",
+                            "success",
+                            "warning",
+                            "danger"
+                          ],
+                          "series": [
+                            44,
+                            55,
+                            13,
+                            33
+                          ],
+                          "labels": [
+                            "Direct",
+                            "Search",
+                            "Social",
+                            "Email"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Spark chart",
+                      "children": [
+                        {
+                          "type": "Chart",
+                          "mode": "spark",
+                          "height": 220,
+                          "tone": "purple",
+                          "smooth": true,
+                          "series": [
+                            {
+                              "name": "Trend",
+                              "data": [
+                                3,
+                                4,
+                                3.5,
+                                5,
+                                4.5,
+                                6,
+                                5.5,
+                                7,
+                                6,
+                                8
+                              ],
+                              "group": "apexcharts-axis-0"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Cards (variants)",
+          "description": "Plain, with cover, with ribbon, with stamp icon.",
+          "children": [
+            {
+              "type": "Row",
+              "deck": true,
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 3,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Plain card",
+                      "subtitle": "Just a card",
+                      "children": [
+                        {
+                          "type": "Text",
+                          "content": "The simplest variant — title, subtitle, body content."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 3,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "With cover",
+                      "cover": "https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=600&q=60",
+                      "coverHeight": 120,
+                      "children": [
+                        {
+                          "type": "Text",
+                          "content": "Cover image at the top — set the URL via the inspector."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 3,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "With ribbon",
+                      "ribbon": "NEW",
+                      "ribbonTone": "primary",
+                      "children": [
+                        {
+                          "type": "Text",
+                          "content": "A ribbon flag in the top-right corner — useful for callouts."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 3,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "With stamp",
+                      "stamp": "star",
+                      "stampTone": "warning",
+                      "children": [
+                        {
+                          "type": "Text",
+                          "content": "Decorative icon stamp on the right edge."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Tables",
+          "description": "Multiple style combinations.",
+          "children": [
+            {
+              "type": "Row",
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Default (striped + hover)",
+                      "padded": false,
+                      "children": [
+                        {
+                          "type": "Table",
+                          "rows": "{{ data.d.deployments }}",
+                          "empty": "No data.",
+                          "columns": [
+                            {
+                              "field": "service",
+                              "label": "Service"
+                            },
+                            {
+                              "field": "version",
+                              "label": "Version"
+                            },
+                            {
+                              "field": "status",
+                              "label": "Status",
+                              "render": "badge",
+                              "tone": "{{ row.status === 'success' ? 'success' : (row.status === 'rolled-back' ? 'danger' : 'info') }}"
+                            },
+                            {
+                              "field": "user",
+                              "label": "User"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Bordered + sticky header (no stripes)",
+                      "padded": false,
+                      "children": [
+                        {
+                          "type": "Table",
+                          "rows": "{{ data.d.servers }}",
+                          "striped": false,
+                          "bordered": true,
+                          "sticky": true,
+                          "columns": [
+                            {
+                              "field": "name",
+                              "label": "Server"
+                            },
+                            {
+                              "field": "region",
+                              "label": "Region"
+                            },
+                            {
+                              "field": "status",
+                              "label": "Status",
+                              "render": "status",
+                              "tone": "{{ row.status === 'ok' ? 'success' : (row.status === 'degraded' ? 'warning' : 'danger') }}"
+                            },
+                            {
+                              "field": "cpu",
+                              "label": "CPU %",
+                              "render": "number",
+                              "align": "end"
+                            },
+                            {
+                              "field": "memory",
+                              "label": "Memory %",
+                              "render": "number",
+                              "align": "end"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Lists, timeline, steps",
+          "children": [
+            {
+              "type": "Row",
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "List with avatars",
+                      "padded": false,
+                      "children": [
+                        {
+                          "type": "List",
+                          "items": [
+                            {
+                              "title": "Alice Chen",
+                              "subtitle": "Frontend engineer",
+                              "icon": "user",
+                              "tone": "primary",
+                              "meta": "Online"
+                            },
+                            {
+                              "title": "Bob Singh",
+                              "subtitle": "Backend engineer",
+                              "icon": "user",
+                              "tone": "success",
+                              "meta": "5 min"
+                            },
+                            {
+                              "title": "Carol Diaz",
+                              "subtitle": "Designer",
+                              "icon": "user",
+                              "tone": "warning",
+                              "meta": "1h"
+                            },
+                            {
+                              "title": "Dan Park",
+                              "subtitle": "Product",
+                              "icon": "user",
+                              "tone": "info",
+                              "meta": "Yesterday"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Timeline",
+                      "children": [
+                        {
+                          "type": "Timeline",
+                          "items": [
+                            {
+                              "title": "Deploy started",
+                              "description": "auth v2.4.1 rolling out",
+                              "time": "2m ago",
+                              "tone": "primary",
+                              "icon": "bolt"
+                            },
+                            {
+                              "title": "Tests passing",
+                              "description": "412 / 412 green",
+                              "time": "5m ago",
+                              "tone": "success",
+                              "icon": "check"
+                            },
+                            {
+                              "title": "DB CPU > 75%",
+                              "description": "db-primary needs attention",
+                              "time": "10m ago",
+                              "tone": "danger",
+                              "icon": "alert"
+                            },
+                            {
+                              "title": "Daily sync",
+                              "description": "Standup notes attached",
+                              "time": "1h ago",
+                              "tone": "info",
+                              "icon": "calendar"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Steps (vertical)",
+                      "children": [
+                        {
+                          "type": "Steps",
+                          "vertical": true,
+                          "current": 2,
+                          "items": [
+                            {
+                              "label": "Order placed",
+                              "description": "Confirmed at 9:12 AM"
+                            },
+                            {
+                              "label": "Packed",
+                              "description": "Ready for pickup"
+                            },
+                            {
+                              "label": "In transit",
+                              "description": "Out for delivery"
+                            },
+                            {
+                              "label": "Delivered",
+                              "description": "Estimated tomorrow"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Tabs with content",
+          "children": [
+            {
+              "type": "Tabs",
+              "defaultIndex": 0,
+              "tabs": [
+                {
+                  "label": "Overview",
+                  "icon": "dashboard",
+                  "children": [
+                    {
+                      "type": "Heading",
+                      "content": "Overview",
+                      "level": 4
+                    },
+                    {
+                      "type": "Text",
+                      "content": "Tabs let you fold related content into compact panes. Edit each pane via the inspector.",
+                      "muted": true
+                    },
+                    {
+                      "type": "Row",
+                      "children": [
+                        {
+                          "type": "Col",
+                          "lg": 6,
+                          "children": [
+                            {
+                              "type": "KeyValue",
+                              "items": [
+                                {
+                                  "key": "Status",
+                                  "value": "Operational"
+                                },
+                                {
+                                  "key": "Region",
+                                  "value": "us-east"
+                                },
+                                {
+                                  "key": "Version",
+                                  "value": "v2.4.1"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "Col",
+                          "lg": 6,
+                          "children": [
+                            {
+                              "type": "Progress",
+                              "value": 72,
+                              "tone": "success",
+                              "label": "Storage used",
+                              "showValue": true
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Members",
+                  "icon": "users",
+                  "children": [
+                    {
+                      "type": "AvatarList",
+                      "items": [
+                        {
+                          "label": "Alice",
+                          "tone": "primary"
+                        },
+                        {
+                          "label": "Bob",
+                          "tone": "success"
+                        },
+                        {
+                          "label": "Carol",
+                          "tone": "warning"
+                        },
+                        {
+                          "label": "Dan",
+                          "tone": "info"
+                        },
+                        {
+                          "label": "Eve",
+                          "tone": "danger"
+                        },
+                        {
+                          "label": "Frank",
+                          "tone": "purple"
+                        },
+                        {
+                          "label": "Gina",
+                          "tone": "pink"
+                        },
+                        {
+                          "label": "Henry",
+                          "tone": "azure"
+                        }
+                      ],
+                      "max": 6,
+                      "stacked": true
+                    }
+                  ]
+                },
+                {
+                  "label": "Activity",
+                  "icon": "activity",
+                  "children": [
+                    {
+                      "type": "Tracker",
+                      "size": "md",
+                      "cells": [
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "warning"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "danger"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "warning"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        },
+                        {
+                          "tone": "success"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Alerts",
+          "description": "Standard, important, with link button.",
+          "children": [
+            {
+              "type": "Row",
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Alert",
+                      "tone": "info",
+                      "title": "Heads up",
+                      "description": "This is a standard info alert.",
+                      "icon": "info"
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Alert",
+                      "tone": "success",
+                      "title": "All clear",
+                      "description": "Everything is working as expected.",
+                      "variant": "important"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Row",
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Alert",
+                      "tone": "warning",
+                      "title": "Heads up",
+                      "description": "Disk usage is approaching the limit.",
+                      "linkLabel": "Increase quota",
+                      "linkHref": "#"
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Alert",
+                      "tone": "danger",
+                      "title": "Critical",
+                      "description": "Database connection lost.",
+                      "dismissible": true,
+                      "variant": "important"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Form (with handlers)",
+          "description": "Submit calls a JS handler that toasts and resets the form.",
+          "children": [
+            {
+              "type": "Row",
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 8,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Profile form",
+                      "children": [
+                        {
+                          "type": "Form",
+                          "submitLabel": "Save",
+                          "cancelLabel": "Cancel",
+                          "onSubmit": "submitForm",
+                          "children": [
+                            {
+                              "type": "Input",
+                              "label": "Name",
+                              "placeholder": "Your full name",
+                              "bind": "formName"
+                            },
+                            {
+                              "type": "Input",
+                              "label": "Email",
+                              "placeholder": "you@example.com",
+                              "bind": "formEmail",
+                              "inputType": "email"
+                            },
+                            {
+                              "type": "Textarea",
+                              "label": "Message",
+                              "placeholder": "Tell us something",
+                              "bind": "formMessage",
+                              "rows": 3
+                            },
+                            {
+                              "type": "Select",
+                              "label": "Color",
+                              "bind": "formColor",
+                              "options": [
+                                {
+                                  "label": "Blue",
+                                  "value": "blue"
+                                },
+                                {
+                                  "label": "Green",
+                                  "value": "green"
+                                },
+                                {
+                                  "label": "Red",
+                                  "value": "red"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Switch",
+                              "label": "Notify me on changes",
+                              "bind": "formNotify"
+                            },
+                            {
+                              "type": "Checkbox",
+                              "label": "I agree to the terms",
+                              "bind": "formAgree"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Live state",
+                      "subtitle": "Two-way bindings update as you type.",
+                      "children": [
+                        {
+                          "type": "KeyValue",
+                          "items": [
+                            {
+                              "key": "formName",
+                              "value": "{{ state.formName    || '(empty)' }}"
+                            },
+                            {
+                              "key": "formEmail",
+                              "value": "{{ state.formEmail   || '(empty)' }}"
+                            },
+                            {
+                              "key": "formMessage",
+                              "value": "{{ state.formMessage || '(empty)' }}"
+                            },
+                            {
+                              "key": "formColor",
+                              "value": "{{ state.formColor }}"
+                            },
+                            {
+                              "key": "formNotify",
+                              "value": "{{ state.formNotify ? 'yes' : 'no' }}"
+                            },
+                            {
+                              "key": "formAgree",
+                              "value": "{{ state.formAgree  ? 'yes' : 'no' }}"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Buttons, dropdown, pagination",
+          "children": [
+            {
+              "type": "Card",
+              "title": "Buttons (every tone × every variant)",
+              "children": [
+                {
+                  "type": "Row",
+                  "children": [
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Button",
+                          "label": "Primary",
+                          "tone": "primary",
+                          "variant": "solid",
+                          "onClick": "saySomething"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Button",
+                          "label": "Success",
+                          "tone": "success",
+                          "variant": "solid",
+                          "icon": "check",
+                          "onClick": "saySomething"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Button",
+                          "label": "Warning",
+                          "tone": "warning",
+                          "variant": "outline",
+                          "onClick": "saySomething"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Button",
+                          "label": "Danger",
+                          "tone": "danger",
+                          "variant": "solid",
+                          "icon": "trash",
+                          "onClick": "deleteThing"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Button",
+                          "label": "Ghost",
+                          "tone": "secondary",
+                          "variant": "ghost",
+                          "onClick": "saySomething"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Row",
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Dropdown",
+                      "children": [
+                        {
+                          "type": "Dropdown",
+                          "label": "Actions",
+                          "tone": "primary",
+                          "icon": "settings",
+                          "items": [
+                            {
+                              "label": "Edit",
+                              "icon": "edit",
+                              "onClick": "saySomething"
+                            },
+                            {
+                              "label": "Duplicate",
+                              "icon": "plus",
+                              "onClick": "saySomething"
+                            },
+                            {
+                              "divider": true,
+                              "label": ""
+                            },
+                            {
+                              "label": "Delete",
+                              "icon": "trash",
+                              "tone": "danger",
+                              "onClick": "deleteThing"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 8,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Pagination",
+                      "subtitle": "Current page (state.currentPage): {{ state.currentPage }}",
+                      "children": [
+                        {
+                          "type": "Pagination",
+                          "total": 250,
+                          "page": "{{ state.currentPage }}",
+                          "pageSize": 10,
+                          "onPage": "changePage"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Feedback components",
+          "children": [
+            {
+              "type": "Row",
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Progress bars",
+                      "children": [
+                        {
+                          "type": "Progress",
+                          "value": 35,
+                          "tone": "primary",
+                          "label": "Indexing",
+                          "showValue": true
+                        },
+                        {
+                          "type": "Progress",
+                          "value": 72,
+                          "tone": "success",
+                          "label": "Backup",
+                          "showValue": true
+                        },
+                        {
+                          "type": "Progress",
+                          "value": 91,
+                          "tone": "danger",
+                          "label": "Disk full",
+                          "showValue": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Tracker (uptime)",
+                      "children": [
+                        {
+                          "type": "Tracker",
+                          "cells": [
+                            {
+                              "tone": "success"
+                            },
+                            {
+                              "tone": "success"
+                            },
+                            {
+                              "tone": "warning"
+                            },
+                            {
+                              "tone": "success"
+                            },
+                            {
+                              "tone": "success"
+                            },
+                            {
+                              "tone": "success"
+                            },
+                            {
+                              "tone": "danger"
+                            },
+                            {
+                              "tone": "success"
+                            },
+                            {
+                              "tone": "success"
+                            },
+                            {
+                              "tone": "success"
+                            },
+                            {
+                              "tone": "success"
+                            },
+                            {
+                              "tone": "success"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 4,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Skeleton + Spinner",
+                      "children": [
+                        {
+                          "type": "Skeleton",
+                          "lines": 3
+                        },
+                        {
+                          "type": "Divider"
+                        },
+                        {
+                          "type": "Spinner",
+                          "tone": "primary"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Display primitives",
+          "children": [
+            {
+              "type": "Card",
+              "children": [
+                {
+                  "type": "Heading",
+                  "content": "Headings — level 1 to 5",
+                  "level": 3
+                },
+                {
+                  "type": "Heading",
+                  "content": "Heading 1",
+                  "level": 1
+                },
+                {
+                  "type": "Heading",
+                  "content": "Heading 2",
+                  "level": 2
+                },
+                {
+                  "type": "Heading",
+                  "content": "Heading 3",
+                  "level": 3
+                },
+                {
+                  "type": "Heading",
+                  "content": "Heading 4",
+                  "level": 4
+                },
+                {
+                  "type": "Heading",
+                  "content": "Heading 5",
+                  "level": 5
+                },
+                {
+                  "type": "Divider",
+                  "label": "Text variants"
+                },
+                {
+                  "type": "Text",
+                  "content": "Default text"
+                },
+                {
+                  "type": "Text",
+                  "content": "Muted text",
+                  "muted": true
+                },
+                {
+                  "type": "Text",
+                  "content": "Bold text",
+                  "weight": "bold"
+                },
+                {
+                  "type": "Text",
+                  "content": "Large text",
+                  "size": "lg"
+                },
+                {
+                  "type": "Divider",
+                  "label": "Badges + tags"
+                },
+                {
+                  "type": "Row",
+                  "children": [
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "primary",
+                          "tone": "primary"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "success",
+                          "tone": "success"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "warning",
+                          "tone": "warning"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "solid red",
+                          "tone": "danger",
+                          "soft": false
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "pill",
+                          "tone": "info",
+                          "pill": true
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Tag",
+                          "label": "design",
+                          "tone": "purple",
+                          "icon": "star"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Tag",
+                          "label": "react",
+                          "tone": "info"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Divider",
+                  "label": "Avatars + indicator"
+                },
+                {
+                  "type": "Row",
+                  "children": [
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Avatar",
+                          "label": "AB",
+                          "tone": "primary",
+                          "size": "lg"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Avatar",
+                          "label": "CD",
+                          "tone": "success"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Avatar",
+                          "label": "EF",
+                          "tone": "warning",
+                          "size": "sm"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "AvatarList",
+                          "items": [
+                            {
+                              "label": "Alice",
+                              "tone": "primary"
+                            },
+                            {
+                              "label": "Bob",
+                              "tone": "success"
+                            },
+                            {
+                              "label": "Carol",
+                              "tone": "warning"
+                            },
+                            {
+                              "label": "Dan",
+                              "tone": "info"
+                            },
+                            {
+                              "label": "Eve",
+                              "tone": "danger"
+                            }
+                          ],
+                          "max": 4,
+                          "stacked": true
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Indicator",
+                          "icon": "bell",
+                          "count": 3,
+                          "tone": "danger",
+                          "pulse": true
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "children": [
+                        {
+                          "type": "Indicator",
+                          "icon": "mail",
+                          "count": "12+",
+                          "tone": "primary"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Accordion",
+          "children": [
+            {
+              "type": "Accordion",
+              "multiple": false,
+              "items": [
+                {
+                  "title": "What is this gallery?",
+                  "body": "It's a single page that uses every component the builder ships, so you can see them all in action.",
+                  "defaultOpen": true
+                },
+                {
+                  "title": "How do JS handlers work?",
+                  "body": "Page-level on: { name: '...JS source...' } maps a name to a handler. Components call it via onClick / onSubmit / onPage / onItemClick. Inside, you have api(name, args), refresh(name), navigate(path), toast.x, set({ key: value }), confirm(msg), prompt(msg), now(). Plus state, data, cfg, me, page in scope."
+                },
+                {
+                  "title": "How do data bindings work?",
+                  "body": "Declare data sources at the top of the page: { d: { source: 'api-name', refresh: '30s' } }. Reference them anywhere with {{ data.d.path.to.value }}. Per-row scope adds row when iterating tables."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Markdown + Code",
+          "children": [
+            {
+              "type": "Row",
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Markdown",
+                      "children": [
+                        {
+                          "type": "Markdown",
+                          "content": "## A heading\n\nMarkdown is rendered through `marked` and sanitized with DOMPurify.\n\n- Bullet one\n- Bullet two\n- **Bold** and *italic*\n\n[A link](#)"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Code block",
+                      "children": [
+                        {
+                          "type": "Code",
+                          "language": "javascript",
+                          "content": "// JS handler example — runs when the form submits\nif (!state.formName) {\n  toast.error('Name is required');\n  return;\n}\nconst r = await api('users/create', { name: state.formName });\nif (r.ok) {\n  toast.success('Created');\n  set({ formName: '', formMessage: '' });\n  refresh('users');\n} else {\n  toast.error(r.error);\n}"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Grid (CSS Grid container)",
+          "description": "Use Grid when you want N evenly-sized cells without Bootstrap row math.",
+          "children": [
+            {
+              "type": "Heading",
+              "content": "Grid: cols=4, gap=md",
+              "level": 4
+            },
+            {
+              "type": "Grid",
+              "cols": 4,
+              "gap": "md",
+              "children": [
+                {
+                  "type": "Card",
+                  "title": "1",
+                  "children": [
+                    {
+                      "type": "Text",
+                      "content": "Cell"
+                    }
+                  ]
+                },
+                {
+                  "type": "Card",
+                  "title": "2",
+                  "children": [
+                    {
+                      "type": "Text",
+                      "content": "Cell"
+                    }
+                  ]
+                },
+                {
+                  "type": "Card",
+                  "title": "3",
+                  "children": [
+                    {
+                      "type": "Text",
+                      "content": "Cell"
+                    }
+                  ]
+                },
+                {
+                  "type": "Card",
+                  "title": "4",
+                  "children": [
+                    {
+                      "type": "Text",
+                      "content": "Cell"
+                    }
+                  ]
+                },
+                {
+                  "type": "Card",
+                  "title": "5",
+                  "children": [
+                    {
+                      "type": "Text",
+                      "content": "Cell"
+                    }
+                  ]
+                },
+                {
+                  "type": "Card",
+                  "title": "6",
+                  "children": [
+                    {
+                      "type": "Text",
+                      "content": "Cell"
+                    }
+                  ]
+                },
+                {
+                  "type": "Card",
+                  "title": "7",
+                  "children": [
+                    {
+                      "type": "Text",
+                      "content": "Cell"
+                    }
+                  ]
+                },
+                {
+                  "type": "Card",
+                  "title": "8",
+                  "children": [
+                    {
+                      "type": "Text",
+                      "content": "Cell"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Empty state",
+          "children": [
+            {
+              "type": "Card",
+              "padded": false,
+              "children": [
+                {
+                  "type": "Empty",
+                  "title": "Nothing here yet",
+                  "description": "An empty state with an icon. Useful for blank lists.",
+                  "icon": "file"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Section",
+          "title": "Modal",
+          "description": "Triggered from the page header button. Set state.modalOpen to true to show.",
+          "children": [
+            {
+              "type": "Modal",
+              "open": "modalOpen",
+              "title": "Hello from a modal",
+              "size": "md",
+              "centered": true,
+              "closeLabel": "Close",
+              "children": [
+                {
+                  "type": "Text",
+                  "content": "This modal is rendered by the runtime when state.modalOpen is true."
+                },
+                {
+                  "type": "Divider"
+                },
+                {
+                  "type": "Form",
+                  "submitLabel": "Save",
+                  "cancelLabel": "Cancel",
+                  "children": [
+                    {
+                      "type": "Input",
+                      "label": "Inside-modal field",
+                      "placeholder": "type something…",
+                      "bind": "formMessage"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
