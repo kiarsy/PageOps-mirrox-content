@@ -20,22 +20,21 @@
           "tone": "info"
         },
         {
-          "type": "Row",
-          "deck": true,
+          "type": "If",
+          "test": "{{ state.loading }}",
           "children": [
             {
-              "type": "If",
-              "test": "{{ state.loading }}",
-              "children": [
-                {
-                  "type": "Skeleton",
-                  "width": "100%",
-                  "height": "12px",
-                  "lines": 3
-                }
-              ]
+              "type": "Skeleton",
+              "width": "100%",
+              "height": "12px",
+              "lines": 3
             }
           ]
+        },
+        {
+          "type": "If",
+          "test": "{{ !state.loading }}",
+          "children": []
         }
       ]
     },
