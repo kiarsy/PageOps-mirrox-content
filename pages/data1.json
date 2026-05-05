@@ -77,10 +77,6 @@
                               "as": "action",
                               "children": [
                                 {
-                                  "type": "Text",
-                                  "content": "{{ action.name + \"@\" + action.head_branch }}"
-                                },
-                                {
                                   "type": "Link",
                                   "label": "{{ action.name + \" \" + action.head_branch }}",
                                   "href": "#",
