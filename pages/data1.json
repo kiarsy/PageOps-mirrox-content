@@ -12,16 +12,8 @@
   "tree": [
     {
       "type": "Page",
-      "pretitle": "New",
-      "title": "Untitled page",
-      "subtitle": "Drag components from the palette to get started.",
+      "title": "Cnema Monitor",
       "children": [
-        {
-          "type": "Alert",
-          "title": "Heads up",
-          "description": "Something to know.",
-          "tone": "info"
-        },
         {
           "type": "If",
           "test": "{{ state.loading }}",
