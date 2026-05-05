@@ -2,7 +2,18 @@
   "title": "Untitled page",
   "path": "/untitled",
   "state": {},
-  "data": {},
+  "data": {
+    "users": [
+      {
+        "code": 1,
+        "name": "Hi1"
+      },
+      {
+        "code": 1,
+        "name": "Hi2"
+      }
+    ]
+  },
   "on": {},
   "tree": [
     {
