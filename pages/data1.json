@@ -27,6 +27,11 @@
           "title": "Heads up",
           "description": "Something to know.",
           "tone": "info"
+        },
+        {
+          "type": "Code",
+          "content": "console.log(\"hi\")",
+          "language": "javascript"
         }
       ]
     },
