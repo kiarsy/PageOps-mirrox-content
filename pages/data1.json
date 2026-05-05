@@ -1,0 +1,16 @@
+{
+  "title": "Untitled page",
+  "path": "/untitled",
+  "state": {},
+  "data": {},
+  "on": {},
+  "tree": [
+    {
+      "type": "Page",
+      "pretitle": "New",
+      "title": "Untitled page",
+      "subtitle": "Drag components from the palette to get started.",
+      "children": []
+    }
+  ]
+}
