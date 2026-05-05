@@ -50,37 +50,6 @@
       ]
     },
     {
-      "type": "Table",
-      "rows": "{{data.user}}",
-      "columns": [
-        {
-          "field": "name",
-          "label": "Name",
-          "render": "text"
-        },
-        {
-          "field": "status",
-          "label": "Status",
-          "render": "badge",
-          "tone": "success"
-        }
-      ]
-    },
-    {
-      "type": "Alert",
-      "title": "Heads up",
-      "description": "Something to know.",
-      "tone": "success",
-      "icon": "check",
-      "dismissible": true
-    },
-    {
-      "type": "Indicator",
-      "icon": "bell",
-      "count": 3,
-      "tone": "danger"
-    },
-    {
       "type": "Tracker",
       "cells": [
         {
@@ -175,12 +144,6 @@
         }
       ],
       "size": "md"
-    },
-    {
-      "type": "Empty",
-      "title": "Nothing here yet",
-      "description": "Get started by adding an item.",
-      "icon": "file"
     }
   ]
 }
