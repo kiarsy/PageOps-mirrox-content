@@ -83,7 +83,7 @@
                       "value": "{{ data.d.metrics.users || \"loading\" }}",
                       "icon": "users",
                       "tone": "primary",
-                      "delta": 4.2,
+                      "delta": "{{ data.d.metrics.users || \"loading\" }}",
                       "deltaLabel": "vs. last week"
                     }
                   ]
