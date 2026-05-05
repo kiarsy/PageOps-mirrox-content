@@ -212,6 +212,13 @@
       "width": "100%",
       "height": "12px",
       "lines": 3
+    },
+    {
+      "type": "Button",
+      "label": "Click me",
+      "tone": "primary",
+      "href": "modalOpen",
+      "onClick": "modalOpen"
     }
   ]
 }
