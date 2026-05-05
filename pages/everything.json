@@ -13,7 +13,7 @@
   },
   "data": {
     "repos": {
-      "source": "demo-services",
+      "source": "cnema-get-repos",
       "loadOn": "page-load"
     }
   },
