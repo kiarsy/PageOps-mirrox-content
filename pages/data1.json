@@ -21,7 +21,50 @@
       "pretitle": "New",
       "title": "Untitled page",
       "subtitle": "Drag components from the palette to get started.",
-      "children": []
+      "children": [
+        {
+          "type": "Alert",
+          "title": "Heads up",
+          "description": "Something to know.",
+          "tone": "info"
+        }
+      ]
+    },
+    {
+      "type": "Row",
+      "deck": true,
+      "children": [
+        {
+          "type": "Col",
+          "lg": 2,
+          "children": []
+        },
+        {
+          "type": "Col",
+          "lg": 2,
+          "children": []
+        },
+        {
+          "type": "Col",
+          "lg": 2,
+          "children": []
+        },
+        {
+          "type": "Col",
+          "lg": 2,
+          "children": []
+        },
+        {
+          "type": "Col",
+          "lg": 2,
+          "children": []
+        },
+        {
+          "type": "Col",
+          "lg": 2,
+          "children": []
+        }
+      ]
     }
   ]
 }
