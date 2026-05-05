@@ -67,6 +67,14 @@
       ]
     },
     {
+      "type": "Alert",
+      "title": "Heads up",
+      "description": "Something to know.",
+      "tone": "success",
+      "icon": "check",
+      "dismissible": true
+    },
+    {
       "type": "Indicator",
       "icon": "bell",
       "count": 3,
