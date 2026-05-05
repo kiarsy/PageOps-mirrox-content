@@ -3,16 +3,17 @@
   "path": "/untitled",
   "state": {},
   "data": {
-    "users": [
-      {
+    "repos": {
+      "0": {
         "code": 1,
         "name": "Hi1"
       },
-      {
+      "1": {
         "code": 1,
         "name": "Hi2"
-      }
-    ]
+      },
+      "source": "cnema-get-repos"
+    }
   },
   "on": {},
   "tree": [
@@ -27,192 +28,12 @@
           "title": "Heads up",
           "description": "Something to know.",
           "tone": "info"
-        },
-        {
-          "type": "Markdown",
-          "content": "## Heading\n\nSome **markdown** content."
-        },
-        {
-          "type": "Code",
-          "content": "console.log(\"hi\")",
-          "language": "javascript"
-        },
-        {
-          "type": "Code",
-          "content": "console.log(\"hi\")",
-          "language": "javascript"
         }
       ]
     },
     {
       "type": "Row",
       "deck": true,
-      "children": [
-        {
-          "type": "Col",
-          "lg": 2,
-          "children": [
-            {
-              "type": "Markdown",
-              "content": "## Heading\n\nSome **markdown** content."
-            },
-            {
-              "type": "Input",
-              "label": "Field",
-              "placeholder": "Enter something…",
-              "bind": "value",
-              "inputType": "text"
-            }
-          ]
-        },
-        {
-          "type": "Col",
-          "lg": 2,
-          "children": [
-            {
-              "type": "Textarea",
-              "label": "Field",
-              "placeholder": "Enter something…",
-              "bind": "value",
-              "rows": 3
-            }
-          ]
-        },
-        {
-          "type": "Col",
-          "lg": 2,
-          "children": [
-            {
-              "type": "Select",
-              "label": "Field",
-              "bind": "value",
-              "options": [
-                {
-                  "label": "Option A",
-                  "value": "a"
-                },
-                {
-                  "label": "Option B",
-                  "value": "b"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Col",
-          "lg": 2,
-          "children": [
-            {
-              "type": "Switch",
-              "label": "Toggle me",
-              "bind": "enabled"
-            }
-          ]
-        },
-        {
-          "type": "Col",
-          "lg": 2,
-          "children": [
-            {
-              "type": "Checkbox",
-              "label": "Check me",
-              "bind": "agree"
-            }
-          ]
-        },
-        {
-          "type": "Col",
-          "lg": 2,
-          "children": [
-            {
-              "type": "Form",
-              "submitLabel": "Submit",
-              "cancelLabel": "Cancel",
-              "children": [
-                {
-                  "type": "KeyValue",
-                  "items": [
-                    {
-                      "key": "Name",
-                      "value": "Acme"
-                    },
-                    {
-                      "key": "Status",
-                      "value": "Active"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "StatCard",
-              "label": "Metric",
-              "value": 0,
-              "icon": "chart",
-              "tone": "primary"
-            },
-            {
-              "type": "Badge",
-              "label": "New",
-              "tone": "primary"
-            },
-            {
-              "type": "Timeline",
-              "items": [
-                {
-                  "title": "Event one",
-                  "description": "Something happened",
-                  "time": "5m ago",
-                  "tone": "primary"
-                },
-                {
-                  "title": "Event two",
-                  "description": "Then this",
-                  "time": "1h ago",
-                  "tone": "success"
-                }
-              ]
-            },
-            {
-              "type": "AvatarList",
-              "items": [
-                {
-                  "label": "Alice",
-                  "tone": "primary"
-                },
-                {
-                  "label": "Bob",
-                  "tone": "success"
-                },
-                {
-                  "label": "Carol",
-                  "tone": "warning"
-                },
-                {
-                  "label": "Dan",
-                  "tone": "info"
-                }
-              ],
-              "stacked": true
-            }
-          ]
-        },
-        {
-          "type": "StatCard",
-          "label": "Metric",
-          "value": 0,
-          "icon": "chart",
-          "tone": "primary"
-        }
-      ]
-    },
-    {
-      "type": "Modal",
-      "open": "modalOpen",
-      "title": "Modal title",
-      "body": "Modal body content.",
-      "size": "md",
       "children": []
     }
   ]
