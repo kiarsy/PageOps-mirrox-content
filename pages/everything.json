@@ -131,6 +131,11 @@
                       "subtitle": "% of total requests"
                     }
                   ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": []
                 }
               ]
             }
