@@ -78,7 +78,7 @@
                               "children": [
                                 {
                                   "type": "Html",
-                                  "content": "{{ action.name+\"/\"+action.head_branch+\"</br>\"+action.display_title }}",
+                                  "content": "{{ <a href=\"action.html_url\">action.name+\"/\"+action.head_branch+\"</br>\"+action.display_title <a/>}}",
                                   "children": []
                                 }
                               ]
