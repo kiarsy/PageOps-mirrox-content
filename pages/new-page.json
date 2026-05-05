@@ -168,6 +168,31 @@
             {
               "type": "Spinner",
               "tone": "primary"
+            },
+            {
+              "type": "Col",
+              "lg": 6,
+              "children": [
+                {
+                  "type": "Alert",
+                  "title": "Heads up",
+                  "description": "Something to know.",
+                  "tone": "info"
+                }
+              ]
+            },
+            {
+              "type": "Col",
+              "lg": 6,
+              "children": [
+                {
+                  "type": "Progress",
+                  "value": 60,
+                  "tone": "primary",
+                  "label": "Progress",
+                  "showValue": true
+                }
+              ]
             }
           ]
         }
