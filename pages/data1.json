@@ -82,7 +82,7 @@
                                 },
                                 {
                                   "type": "Link",
-                                  "label": "{{ action.name }}",
+                                  "label": "{{ action.name + \" \" + action.head_branch }}",
                                   "href": "#",
                                   "tone": "primary"
                                 },
