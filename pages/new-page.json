@@ -14,9 +14,9 @@
           "lg": 2,
           "children": [
             {
-              "type": "Avatar",
-              "label": "JD",
-              "tone": "primary"
+              "type": "Card",
+              "title": "Repos",
+              "children": []
             }
           ],
           "span": 2,
@@ -28,9 +28,9 @@
           "lg": 2,
           "children": [
             {
-              "type": "Avatar",
-              "label": "JD",
-              "tone": "primary"
+              "type": "Card",
+              "title": "Services",
+              "children": []
             }
           ],
           "span": 2,
