@@ -43,28 +43,28 @@
               "label": "Click me",
               "tone": "primary",
               "onClick": "loadGithub()"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "Row",
-      "deck": true,
-      "children": [
-        {
-          "type": "For",
-          "items": "{{ state.repos }}",
-          "as": "row",
-          "children": [
+            },
             {
-              "type": "Col",
-              "lg": 2,
+              "type": "Row",
+              "deck": true,
               "children": [
                 {
-                  "type": "Card",
-                  "title": "{{ row.name }}",
-                  "children": []
+                  "type": "For",
+                  "items": "{{ state.repos }}",
+                  "as": "row",
+                  "children": [
+                    {
+                      "type": "Col",
+                      "lg": 2,
+                      "children": [
+                        {
+                          "type": "Card",
+                          "title": "{{ row.name }}",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
