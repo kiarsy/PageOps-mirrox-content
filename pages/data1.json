@@ -87,11 +87,6 @@
                                     {
                                       "type": "Col",
                                       "lg": 3,
-                                      "children": []
-                                    },
-                                    {
-                                      "type": "Col",
-                                      "lg": 3,
                                       "children": [
                                         {
                                           "type": "Text",
