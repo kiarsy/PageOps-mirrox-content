@@ -197,6 +197,20 @@
           ]
         }
       ]
+    },
+    {
+      "type": "Modal",
+      "open": "modalOpen",
+      "title": "Modal title",
+      "body": "Modal body content.",
+      "size": "md",
+      "children": []
+    },
+    {
+      "type": "Skeleton",
+      "width": "100%",
+      "height": "12px",
+      "lines": 3
     }
   ]
 }
