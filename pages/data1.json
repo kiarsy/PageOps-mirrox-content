@@ -66,6 +66,11 @@
                           "title": "{{ row.name }}",
                           "children": [
                             {
+                              "type": "Heading",
+                              "content": "Actions",
+                              "level": 2
+                            },
+                            {
                               "type": "For",
                               "items": "{{ row.lastActions }}",
                               "as": "actions",
