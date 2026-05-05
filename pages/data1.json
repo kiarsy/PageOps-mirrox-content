@@ -73,8 +73,12 @@
                             {
                               "type": "For",
                               "items": "{{ row.lastActions }}",
-                              "as": "actions",
+                              "as": "action",
                               "children": [
+                                {
+                                  "type": "Text",
+                                  "content": "action.name"
+                                },
                                 {
                                   "type": "Text",
                                   "content": "{{ action.name }}"
