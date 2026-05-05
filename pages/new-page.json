@@ -6,114 +6,121 @@
   "on": {},
   "tree": [
     {
-      "type": "Page",
-      "pretitle": "New",
-      "title": "new-page",
-      "subtitle": "Drag components from the palette to get started.",
+      "type": "Row",
+      "deck": true,
       "children": [
         {
-          "type": "Breadcrumb",
-          "items": [
-            {
-              "label": "Home",
-              "href": "/"
-            },
-            {
-              "label": "Section"
-            },
-            {
-              "label": "Page"
-            }
-          ],
-          "children": []
-        },
-        {
-          "type": "Breadcrumb",
-          "items": [
-            {
-              "label": "Home",
-              "href": "/"
-            },
-            {
-              "label": "Section"
-            },
-            {
-              "label": "Page"
-            }
-          ]
-        },
-        {
-          "type": "Row",
-          "deck": true,
+          "type": "Col",
+          "lg": 5,
           "children": [
             {
-              "type": "Tabs",
-              "tabs": [
-                {
-                  "label": "Tab 1",
-                  "children": []
-                },
-                {
-                  "label": "Tab 2",
-                  "children": []
-                }
-              ]
-            },
-            {
-              "type": "Section",
-              "title": "Section",
-              "children": [
-                {
-                  "type": "Row",
-                  "deck": true,
-                  "children": [
-                    {
-                      "type": "Col",
-                      "lg": 12,
-                      "children": [
-                        {
-                          "type": "List",
-                          "items": [
-                            {
-                              "title": "First item",
-                              "subtitle": "A subtitle",
-                              "icon": "circle"
-                            },
-                            {
-                              "title": "Second item",
-                              "subtitle": "Another one",
-                              "icon": "circle"
-                            }
-                          ]
-                        }
-                      ],
-                      "span": 12,
-                      "md": 12,
-                      "sm": 12
-                    },
-                    {
-                      "type": "Row",
-                      "deck": true,
-                      "children": [
-                        {
-                          "type": "Tag",
-                          "label": "tag",
-                          "tone": "secondary"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "Row",
-                  "deck": true,
-                  "children": []
-                }
-              ]
+              "type": "Avatar",
+              "label": "JD",
+              "tone": "primary"
             }
-          ]
+          ],
+          "span": 5,
+          "md": 5,
+          "sm": 5
+        },
+        {
+          "type": "Col",
+          "lg": 5,
+          "children": [
+            {
+              "type": "Avatar",
+              "label": "JD",
+              "tone": "primary"
+            }
+          ],
+          "span": 5,
+          "md": 5,
+          "sm": 5
+        },
+        {
+          "type": "Button",
+          "label": "Click me",
+          "tone": "info",
+          "icon": "check"
         }
       ]
+    },
+    {
+      "type": "Table",
+      "rows": [],
+      "columns": [
+        {
+          "field": "name",
+          "label": "Name",
+          "render": "text"
+        },
+        {
+          "field": "status",
+          "label": "Status",
+          "render": "badge",
+          "tone": "success"
+        }
+      ]
+    },
+    {
+      "type": "Dropdown",
+      "label": "Actions",
+      "tone": "primary",
+      "items": [
+        {
+          "label": "Edit",
+          "icon": "edit"
+        },
+        {
+          "label": "Delete",
+          "icon": "trash",
+          "tone": "danger"
+        },
+        {
+          "divider": true,
+          "label": ""
+        },
+        {
+          "label": "Settings",
+          "icon": "settings"
+        }
+      ],
+      "icon": "activity",
+      "variant": "ghost"
+    },
+    {
+      "type": "List",
+      "items": [
+        {
+          "title": "First item",
+          "subtitle": "A subtitle",
+          "icon": "circle"
+        },
+        {
+          "title": "Second item",
+          "subtitle": "Another one",
+          "icon": "circle"
+        }
+      ]
+    },
+    {
+      "type": "Chart",
+      "mode": "line",
+      "series": "[1,2,3]",
+      "labels": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun",
+        "Mon",
+        "Tue"
+      ],
+      "tone": "primary",
+      "smooth": true,
+      "height": 240
     }
   ]
 }
