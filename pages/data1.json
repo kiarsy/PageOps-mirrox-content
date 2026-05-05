@@ -16,7 +16,7 @@
     }
   },
   "on": {
-    "handler1": "// write your handler here\ntoast.info(\"called\");\nvar repos = await api(\"cnema-get-repos\");\n\nrepos = await Promise.all(\n  repos.data.map(async (it) => {\n    const lastActions = await api(\"cnema-get-actions\", {\n      repo: it.name,\n      per_page: 5\n    });\n\n    return {\n      ...it,\n      lastActions: lastActions.data\n    };\n  })\n);\n\nconsole.log(x);"
+    "handler1": "// write your handler here\ntoast.info(\"called\");\nvar repos = await api(\"cnema-get-repos\");\n\nrepos = await Promise.all(\n  repos.data.map(async (it) => {\n    const lastActions = await api(\"cnema-get-actions\", {\n      repo: it.name,\n      per_page: 5\n    });\n\n    return {\n      ...it,\n      lastActions: lastActions.data\n    };\n  })\n);\n\nconsole.log(repos);"
   },
   "tree": [
     {
