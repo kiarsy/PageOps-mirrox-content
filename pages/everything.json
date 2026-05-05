@@ -13,7 +13,7 @@
   },
   "data": {
     "d": {
-      "source": "/demo-dashboard",
+      "source": "/demo-services",
       "refresh": "60s"
     }
   },
