@@ -1,7 +1,10 @@
 name: cnema-get-actions
 method: GET
-url: https://api.github.com/repos/eleos-cnema/{repo}/actions/runs?per_page=1
+url: https://api.github.com/repos/eleos-cnema/{repo}/actions/runs
 auth: github
 params:
   repo:
     in: path
+    required: true
+  per_page:
+    in: query
