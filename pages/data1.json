@@ -45,7 +45,7 @@
       "children": [
         {
           "type": "For",
-          "items": "{{ data.repos }}",
+          "items": "{{ handler1() }}",
           "as": "row",
           "children": [
             {
