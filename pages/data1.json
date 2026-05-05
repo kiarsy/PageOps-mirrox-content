@@ -53,43 +53,37 @@
               "deck": true,
               "children": [
                 {
-                  "type": "Col",
-                  "lg": 12,
+                  "type": "For",
+                  "items": "{{ state.repos }}",
+                  "as": "row",
                   "children": [
                     {
-                      "type": "For",
-                      "items": "{{ state.repos }}",
-                      "as": "row",
+                      "type": "Col",
+                      "lg": 2,
                       "children": [
                         {
-                          "type": "Col",
-                          "lg": 2,
+                          "type": "Card",
+                          "title": "{{ row.name }}",
                           "children": [
                             {
-                              "type": "Card",
-                              "title": "{{ row.name }}",
+                              "type": "For",
+                              "items": "{{ row.lastActions }}",
+                              "as": "actions",
                               "children": [
                                 {
-                                  "type": "For",
-                                  "items": "{{ row.lastActions }}",
-                                  "as": "actions",
-                                  "children": [
-                                    {
-                                      "type": "Text",
-                                      "content": "{{ action.name }}"
-                                    }
-                                  ]
-                                },
+                                  "type": "Text",
+                                  "content": "{{ action.name }}"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "For",
+                              "items": "{{ row.openPullRequests }}",
+                              "as": "pr",
+                              "children": [
                                 {
-                                  "type": "For",
-                                  "items": "{{ row.openPullRequests }}",
-                                  "as": "pr",
-                                  "children": [
-                                    {
-                                      "type": "Text",
-                                      "content": "{{ pr.title }}"
-                                    }
-                                  ]
+                                  "type": "Text",
+                                  "content": "{{ pr.title }}"
                                 }
                               ]
                             }
