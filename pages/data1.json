@@ -34,7 +34,26 @@
     {
       "type": "Row",
       "deck": true,
-      "children": []
+      "children": [
+        {
+          "type": "For",
+          "items": "{{ data.repos }}",
+          "as": "row",
+          "children": [
+            {
+              "type": "Col",
+              "lg": 2,
+              "children": [
+                {
+                  "type": "Card",
+                  "title": "{{ row.name }}",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
