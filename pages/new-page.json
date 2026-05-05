@@ -51,7 +51,7 @@
     },
     {
       "type": "Table",
-      "rows": [],
+      "rows": "{{data.user}}",
       "columns": [
         {
           "field": "name",
@@ -65,66 +65,6 @@
           "tone": "success"
         }
       ]
-    },
-    {
-      "type": "Dropdown",
-      "label": "Actions",
-      "tone": "primary",
-      "items": [
-        {
-          "label": "Edit",
-          "icon": "edit"
-        },
-        {
-          "label": "Delete",
-          "icon": "trash",
-          "tone": "danger"
-        },
-        {
-          "divider": true,
-          "label": ""
-        },
-        {
-          "label": "Settings",
-          "icon": "settings"
-        }
-      ],
-      "icon": "activity",
-      "variant": "ghost"
-    },
-    {
-      "type": "List",
-      "items": [
-        {
-          "title": "First item",
-          "subtitle": "A subtitle",
-          "icon": "circle"
-        },
-        {
-          "title": "Second item",
-          "subtitle": "Another one",
-          "icon": "circle"
-        }
-      ]
-    },
-    {
-      "type": "Chart",
-      "mode": "line",
-      "series": "[1,2,3]",
-      "labels": [
-        "Mon",
-        "Tue",
-        "Wed",
-        "Thu",
-        "Fri",
-        "Sat",
-        "Sun",
-        "Mon",
-        "Tue"
-      ],
-      "tone": "primary",
-      "smooth": true,
-      "height": 240
     }
   ]
 }
