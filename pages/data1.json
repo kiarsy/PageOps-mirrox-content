@@ -45,7 +45,7 @@
       "children": [
         {
           "type": "For",
-          "items": "{{ loadGithub() }}",
+          "items": "{{ state.repos }}",
           "as": "row",
           "children": [
             {
