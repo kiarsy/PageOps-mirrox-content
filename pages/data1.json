@@ -111,9 +111,81 @@
               "type": "Form",
               "submitLabel": "Submit",
               "cancelLabel": "Cancel",
-              "children": []
+              "children": [
+                {
+                  "type": "KeyValue",
+                  "items": [
+                    {
+                      "key": "Name",
+                      "value": "Acme"
+                    },
+                    {
+                      "key": "Status",
+                      "value": "Active"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "StatCard",
+              "label": "Metric",
+              "value": 0,
+              "icon": "chart",
+              "tone": "primary"
+            },
+            {
+              "type": "Badge",
+              "label": "New",
+              "tone": "primary"
+            },
+            {
+              "type": "Timeline",
+              "items": [
+                {
+                  "title": "Event one",
+                  "description": "Something happened",
+                  "time": "5m ago",
+                  "tone": "primary"
+                },
+                {
+                  "title": "Event two",
+                  "description": "Then this",
+                  "time": "1h ago",
+                  "tone": "success"
+                }
+              ]
+            },
+            {
+              "type": "AvatarList",
+              "items": [
+                {
+                  "label": "Alice",
+                  "tone": "primary"
+                },
+                {
+                  "label": "Bob",
+                  "tone": "success"
+                },
+                {
+                  "label": "Carol",
+                  "tone": "warning"
+                },
+                {
+                  "label": "Dan",
+                  "tone": "info"
+                }
+              ],
+              "stacked": true
             }
           ]
+        },
+        {
+          "type": "StatCard",
+          "label": "Metric",
+          "value": 0,
+          "icon": "chart",
+          "tone": "primary"
         }
       ]
     },
