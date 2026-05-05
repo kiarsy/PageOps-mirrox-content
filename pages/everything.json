@@ -80,7 +80,7 @@
                     {
                       "type": "StatCard",
                       "label": "Users",
-                      "value": "{{ data.d.metrics.users }}",
+                      "value": "{{ data.d.metrics.users || \"loading\" }}",
                       "icon": "users",
                       "tone": "primary",
                       "delta": 4.2,
