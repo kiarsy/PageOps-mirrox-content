@@ -10,7 +10,89 @@
       "pretitle": "New",
       "title": "new-page",
       "subtitle": "Drag components from the palette to get started.",
-      "children": []
+      "children": [
+        {
+          "type": "Breadcrumb",
+          "items": [
+            {
+              "label": "Home",
+              "href": "/"
+            },
+            {
+              "label": "Section"
+            },
+            {
+              "label": "Page"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "Row",
+          "deck": true,
+          "children": [
+            {
+              "type": "Tabs",
+              "tabs": [
+                {
+                  "label": "Tab 1",
+                  "children": []
+                },
+                {
+                  "label": "Tab 2",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "Section",
+              "title": "Section",
+              "children": [
+                {
+                  "type": "Row",
+                  "deck": true,
+                  "children": [
+                    {
+                      "type": "Col",
+                      "lg": 12,
+                      "children": [
+                        {
+                          "type": "List",
+                          "items": [
+                            {
+                              "title": "First item",
+                              "subtitle": "A subtitle",
+                              "icon": "circle"
+                            },
+                            {
+                              "title": "Second item",
+                              "subtitle": "Another one",
+                              "icon": "circle"
+                            }
+                          ]
+                        }
+                      ],
+                      "span": 12,
+                      "md": 12,
+                      "sm": 12
+                    },
+                    {
+                      "type": "Row",
+                      "deck": true,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "Row",
+                  "deck": true,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
