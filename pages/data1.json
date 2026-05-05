@@ -82,21 +82,11 @@
                                   "children": [
                                     {
                                       "type": "Col",
-                                      "lg": 3,
+                                      "lg": 12,
                                       "children": [
                                         {
                                           "type": "Text",
                                           "content": "{{ action.name+\"\"+action.head_branch+action.display_title }}"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "Col",
-                                      "lg": 3,
-                                      "children": [
-                                        {
-                                          "type": "Text",
-                                          "content": "{{ action.head_branch }}"
                                         }
                                       ]
                                     }
