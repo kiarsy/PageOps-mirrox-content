@@ -1,15 +1,23 @@
-# Demo API. Returns static data so the sample dashboard works without
-# any external endpoint. Replace `static:` with a real `url:` (and add
-# `auth: <secret-name>` after creating the secret in Settings) once you
-# have a real backend.
 name: demo-services
 method: GET
-url: ""
-cache: none
 description: Static demo services list — replace with a real URL when ready.
 static:
+  metrics:
+    users: Hi
   items:
-    - { id: "svc-1", name: "auth",    status: "ok",       version: "1.4.2" }
-    - { id: "svc-2", name: "billing", status: "ok",       version: "0.9.1" }
-    - { id: "svc-3", name: "search",  status: "degraded", version: "2.0.0" }
-    - { id: "svc-4", name: "media",   status: "down",     version: "1.0.0" }
+    - id: svc-1
+      name: auth
+      status: ok
+      version: 1.4.2
+    - id: svc-2
+      name: billing
+      status: ok
+      version: 0.9.1
+    - id: svc-3
+      name: search
+      status: degraded
+      version: 2.0.0
+    - id: svc-4
+      name: media
+      status: down
+      version: 1.0.0
