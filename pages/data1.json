@@ -94,8 +94,8 @@
                               "as": "pr",
                               "children": [
                                 {
-                                  "type": "Text",
-                                  "content": "{{ pr.title }}"
+                                  "type": "Html",
+                                  "content": "<a href=\"{{pr.html_url}}\">{{ pr.title}}<a/>"
                                 }
                               ]
                             }
