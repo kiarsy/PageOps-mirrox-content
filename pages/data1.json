@@ -16,7 +16,7 @@
     }
   },
   "on": {
-    "handler1": "// write your handler here\ntoast.info(\"called\");\n"
+    "handler1": "// write your handler here\ntoast.info(\"called\");\nvar x = await api(\"cnema-get-repos\");\n\nconsole.log(x);"
   },
   "tree": [
     {
