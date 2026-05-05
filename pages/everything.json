@@ -12,14 +12,14 @@
     "filterText": ""
   },
   "data": {
-    "d": {
+    "repos": {
       "source": "demo-services",
-      "refresh": "60s"
+      "loadOn": "page-load"
     }
   },
   "on": {
     "openModal": "set({ modalOpen: true })",
-    "refreshAll": "await refresh('d'); toast.success('Refreshed dashboard data')",
+    "refreshAll": "await refresh('repos'); toast.success('Refreshed dashboard data')",
     "submitForm": "if (!state.formName) { toast.error('Name is required'); return; } toast.success('Hello ' + state.formName + '!'); set({ formName: '', formMessage: '' })",
     "saySomething": "toast.info('Action triggered from a component handler.')",
     "deleteThing": "if (!await confirm('Are you sure?')) return; toast.warn('Deleted (pretend)')",
