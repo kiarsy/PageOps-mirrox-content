@@ -37,32 +37,83 @@
         {
           "type": "Col",
           "lg": 2,
-          "children": []
+          "children": [
+            {
+              "type": "Input",
+              "label": "Field",
+              "placeholder": "Enter something…",
+              "bind": "value",
+              "inputType": "text"
+            }
+          ]
         },
         {
           "type": "Col",
           "lg": 2,
-          "children": []
+          "children": [
+            {
+              "type": "Textarea",
+              "label": "Field",
+              "placeholder": "Enter something…",
+              "bind": "value",
+              "rows": 3
+            }
+          ]
         },
         {
           "type": "Col",
           "lg": 2,
-          "children": []
+          "children": [
+            {
+              "type": "Select",
+              "label": "Field",
+              "bind": "value",
+              "options": [
+                {
+                  "label": "Option A",
+                  "value": "a"
+                },
+                {
+                  "label": "Option B",
+                  "value": "b"
+                }
+              ]
+            }
+          ]
         },
         {
           "type": "Col",
           "lg": 2,
-          "children": []
+          "children": [
+            {
+              "type": "Switch",
+              "label": "Toggle me",
+              "bind": "enabled"
+            }
+          ]
         },
         {
           "type": "Col",
           "lg": 2,
-          "children": []
+          "children": [
+            {
+              "type": "Checkbox",
+              "label": "Check me",
+              "bind": "agree"
+            }
+          ]
         },
         {
           "type": "Col",
           "lg": 2,
-          "children": []
+          "children": [
+            {
+              "type": "Form",
+              "submitLabel": "Submit",
+              "cancelLabel": "Cancel",
+              "children": []
+            }
+          ]
         }
       ]
     },
