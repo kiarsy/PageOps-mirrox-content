@@ -87,6 +87,10 @@
                                         {
                                           "type": "Text",
                                           "content": "{{ action.name+\"/\"+action.head_branch+\":\"+action.display_title }}"
+                                        },
+                                        {
+                                          "type": "Html",
+                                          "content": "{{ action.name+\"/\"+action.head_branch+\"</br>\"+action.display_title }}"
                                         }
                                       ]
                                     }
