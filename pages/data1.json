@@ -34,15 +34,16 @@
         {
           "type": "If",
           "test": "{{ !state.loading }}",
-          "children": []
+          "children": [
+            {
+              "type": "Button",
+              "label": "Click me",
+              "tone": "primary",
+              "onClick": "loadGithub()"
+            }
+          ]
         }
       ]
-    },
-    {
-      "type": "Button",
-      "label": "Click me",
-      "tone": "primary",
-      "onClick": "loadGithub()"
     },
     {
       "type": "Row",
