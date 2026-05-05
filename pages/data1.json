@@ -29,6 +29,15 @@
           "tone": "info"
         },
         {
+          "type": "Markdown",
+          "content": "## Heading\n\nSome **markdown** content."
+        },
+        {
+          "type": "Code",
+          "content": "console.log(\"hi\")",
+          "language": "javascript"
+        },
+        {
           "type": "Code",
           "content": "console.log(\"hi\")",
           "language": "javascript"
@@ -43,6 +52,10 @@
           "type": "Col",
           "lg": 2,
           "children": [
+            {
+              "type": "Markdown",
+              "content": "## Heading\n\nSome **markdown** content."
+            },
             {
               "type": "Input",
               "label": "Field",
