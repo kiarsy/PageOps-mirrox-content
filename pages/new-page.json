@@ -79,6 +79,108 @@
       "icon": "bell",
       "count": 3,
       "tone": "danger"
+    },
+    {
+      "type": "Tracker",
+      "cells": [
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        },
+        {
+          "tone": "success"
+        }
+      ],
+      "size": "md"
+    },
+    {
+      "type": "Empty",
+      "title": "Nothing here yet",
+      "description": "Get started by adding an item.",
+      "icon": "file"
     }
   ]
 }
