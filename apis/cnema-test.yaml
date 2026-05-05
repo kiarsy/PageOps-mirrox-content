@@ -6,7 +6,7 @@ static:
     html_url: https://github.com/eleos-cnema/CNema.Shared
     updated_at: 2026-05-04T22:38:16Z
     created_at: 2026-04-26T16:55:40Z
-    lastUpdate:
+    lastUpdates:
       - name: Build and Publish NuGet Packages
         head_branch: main
         run_started_at: 2026-05-04T22:38:15Z
