@@ -1,0 +1,7 @@
+name: cnema-get-pull-requests
+method: GET
+url: https://api.github.com/repos/eleos-cnema/{repo}/pulls?state=open
+params:
+  repo:
+    in: path
+    required: true
