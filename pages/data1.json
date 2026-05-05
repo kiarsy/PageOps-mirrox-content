@@ -86,7 +86,7 @@
                                       "children": [
                                         {
                                           "type": "Text",
-                                          "content": "{{ action.name+\"\"+action.head_branch+action.display_title }}"
+                                          "content": "{{ action.name+\"/\"+action.head_branch+\":\"+action.display_title }}"
                                         }
                                       ]
                                     }
