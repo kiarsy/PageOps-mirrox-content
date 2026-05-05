@@ -15,7 +15,9 @@
       "source": "cnema-get-repos"
     }
   },
-  "on": {},
+  "on": {
+    "handler1": "// write your handler here\ntoast.info(\"called\");\n"
+  },
   "tree": [
     {
       "type": "Page",
@@ -30,6 +32,12 @@
           "tone": "info"
         }
       ]
+    },
+    {
+      "type": "Button",
+      "label": "Click me",
+      "tone": "primary",
+      "onClick": "handler1()"
     },
     {
       "type": "Row",
