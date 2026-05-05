@@ -217,7 +217,6 @@
       "type": "Button",
       "label": "Click me",
       "tone": "primary",
-      "href": "modalOpen",
       "onClick": "modalOpen"
     }
   ]
