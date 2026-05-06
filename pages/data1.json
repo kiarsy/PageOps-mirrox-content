@@ -170,9 +170,9 @@
                               "render": "badge"
                             },
                             {
-                              "field": "",
+                              "field": "<a>More</a><a>actions</a><a>PRs</a>",
                               "label": "",
-                              "render": "text"
+                              "render": "html"
                             }
                           ]
                         },
