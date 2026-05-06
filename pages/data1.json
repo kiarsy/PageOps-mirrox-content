@@ -147,7 +147,11 @@
                                       "children": [
                                         {
                                           "type": "Text",
-                                          "content": "{{ pr.id + \" \" + pr.title }}"
+                                          "content": "{{ pr.id  }}"
+                                        },
+                                        {
+                                          "type": "Text",
+                                          "content": "{{ pr.title }}"
                                         }
                                       ]
                                     }
