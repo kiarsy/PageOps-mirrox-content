@@ -311,9 +311,9 @@
                       "render": "text"
                     },
                     {
-                      "field": "title",
-                      "label": "",
-                      "render": "text"
+                      "field": "created_at",
+                      "label": "created_at",
+                      "render": "date"
                     }
                   ],
                   "striped": false,
