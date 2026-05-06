@@ -238,7 +238,7 @@
         {
           "type": "Spinner",
           "tone": "primary",
-          "visible": "{{ {{state.loading}} }}"
+          "visible": "{{ state.loading }}"
         },
         {
           "type": "Button",
