@@ -39,21 +39,6 @@
           "test": "{{ !state.loading }}",
           "children": [
             {
-              "type": "Breadcrumb",
-              "items": [
-                {
-                  "label": "Home",
-                  "href": "/"
-                },
-                {
-                  "label": "Section"
-                },
-                {
-                  "label": "Page"
-                }
-              ]
-            },
-            {
               "type": "Section",
               "title": "Statistics",
               "children": [
