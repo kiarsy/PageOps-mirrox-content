@@ -51,6 +51,19 @@
                           "title": "{{row.name}}",
                           "children": [
                             {
+                              "type": "Tabs",
+                              "tabs": [
+                                {
+                                  "label": "Actions",
+                                  "children": []
+                                },
+                                {
+                                  "label": "PRs",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
                               "type": "Dropdown",
                               "label": "Actions",
                               "tone": "primary",
