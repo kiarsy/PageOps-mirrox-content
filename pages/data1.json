@@ -322,7 +322,8 @@
                   "nowrap": true,
                   "sticky": false,
                   "size": "md",
-                  "rowHref": "{{ row.html_url }}"
+                  "rowHref": "{{ row.html_url }}",
+                  "rowOpenInNew": true
                 }
               ]
             },
