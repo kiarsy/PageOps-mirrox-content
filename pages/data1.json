@@ -229,7 +229,7 @@
                   "icon": "package"
                 }
               ],
-              "style": "pills",
+              "style": "tabs",
               "fill": false
             }
           ]
