@@ -84,7 +84,9 @@
                                     {
                                       "type": "Badge",
                                       "label": "Success",
-                                      "tone": "green"
+                                      "tone": "green",
+                                      "soft": false,
+                                      "pill": false
                                     },
                                     {
                                       "type": "Text",
