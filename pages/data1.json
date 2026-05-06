@@ -49,106 +49,107 @@
                         {
                           "type": "Section",
                           "title": "{{row.name}}",
-                          "children": []
-                        },
-                        {
-                          "type": "Card",
-                          "title": "{{row.name}}",
                           "children": [
                             {
-                              "type": "Tabs",
-                              "tabs": [
+                              "type": "Card",
+                              "title": "{{row.name}}",
+                              "children": [
                                 {
-                                  "label": "Actions",
-                                  "children": [
+                                  "type": "Tabs",
+                                  "tabs": [
                                     {
-                                      "type": "Table",
-                                      "rows": "{{ row.lastActions }}",
-                                      "columns": [
+                                      "label": "Actions",
+                                      "children": [
                                         {
-                                          "field": "conclusion",
-                                          "label": "Status",
-                                          "render": "badge",
-                                          "tone": "{{ value == 'success' ? 'success' : 'danger' }}"
-                                        },
-                                        {
-                                          "field": "head_branch",
-                                          "label": "branch",
-                                          "render": "text"
-                                        },
-                                        {
-                                          "field": "name",
-                                          "label": "Name",
-                                          "render": "text"
+                                          "type": "Table",
+                                          "rows": "{{ row.lastActions }}",
+                                          "columns": [
+                                            {
+                                              "field": "conclusion",
+                                              "label": "Status",
+                                              "render": "badge",
+                                              "tone": "{{ value == 'success' ? 'success' : 'danger' }}"
+                                            },
+                                            {
+                                              "field": "head_branch",
+                                              "label": "branch",
+                                              "render": "text"
+                                            },
+                                            {
+                                              "field": "name",
+                                              "label": "Name",
+                                              "render": "text"
+                                            }
+                                          ],
+                                          "striped": true,
+                                          "hover": true,
+                                          "bordered": false,
+                                          "borderless": true,
+                                          "nowrap": true
                                         }
-                                      ],
-                                      "striped": true,
-                                      "hover": true,
-                                      "bordered": false,
-                                      "borderless": true,
-                                      "nowrap": true
-                                    }
-                                  ]
-                                },
-                                {
-                                  "label": "PRs",
-                                  "children": [
+                                      ]
+                                    },
                                     {
-                                      "type": "Table",
-                                      "rows": "{{ row.openPullRequests }}",
-                                      "columns": [
+                                      "label": "PRs",
+                                      "children": [
                                         {
-                                          "field": "title",
-                                          "label": "title",
-                                          "render": "text"
-                                        },
-                                        {
-                                          "field": "base",
-                                          "label": "base",
-                                          "render": "text"
-                                        },
-                                        {
-                                          "field": "head",
-                                          "label": "head",
-                                          "render": "text"
+                                          "type": "Table",
+                                          "rows": "{{ row.openPullRequests }}",
+                                          "columns": [
+                                            {
+                                              "field": "title",
+                                              "label": "title",
+                                              "render": "text"
+                                            },
+                                            {
+                                              "field": "base",
+                                              "label": "base",
+                                              "render": "text"
+                                            },
+                                            {
+                                              "field": "head",
+                                              "label": "head",
+                                              "render": "text"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
                                   ]
                                 }
-                              ]
-                            }
-                          ],
-                          "subtitle": "healthy",
-                          "stampTone": "green",
-                          "ribbonTone": "green",
-                          "actions": [
-                            {
-                              "type": "Dropdown",
-                              "label": "Actions",
-                              "tone": "primary",
-                              "items": [
+                              ],
+                              "subtitle": "healthy",
+                              "stampTone": "green",
+                              "ribbonTone": "green",
+                              "actions": [
                                 {
-                                  "label": "Edit",
-                                  "icon": "edit"
-                                },
-                                {
-                                  "label": "Delete",
-                                  "icon": "trash",
-                                  "tone": "danger"
-                                },
-                                {
-                                  "divider": true,
-                                  "label": ""
-                                },
-                                {
-                                  "label": "Settings",
-                                  "icon": "settings"
+                                  "type": "Dropdown",
+                                  "label": "Actions",
+                                  "tone": "primary",
+                                  "items": [
+                                    {
+                                      "label": "Edit",
+                                      "icon": "edit"
+                                    },
+                                    {
+                                      "label": "Delete",
+                                      "icon": "trash",
+                                      "tone": "danger"
+                                    },
+                                    {
+                                      "divider": true,
+                                      "label": ""
+                                    },
+                                    {
+                                      "label": "Settings",
+                                      "icon": "settings"
+                                    }
+                                  ]
                                 }
-                              ]
+                              ],
+                              "padded": true
                             }
-                          ],
-                          "padded": true
+                          ]
                         }
                       ]
                     }
