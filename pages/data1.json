@@ -194,7 +194,8 @@
                               "stampTone": "azure",
                               "status": "green",
                               "title": "{{row.name}}",
-                              "actions": []
+                              "actions": [],
+                              "statusPosition": "start"
                             }
                           ]
                         }
