@@ -320,7 +320,11 @@
                   ],
                   "striped": false,
                   "hover": true,
-                  "bordered": true
+                  "bordered": true,
+                  "borderless": false,
+                  "nowrap": true,
+                  "sticky": false,
+                  "size": "md"
                 }
               ]
             },
