@@ -307,12 +307,12 @@
                   "rows": "{{ state.repo.lastActions }}",
                   "columns": [
                     {
-                      "field": "name",
+                      "field": "<b>{{row.display_title}}</b></br><span class='small'> #{{row.name}}   {{row.head}} :: {{row.base}}</span>",
                       "label": "Name",
                       "render": "text"
                     },
                     {
-                      "field": "status",
+                      "field": "{{row.conclusion}}",
                       "label": "Status",
                       "render": "badge",
                       "tone": "success"
