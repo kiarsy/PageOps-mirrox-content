@@ -15,6 +15,9 @@
       "title": "Pojrct monitoring",
       "children": [
         {
+          "type": "Divider"
+        },
+        {
           "type": "If",
           "test": "{{ state.loading }}",
           "children": [
