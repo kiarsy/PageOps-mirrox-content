@@ -317,7 +317,10 @@
                       "render": "badge",
                       "tone": "success"
                     }
-                  ]
+                  ],
+                  "striped": false,
+                  "hover": true,
+                  "bordered": true
                 }
               ]
             },
