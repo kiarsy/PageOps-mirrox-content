@@ -230,7 +230,7 @@
                 }
               ],
               "style": "pills",
-              "fill": true
+              "fill": false
             }
           ]
         }
