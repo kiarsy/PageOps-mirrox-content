@@ -73,10 +73,22 @@
                                   ]
                                 },
                                 {
-                                  "type": "Button",
-                                  "label": "Details",
-                                  "tone": "primary",
-                                  "variant": "outline"
+                                  "type": "Stack",
+                                  "direction": "vertical",
+                                  "gap": "md",
+                                  "children": [
+                                    {
+                                      "type": "Button",
+                                      "label": "Click me",
+                                      "tone": "primary"
+                                    },
+                                    {
+                                      "type": "Button",
+                                      "label": "Details",
+                                      "tone": "primary",
+                                      "variant": "outline"
+                                    }
+                                  ]
                                 }
                               ]
                             }
