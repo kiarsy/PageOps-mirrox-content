@@ -313,14 +313,8 @@
                     },
                     {
                       "field": "{{row.run_started_at}}",
-                      "label": "Status",
                       "render": "date",
                       "tone": "success"
-                    },
-                    {
-                      "field": "{{row.conclusion}}",
-                      "label": "",
-                      "render": "badge"
                     }
                   ],
                   "striped": false,
