@@ -74,12 +74,12 @@
                                 },
                                 {
                                   "type": "Stack",
-                                  "direction": "vertical",
+                                  "direction": "horizontal",
                                   "gap": "md",
                                   "children": [
                                     {
                                       "type": "Button",
-                                      "label": "Click me",
+                                      "label": "Github",
                                       "tone": "primary"
                                     },
                                     {
