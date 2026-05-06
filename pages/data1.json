@@ -39,7 +39,7 @@
           "children": [
             {
               "type": "Section",
-              "title": "One Glance",
+              "title": "Statistics",
               "children": [
                 {
                   "type": "Row",
@@ -99,8 +99,7 @@
                     }
                   ]
                 }
-              ],
-              "description": "asd"
+              ]
             },
             {
               "type": "Space",
