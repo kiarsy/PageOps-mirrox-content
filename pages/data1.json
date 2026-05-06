@@ -73,21 +73,10 @@
       "style": "tabs",
       "items": [
         {
-          "label": "Home",
-          "icon": "home",
-          "href": "/",
-          "active": true
-        },
-        {
-          "label": "Reports",
-          "icon": "chart",
-          "href": "/reports"
-        },
-        {
           "label": "Settings",
-          "icon": "settings",
-          "href": "/settings",
-          "onClick": "openService({service:'home'})"
+          "icon": "activity",
+          "onClick": "openService({service:'home'})",
+          "active": false
         }
       ]
     }
