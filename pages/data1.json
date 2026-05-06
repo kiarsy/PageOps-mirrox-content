@@ -86,8 +86,7 @@
                             {
                               "type": "Heading",
                               "content": "PRs",
-                              "level": 3,
-                              "visible": "{{ row.openPullRequests.length>0 }}"
+                              "level": 3
                             },
                             {
                               "type": "For",
@@ -96,7 +95,7 @@
                               "children": [
                                 {
                                   "type": "Html",
-                                  "content": "<a href=\"{{pr.html_url}}\">{{ pr.title}}<a/>"
+                                  "content": "<a href=\"{{pr.html_url}}\">PR{{pr.id}}: {{ pr.title}}<a/>"
                                 }
                               ]
                             }
