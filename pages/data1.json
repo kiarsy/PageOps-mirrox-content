@@ -66,7 +66,7 @@
                           "type": "StatCard",
                           "label": "Failed Actions",
                           "value": "{{ 4 }}",
-                          "icon": "x",
+                          "icon": "player-play",
                           "tone": "red"
                         }
                       ]
