@@ -154,8 +154,7 @@
                             }
                           ],
                           "subtitle": "asdasd",
-                          "stampTone": "pink",
-                          "ribbon": "asdasd",
+                          "stampTone": "green",
                           "ribbonTone": "green",
                           "actions": [
                             {
@@ -183,7 +182,8 @@
                               ]
                             }
                           ],
-                          "padded": false
+                          "padded": false,
+                          "stamp": "check"
                         }
                       ]
                     }
