@@ -34,19 +34,6 @@
           "test": "{{ !state.loading }}",
           "children": [
             {
-              "type": "Tabs",
-              "tabs": [
-                {
-                  "label": "Tab 1",
-                  "children": []
-                },
-                {
-                  "label": "Tab 2",
-                  "children": []
-                }
-              ]
-            },
-            {
               "type": "Row",
               "deck": true,
               "children": [
@@ -57,7 +44,7 @@
                   "children": [
                     {
                       "type": "Col",
-                      "lg": 1,
+                      "lg": 2,
                       "children": [
                         {
                           "type": "Card",
