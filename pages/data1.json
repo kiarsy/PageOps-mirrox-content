@@ -53,7 +53,7 @@
                           "type": "StatCard",
                           "label": "Running Actions",
                           "value": "{{ 0 }}",
-                          "icon": "chart",
+                          "icon": "player-play",
                           "tone": "azure"
                         }
                       ]
