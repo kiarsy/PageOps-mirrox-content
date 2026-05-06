@@ -88,7 +88,8 @@
                                       "tone": "primary",
                                       "variant": "outline"
                                     }
-                                  ]
+                                  ],
+                                  "justify": "between"
                                 }
                               ]
                             }
