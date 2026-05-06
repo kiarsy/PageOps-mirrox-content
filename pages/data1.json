@@ -61,6 +61,12 @@
               "subtitle": "Another one",
               "icon": "circle"
             }
+          ],
+          "children": [
+            {
+              "type": "Markdown",
+              "content": "{{state.navigation}}"
+            }
           ]
         },
         {
