@@ -153,6 +153,26 @@
                               "field": "{{relativeTime(row.updated_at)}}",
                               "label": "",
                               "render": "text"
+                            },
+                            {
+                              "field": "countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure')",
+                              "label": "",
+                              "render": "badge"
+                            },
+                            {
+                              "field": "",
+                              "label": "",
+                              "render": "text"
+                            },
+                            {
+                              "field": "",
+                              "label": "",
+                              "render": "text"
+                            },
+                            {
+                              "field": "",
+                              "label": "",
+                              "render": "text"
                             }
                           ]
                         },
