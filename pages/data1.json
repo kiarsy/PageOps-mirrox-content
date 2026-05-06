@@ -67,7 +67,7 @@
                         {
                           "type": "StatCard",
                           "label": "Failed Actions",
-                          "value": "{{ state.statics.failedActions }}",
+                          "value": "{{ state.statics.failedActions.length }}",
                           "icon": "player-play",
                           "tone": "red"
                         }
@@ -80,7 +80,7 @@
                         {
                           "type": "StatCard",
                           "label": "Failed repos",
-                          "value": "{{ state.statics.failedRepos }}",
+                          "value": "{{ state.statics.failedRepos.length }}",
                           "icon": "share",
                           "tone": "red"
                         }
