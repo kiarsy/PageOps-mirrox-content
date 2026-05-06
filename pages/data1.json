@@ -306,7 +306,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "visible": false
         },
         {
           "type": "Tabs",
