@@ -47,6 +47,11 @@
                       "lg": 2,
                       "children": [
                         {
+                          "type": "Section",
+                          "title": "{{row.name}}",
+                          "children": []
+                        },
+                        {
                           "type": "Card",
                           "title": "{{row.name}}",
                           "children": [
