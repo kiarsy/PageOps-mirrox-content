@@ -307,7 +307,7 @@
                   "rows": "{{ state.repo.lastActions }}",
                   "columns": [
                     {
-                      "field": "<b>{{row.display_title}}</b></br><span class='small'> #{{row.name}}   {{row.head}} :: {{row.base}}</span>",
+                      "field": "<b>{{row.display_title}}</b></br><span class='small'> #{{row.name}}   {{row.run_started_at}} :: {{row.base}}</span>",
                       "label": "Name",
                       "render": "html"
                     },
