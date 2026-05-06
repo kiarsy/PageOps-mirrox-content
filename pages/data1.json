@@ -20,7 +20,7 @@
         },
         {
           "type": "Navigation",
-          "style": "pills",
+          "style": "underline",
           "items": "{{ state.navigation }}"
         },
         {
