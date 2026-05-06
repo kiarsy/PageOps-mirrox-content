@@ -51,7 +51,7 @@
                       "children": [
                         {
                           "type": "StatCard",
-                          "label": "Metric",
+                          "label": "Failed Actions",
                           "value": 0,
                           "icon": "x",
                           "tone": "danger"
