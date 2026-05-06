@@ -182,7 +182,8 @@
                                           "label": "Details",
                                           "tone": "primary",
                                           "variant": "solid",
-                                          "icon": "list-details"
+                                          "icon": "list-details",
+                                          "onClick": "openService({service:row.name})"
                                         }
                                       ],
                                       "justify": "between"
