@@ -84,6 +84,17 @@
                               ]
                             },
                             {
+                              "type": "For",
+                              "items": "{{ row.lastFailedActions }}",
+                              "as": "failed",
+                              "children": [
+                                {
+                                  "type": "Html",
+                                  "content": "{{ failed.name + \" on \" + failed.head_branch + \" at \" + run_started_at }}"
+                                }
+                              ]
+                            },
+                            {
                               "type": "Heading",
                               "content": "PRs",
                               "level": 3
