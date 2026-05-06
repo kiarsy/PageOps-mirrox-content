@@ -19,16 +19,6 @@
           "type": "Divider"
         },
         {
-          "type": "Navigation",
-          "style": "underline",
-          "items": "{{ state.navigation }}"
-        },
-        {
-          "type": "Navigation",
-          "style": "tabs",
-          "items": "{{ {{state.navigation}} }}"
-        },
-        {
           "type": "If",
           "test": "{{ state.loading }}",
           "children": [
