@@ -38,6 +38,9 @@
               "items": "{{ state.navigation }}"
             },
             {
+              "type": "Divider"
+            },
+            {
               "type": "Card",
               "children": []
             },
