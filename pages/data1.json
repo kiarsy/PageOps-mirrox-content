@@ -137,7 +137,7 @@
                               "children": [
                                 {
                                   "type": "Stack",
-                                  "direction": "horizontal",
+                                  "direction": "vertical",
                                   "gap": "md",
                                   "children": [
                                     {
@@ -145,14 +145,6 @@
                                       "content": "{{pr.id}}"
                                     }
                                   ]
-                                },
-                                {
-                                  "type": "Text",
-                                  "content": "{{pr.title}}"
-                                },
-                                {
-                                  "type": "Text",
-                                  "content": "{{pr.base}}"
                                 }
                               ]
                             }
