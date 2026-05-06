@@ -281,10 +281,12 @@
                   "items": [
                     {
                       "label": "Home",
-                      "onClick": "openService({service:'home'})"
+                      "onClick": "openService({service:'home'})",
+                      "href": "asdasd"
                     },
                     {
-                      "label": "{{state.page}}"
+                      "label": "{{state.page}}",
+                      "href": "asdasd"
                     }
                   ],
                   "children": []
