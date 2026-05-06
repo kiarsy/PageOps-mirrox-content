@@ -156,7 +156,7 @@
                                           "label": "Github",
                                           "tone": "info",
                                           "variant": "outline",
-                                          "icon": "git-compare"
+                                          "icon": "git-fork"
                                         },
                                         {
                                           "type": "Button",
