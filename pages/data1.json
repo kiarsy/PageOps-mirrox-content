@@ -219,11 +219,13 @@
           "items": [
             {
               "label": "Staging",
-              "icon": "{{state.environment == 'Staging' ? 'check':''}}"
+              "icon": "{{state.environment == 'Staging' ? 'check':''}}",
+              "onClick": "switchEnvironment({environment:\"Staging\"})"
             },
             {
               "label": "Production",
-              "icon": "{{state.environment == 'Production' ? 'check':''}}"
+              "icon": "{{state.environment == 'Production' ? 'check':''}}",
+              "onClick": "switchEnvironment({environment:\"Production\"})"
             }
           ],
           "variant": "outline"
