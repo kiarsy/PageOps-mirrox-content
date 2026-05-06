@@ -12,7 +12,7 @@
   "tree": [
     {
       "type": "Page",
-      "title": "Cnema Monitor",
+      "title": "Pojrct monitoring",
       "children": [
         {
           "type": "If",
@@ -165,8 +165,8 @@
           ]
         }
       ],
-      "pretitle": "asd",
-      "subtitle": "asd"
+      "pretitle": "Cnema",
+      "subtitle": "github and services"
     }
   ],
   "width": "wide"
