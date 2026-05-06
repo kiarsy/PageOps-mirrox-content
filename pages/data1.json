@@ -134,96 +134,103 @@
               "direction": "vertical"
             },
             {
-              "type": "Section",
-              "title": "Services",
-              "children": [
+              "type": "Tabs",
+              "tabs": [
                 {
-                  "type": "Row",
-                  "deck": true,
+                  "label": "Services",
                   "children": [
                     {
-                      "type": "For",
-                      "items": "{{ state.repos }}",
-                      "as": "row",
+                      "type": "Row",
+                      "deck": true,
                       "children": [
                         {
-                          "type": "Col",
-                          "lg": 3,
+                          "type": "For",
+                          "items": "{{ state.repos }}",
+                          "as": "row",
                           "children": [
                             {
-                              "type": "Card",
+                              "type": "Col",
+                              "lg": 3,
                               "children": [
                                 {
-                                  "type": "Grid",
-                                  "cols": 1,
-                                  "gap": "xs",
+                                  "type": "Card",
                                   "children": [
                                     {
-                                      "type": "KeyValue",
-                                      "items": [
-                                        {
-                                          "key": "Actions",
-                                          "value": "1 Failed",
-                                          "tone": "danger"
-                                        },
-                                        {
-                                          "key": "Pull Request",
-                                          "value": "2 open",
-                                          "render": "text"
-                                        },
-                                        {
-                                          "key": "Last Update",
-                                          "value": "3 days ago ({{row.updated_at}})"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "Stack",
-                                      "direction": "horizontal",
-                                      "gap": "md",
+                                      "type": "Grid",
+                                      "cols": 1,
+                                      "gap": "xs",
                                       "children": [
                                         {
-                                          "type": "Button",
-                                          "label": "Github",
-                                          "tone": "info",
-                                          "variant": "outline",
-                                          "icon": "git-fork"
+                                          "type": "KeyValue",
+                                          "items": [
+                                            {
+                                              "key": "Actions",
+                                              "value": "1 Failed",
+                                              "tone": "danger"
+                                            },
+                                            {
+                                              "key": "Pull Request",
+                                              "value": "2 open",
+                                              "render": "text"
+                                            },
+                                            {
+                                              "key": "Last Update",
+                                              "value": "3 days ago ({{row.updated_at}})"
+                                            }
+                                          ]
                                         },
                                         {
-                                          "type": "Button",
-                                          "label": "Details",
-                                          "tone": "primary",
-                                          "variant": "solid",
-                                          "icon": "list-details",
-                                          "onClick": "openService({service:row.name})"
+                                          "type": "Stack",
+                                          "direction": "horizontal",
+                                          "gap": "md",
+                                          "children": [
+                                            {
+                                              "type": "Button",
+                                              "label": "Github",
+                                              "tone": "info",
+                                              "variant": "outline",
+                                              "icon": "git-fork"
+                                            },
+                                            {
+                                              "type": "Button",
+                                              "label": "Details",
+                                              "tone": "primary",
+                                              "variant": "solid",
+                                              "icon": "list-details",
+                                              "onClick": "openService({service:row.name})"
+                                            }
+                                          ],
+                                          "justify": "between"
                                         }
-                                      ],
-                                      "justify": "between"
+                                      ]
                                     }
-                                  ]
+                                  ],
+                                  "ribbonPosition": "top-end",
+                                  "ribbon": "Healthy",
+                                  "ribbonTone": "success",
+                                  "stampTone": "azure",
+                                  "status": "green",
+                                  "title": "{{row.name}}",
+                                  "actions": [],
+                                  "statusPosition": "start"
                                 }
-                              ],
-                              "ribbonPosition": "top-end",
-                              "ribbon": "Healthy",
-                              "ribbonTone": "success",
-                              "stampTone": "azure",
-                              "status": "green",
-                              "title": "{{row.name}}",
-                              "actions": [],
-                              "statusPosition": "start"
+                              ]
                             }
                           ]
                         }
                       ]
                     }
-                  ]
+                  ],
+                  "icon": "server"
+                },
+                {
+                  "label": "Packages",
+                  "children": [],
+                  "icon": "package"
                 }
-              ]
-            },
-            {
-              "type": "Section",
-              "title": "Packages",
-              "children": []
+              ],
+              "style": "pills",
+              "fill": true
             }
           ]
         }
