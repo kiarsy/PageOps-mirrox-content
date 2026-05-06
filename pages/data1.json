@@ -31,6 +31,24 @@
           "test": "{{ !state.loading }}",
           "children": [
             {
+              "type": "Accordion",
+              "items": [
+                {
+                  "title": "Section one",
+                  "body": "Content for section one.",
+                  "defaultOpen": true
+                },
+                {
+                  "title": "Section two",
+                  "body": "Content for section two."
+                },
+                {
+                  "title": "Section three",
+                  "body": "Content for section three."
+                }
+              ]
+            },
+            {
               "type": "Row",
               "deck": true,
               "children": [
@@ -138,7 +156,33 @@
                           "subtitle": "asdasd",
                           "stampTone": "pink",
                           "ribbon": "asdasd",
-                          "ribbonTone": "green"
+                          "ribbonTone": "green",
+                          "actions": [
+                            {
+                              "type": "Dropdown",
+                              "label": "Run",
+                              "tone": "primary",
+                              "items": [
+                                {
+                                  "label": "Staging",
+                                  "icon": "edit"
+                                },
+                                {
+                                  "label": "Delete",
+                                  "icon": "trash",
+                                  "tone": "danger"
+                                },
+                                {
+                                  "divider": true,
+                                  "label": ""
+                                },
+                                {
+                                  "label": "Settings",
+                                  "icon": "settings"
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }
