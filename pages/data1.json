@@ -164,7 +164,7 @@
                                         },
                                         {
                                           "key": "Pull Request",
-                                          "value": "2 open",
+                                          "value": "{{row.openPullRequests.length}}",
                                           "render": "text"
                                         },
                                         {
