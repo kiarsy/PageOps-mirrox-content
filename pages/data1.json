@@ -180,7 +180,7 @@
                                     {
                                       "type": "Stack",
                                       "direction": "horizontal",
-                                      "gap": "md",
+                                      "gap": "sm",
                                       "children": [
                                         {
                                           "type": "Button",
