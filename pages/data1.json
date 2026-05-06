@@ -106,7 +106,6 @@
                         {
                           "type": "StatCard",
                           "label": "Pods",
-                          "value": "{{ 22 }}",
                           "icon": "device-laptop",
                           "tone": "azure"
                         }
