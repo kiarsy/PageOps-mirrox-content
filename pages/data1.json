@@ -165,9 +165,9 @@
                               "render": "badge"
                             },
                             {
-                              "field": "",
-                              "label": "",
-                              "render": "text"
+                              "field": "{{row.openPullRequests.length}}",
+                              "label": "PRs",
+                              "render": "badge"
                             },
                             {
                               "field": "",
