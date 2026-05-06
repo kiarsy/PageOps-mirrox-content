@@ -236,6 +236,11 @@
           "variant": "outline"
         },
         {
+          "type": "Spinner",
+          "tone": "primary",
+          "visible": "{{ {{state.loading}} }}"
+        },
+        {
           "type": "Button",
           "label": "Sync",
           "tone": "info",
