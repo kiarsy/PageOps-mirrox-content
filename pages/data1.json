@@ -40,7 +40,13 @@
             {
               "type": "Section",
               "title": "One Glance",
-              "children": [],
+              "children": [
+                {
+                  "type": "Row",
+                  "deck": true,
+                  "children": []
+                }
+              ],
               "description": "asd"
             },
             {
