@@ -49,7 +49,7 @@
                       "children": [
                         {
                           "type": "Button",
-                          "label": "Click me",
+                          "label": "{{ row.name }}",
                           "tone": "primary"
                         }
                       ]
