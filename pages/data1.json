@@ -271,7 +271,12 @@
         {
           "type": "Heading",
           "content": "Heading",
-          "level": 2
+          "level": 2,
+          "children": []
+        },
+        {
+          "type": "Text",
+          "content": "{{state.page}}"
         }
       ]
     }
