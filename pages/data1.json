@@ -32,6 +32,23 @@
           ]
         },
         {
+          "type": "Table",
+          "rows": [],
+          "columns": [
+            {
+              "field": "name",
+              "label": "Name",
+              "render": "text"
+            },
+            {
+              "field": "status",
+              "label": "Status",
+              "render": "badge",
+              "tone": "success"
+            }
+          ]
+        },
+        {
           "type": "List",
           "items": [
             {
