@@ -160,7 +160,7 @@
                               "render": "badge"
                             },
                             {
-                              "field": "{{countWhere(row.lastActions, 'conclusion',  'startup_failure') ",
+                              "field": "{{countWhere(row.lastActions, 'conclusion',  'startup_failure') }}",
                               "label": "runnign actions",
                               "render": "badge"
                             },
