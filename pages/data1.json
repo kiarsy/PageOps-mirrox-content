@@ -318,7 +318,7 @@
               "children": [
                 {
                   "type": "Card",
-                  "title": "Card title",
+                  "title": "Actions",
                   "children": [
                     {
                       "type": "Table",
@@ -354,7 +354,7 @@
               "children": [
                 {
                   "type": "Card",
-                  "title": "Card title",
+                  "title": "Pull Requests",
                   "children": [
                     {
                       "type": "Table",
