@@ -61,7 +61,7 @@
                                       "rows": "{{ row.lastActions }}",
                                       "columns": [
                                         {
-                                          "field": "status",
+                                          "field": "conclusion",
                                           "label": "Status",
                                           "render": "badge",
                                           "tone": "success"
