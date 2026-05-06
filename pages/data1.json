@@ -65,6 +65,14 @@
                             {
                               "key": "Last Update",
                               "value": "3 days ago (2026-05-04T22:38:16Z)"
+                            },
+                            {
+                              "key": "Actions",
+                              "value": "Good"
+                            },
+                            {
+                              "key": "Pods",
+                              "value": "2 out of 2"
                             }
                           ]
                         }
