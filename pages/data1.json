@@ -162,7 +162,8 @@
                                           "key": "Actions",
                                           "buttonSize": "sm",
                                           "buttonVariant": "solid",
-                                          "soft": true
+                                          "soft": true,
+                                          "render": "badge"
                                         },
                                         {
                                           "key": "Pull Request",
