@@ -93,15 +93,19 @@
                                       "rows": "{{ row.openPullRequests }}",
                                       "columns": [
                                         {
-                                          "field": "name",
-                                          "label": "Name",
+                                          "field": "title",
+                                          "label": "title",
                                           "render": "text"
                                         },
                                         {
-                                          "field": "status",
-                                          "label": "Status",
-                                          "render": "badge",
-                                          "tone": "success"
+                                          "field": "base",
+                                          "label": "base",
+                                          "render": "text"
+                                        },
+                                        {
+                                          "field": "head",
+                                          "label": "head",
+                                          "render": "text"
                                         }
                                       ]
                                     }
