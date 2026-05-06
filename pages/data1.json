@@ -159,7 +159,7 @@
                                       "items": [
                                         {
                                           "key": "Actions",
-                                          "value": "{{row.lastActions.filter(it1=> return {it1.conclusion==\"failure\"})}}",
+                                          "value": "{{ countWhere(row.lastActions, 'conclusion', 'failure') }}",
                                           "tone": "danger"
                                         },
                                         {
@@ -169,7 +169,7 @@
                                         },
                                         {
                                           "key": "Last Update",
-                                          "value": "{{timeAgo({input:row.updated_at}) }}"
+                                          "value": "{{timeAgo({input:row.updated_at})}}"
                                         }
                                       ]
                                     },
