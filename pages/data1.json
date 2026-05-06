@@ -54,7 +54,7 @@
                           "label": "Failed Actions",
                           "value": "{{ 4 }}",
                           "icon": "x",
-                          "tone": "danger"
+                          "tone": "red"
                         }
                       ]
                     },
@@ -67,7 +67,7 @@
                           "label": "Failed repos",
                           "value": "{{ 2 }}",
                           "icon": "x",
-                          "tone": "danger"
+                          "tone": "red"
                         }
                       ]
                     },
@@ -77,10 +77,10 @@
                       "children": [
                         {
                           "type": "StatCard",
-                          "label": "Metric",
-                          "value": 0,
-                          "icon": "chart",
-                          "tone": "primary"
+                          "label": "Services",
+                          "value": "{{ 15 }}",
+                          "icon": "server",
+                          "tone": "azure"
                         }
                       ]
                     },
@@ -90,10 +90,10 @@
                       "children": [
                         {
                           "type": "StatCard",
-                          "label": "Metric",
-                          "value": 0,
-                          "icon": "chart",
-                          "tone": "primary"
+                          "label": "Pods",
+                          "value": "{{ 22 }}",
+                          "icon": "device-laptop",
+                          "tone": "azure"
                         }
                       ]
                     }
