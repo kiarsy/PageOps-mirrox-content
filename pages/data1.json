@@ -224,8 +224,6 @@
           ]
         }
       ],
-      "pretitle": "Cnema",
-      "subtitle": "github and services",
       "actions": [
         {
           "type": "Dropdown",
