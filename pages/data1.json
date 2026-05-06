@@ -2,7 +2,8 @@
   "title": "Cnema",
   "path": "/cnemamonitor",
   "state": {
-    "loading": true
+    "loading": true,
+    "environment": "Staging"
   },
   "data": {},
   "on": {
