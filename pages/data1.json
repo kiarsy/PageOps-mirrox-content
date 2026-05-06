@@ -159,7 +159,8 @@
                                         {
                                           "key": "Actions",
                                           "value": "{{row.lastActions.filter(it1=> return {it1.conclusion==\"failure\"})}}",
-                                          "tone": "danger"
+                                          "tone": "danger",
+                                          "icon": "player-play"
                                         },
                                         {
                                           "key": "Pull Request",
