@@ -86,7 +86,7 @@
                                       "label": "Success",
                                       "tone": "green",
                                       "soft": true,
-                                      "pill": false
+                                      "pill": true
                                     },
                                     {
                                       "type": "Text",
@@ -136,8 +136,23 @@
                               "as": "pr",
                               "children": [
                                 {
-                                  "type": "Html",
-                                  "content": "<a href=\"{{pr.html_url}}\">pr{{pr.id}}: {{ pr.title}}<a/>"
+                                  "type": "Stack",
+                                  "direction": "vertical",
+                                  "gap": "md",
+                                  "children": [
+                                    {
+                                      "type": "Text",
+                                      "content": "{{pr.id}}"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "Text",
+                                  "content": "{{pr.title}}"
+                                },
+                                {
+                                  "type": "Text",
+                                  "content": "{{pr.base}}"
                                 }
                               ]
                             }
