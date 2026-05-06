@@ -330,7 +330,7 @@
               "icon": "player-play"
             },
             {
-              "label": "Pull Requests {{state.repo.openPullRequests.length}}",
+              "label": "Pull Requests",
               "children": [
                 {
                   "type": "Table",
