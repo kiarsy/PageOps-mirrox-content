@@ -155,8 +155,8 @@
                               "render": "text"
                             },
                             {
-                              "field": "countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure')",
-                              "label": "",
+                              "field": "{{countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure')}}",
+                              "label": "Actions",
                               "render": "badge"
                             },
                             {
