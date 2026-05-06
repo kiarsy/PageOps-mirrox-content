@@ -77,7 +77,8 @@
                       "ribbon": "Healthy",
                       "ribbonTone": "success",
                       "stampTone": "azure",
-                      "status": "green"
+                      "status": "green",
+                      "title": "CNema.Shared"
                     }
                   ]
                 }
