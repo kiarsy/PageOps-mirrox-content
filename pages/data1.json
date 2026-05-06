@@ -52,29 +52,36 @@
                       "type": "Card",
                       "children": [
                         {
-                          "type": "KeyValue",
-                          "items": [
+                          "type": "Grid",
+                          "cols": 1,
+                          "gap": "xs",
+                          "children": [
                             {
-                              "key": "Actions",
-                              "value": "1 Failed",
-                              "tone": "danger"
+                              "type": "KeyValue",
+                              "items": [
+                                {
+                                  "key": "Actions",
+                                  "value": "1 Failed",
+                                  "tone": "danger"
+                                },
+                                {
+                                  "key": "Pull Request",
+                                  "value": "2 open",
+                                  "render": "text"
+                                },
+                                {
+                                  "key": "Last Update",
+                                  "value": "3 days ago (2026-05-04T22:38:16Z)"
+                                }
+                              ]
                             },
                             {
-                              "key": "Pull Request",
-                              "value": "2 open",
-                              "render": "text"
-                            },
-                            {
-                              "key": "Last Update",
-                              "value": "3 days ago (2026-05-04T22:38:16Z)"
+                              "type": "Button",
+                              "label": "Details",
+                              "tone": "primary",
+                              "variant": "outline"
                             }
                           ]
-                        },
-                        {
-                          "type": "Button",
-                          "label": "Details",
-                          "tone": "primary",
-                          "variant": "outline"
                         }
                       ],
                       "ribbonPosition": "top-end",
