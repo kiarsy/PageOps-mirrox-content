@@ -64,7 +64,7 @@
                       "children": [
                         {
                           "type": "Card",
-                          "title": "{{ row.name }}",
+                          "title": "asdasd",
                           "children": [
                             {
                               "type": "Heading",
@@ -154,8 +154,9 @@
                               ]
                             }
                           ],
-                          "subtitle": "<a>sss</a>",
-                          "stampTone": "primary"
+                          "subtitle": "asdasd",
+                          "ribbon": "asdasd",
+                          "ribbonTone": "green"
                         }
                       ]
                     }
