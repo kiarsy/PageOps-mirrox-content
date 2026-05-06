@@ -141,6 +141,23 @@
                       "title": "Services",
                       "children": [
                         {
+                          "type": "Table",
+                          "rows": "{{ state.repos }}",
+                          "columns": [
+                            {
+                              "field": "name",
+                              "label": "Name",
+                              "render": "text"
+                            },
+                            {
+                              "field": "status",
+                              "label": "Status",
+                              "render": "badge",
+                              "tone": "success"
+                            }
+                          ]
+                        },
+                        {
                           "type": "Row",
                           "deck": true,
                           "children": [
