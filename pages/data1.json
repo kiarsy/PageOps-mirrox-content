@@ -79,7 +79,7 @@
                           "type": "StatCard",
                           "label": "Failed repos",
                           "value": "{{ 2 }}",
-                          "icon": "x",
+                          "icon": "share",
                           "tone": "red"
                         }
                       ]
