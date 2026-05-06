@@ -47,7 +47,7 @@
                   "children": [
                     {
                       "type": "Col",
-                      "lg": 6,
+                      "lg": 3,
                       "children": [
                         {
                           "type": "StatCard",
@@ -60,7 +60,7 @@
                     },
                     {
                       "type": "Col",
-                      "lg": 6,
+                      "lg": 3,
                       "children": [
                         {
                           "type": "StatCard",
@@ -73,7 +73,7 @@
                     },
                     {
                       "type": "Col",
-                      "lg": 6,
+                      "lg": 3,
                       "children": [
                         {
                           "type": "StatCard",
@@ -86,7 +86,7 @@
                     },
                     {
                       "type": "Col",
-                      "lg": 6,
+                      "lg": 3,
                       "children": [
                         {
                           "type": "StatCard",
