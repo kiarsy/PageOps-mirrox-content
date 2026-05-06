@@ -86,7 +86,8 @@
                                       "type": "Button",
                                       "label": "Github",
                                       "tone": "info",
-                                      "variant": "outline"
+                                      "variant": "outline",
+                                      "icon": "code"
                                     },
                                     {
                                       "type": "Button",
