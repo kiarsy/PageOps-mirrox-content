@@ -36,6 +36,74 @@
               "type": "Navigation",
               "style": "tabs",
               "items": "{{ state.navigation }}"
+            },
+            {
+              "type": "Card",
+              "children": []
+            },
+            {
+              "type": "Row",
+              "deck": true,
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "Actions",
+                      "children": [
+                        {
+                          "type": "Table",
+                          "rows": [],
+                          "columns": [
+                            {
+                              "field": "name",
+                              "label": "Name",
+                              "render": "text"
+                            },
+                            {
+                              "field": "status",
+                              "label": "Status",
+                              "render": "badge",
+                              "tone": "success"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "title": "PRs",
+                      "children": [
+                        {
+                          "type": "Table",
+                          "rows": [],
+                          "columns": [
+                            {
+                              "field": "name",
+                              "label": "Name",
+                              "render": "text"
+                            },
+                            {
+                              "field": "status",
+                              "label": "Status",
+                              "render": "badge",
+                              "tone": "success"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -65,18 +133,6 @@
           "tone": "info",
           "onClick": "loadGithub()",
           "icon": "cloud"
-        }
-      ]
-    },
-    {
-      "type": "Navigation",
-      "style": "tabs",
-      "items": [
-        {
-          "label": "Settings",
-          "icon": "activity",
-          "onClick": "openService({service:'home'})",
-          "active": false
         }
       ]
     }
