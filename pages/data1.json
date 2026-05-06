@@ -211,6 +211,7 @@
                                 }
                               ],
                               "ribbonPosition": "top-end",
+                              "ribbon": "{{ (countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure'))>0?'sss':'' }}",
                               "ribbonTone": "success",
                               "stampTone": "azure",
                               "status": "green",
