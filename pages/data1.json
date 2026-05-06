@@ -38,7 +38,7 @@
               "children": [
                 {
                   "type": "For",
-                  "items": "{{ data.users.items }}",
+                  "items": "{{ state.repos }}",
                   "as": "row",
                   "children": [
                     {
