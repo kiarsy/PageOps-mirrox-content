@@ -362,7 +362,8 @@
             }
           ],
           "style": "pills",
-          "fill": true
+          "fill": true,
+          "vertical": true
         }
       ]
     }
