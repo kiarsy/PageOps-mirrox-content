@@ -41,8 +41,20 @@
               "type": "Divider"
             },
             {
-              "type": "Card",
-              "children": []
+              "type": "Row",
+              "deck": true,
+              "children": [
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Card",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
             },
             {
               "type": "Row",
