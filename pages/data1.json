@@ -87,7 +87,7 @@
                                       "label": "Github",
                                       "tone": "info",
                                       "variant": "outline",
-                                      "icon": "code"
+                                      "icon": "git-compare"
                                     },
                                     {
                                       "type": "Button",
