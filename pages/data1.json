@@ -73,7 +73,7 @@
                             },
                             {
                               "type": "For",
-                              "items": "{{ row.lastActions }}",
+                              "items": "{{ row.lastUpdates }}",
                               "as": "action",
                               "children": [
                                 {
