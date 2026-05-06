@@ -69,6 +69,10 @@
                               "value": "3 days ago (2026-05-04T22:38:16Z)"
                             }
                           ]
+                        },
+                        {
+                          "type": "Button",
+                          "label": "Details"
                         }
                       ],
                       "ribbonPosition": "top-end",
@@ -77,13 +81,7 @@
                       "stampTone": "azure",
                       "status": "green",
                       "title": "CNema.Shared",
-                      "actions": [
-                        {
-                          "type": "Button",
-                          "label": "Details",
-                          "tone": "primary"
-                        }
-                      ]
+                      "actions": []
                     }
                   ]
                 }
