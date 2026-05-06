@@ -66,24 +66,7 @@
         {
           "type": "Navigation",
           "style": "tabs",
-          "items": [
-            {
-              "label": "Home",
-              "icon": "home",
-              "href": "/",
-              "active": true
-            },
-            {
-              "label": "Reports",
-              "icon": "chart",
-              "href": "/reports"
-            },
-            {
-              "label": "Settings",
-              "icon": "settings",
-              "href": "/settings"
-            }
-          ]
+          "items": "{{ {{state.navigation}} }}"
         },
         {
           "type": "Card",
