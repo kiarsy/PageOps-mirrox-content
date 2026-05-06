@@ -307,7 +307,7 @@
                   "rows": "{{ state.repo.openPullRequests }}",
                   "columns": [
                     {
-                      "field": "{{row.title + \"</br> #\" + row.id??0 + \" \" + row.head + \" > \" }}",
+                      "field": "{{row.title + \"</br> #\" + row.id + \" \" + row.head + \" > \" + row.base }}",
                       "render": "html"
                     },
                     {
