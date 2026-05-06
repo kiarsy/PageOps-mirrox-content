@@ -77,9 +77,20 @@
                               "as": "action",
                               "children": [
                                 {
-                                  "type": "Html",
-                                  "content": "{{ action.head_branch + \" on \" + action.run_started_at }}",
-                                  "children": []
+                                  "type": "Stack",
+                                  "direction": "vertical",
+                                  "gap": "md",
+                                  "children": [
+                                    {
+                                      "type": "Badge",
+                                      "label": "Success",
+                                      "tone": "green"
+                                    },
+                                    {
+                                      "type": "Text",
+                                      "content": "{{action.head_branch}}"
+                                    }
+                                  ]
                                 }
                               ]
                             },
