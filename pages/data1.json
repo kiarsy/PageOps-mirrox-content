@@ -52,7 +52,7 @@
                         {
                           "type": "StatCard",
                           "label": "Failed Actions",
-                          "value": 0,
+                          "value": "{{ 1 }}",
                           "icon": "x",
                           "tone": "danger"
                         }
