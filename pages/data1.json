@@ -319,10 +319,11 @@
                   ],
                   "striped": false,
                   "hover": false,
-                  "bordered": true,
+                  "bordered": false,
                   "borderless": false,
                   "rowHref": "{{ row.html_url }}",
-                  "rowOpenInNew": true
+                  "rowOpenInNew": true,
+                  "nowrap": true
                 }
               ],
               "icon": "player-play"
