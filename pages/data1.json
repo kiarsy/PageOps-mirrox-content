@@ -216,7 +216,7 @@
                               "status": "{{ (countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure'))>0?'warning':'success' }}",
                               "title": "{{row.name}}",
                               "actions": [],
-                              "statusPosition": "start"
+                              "statusPosition": "top"
                             }
                           ]
                         }
