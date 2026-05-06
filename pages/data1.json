@@ -273,12 +273,13 @@
           "items": [
             {
               "label": "Home",
-              "href": "/"
+              "href": "openService({service:'home'})"
             },
             {
               "label": "{{state.page}}"
             }
-          ]
+          ],
+          "children": []
         },
         {
           "type": "Heading",
