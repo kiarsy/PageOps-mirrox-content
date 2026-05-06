@@ -63,7 +63,7 @@
                       "children": [
                         {
                           "type": "Card",
-                          "title": "asdasd",
+                          "title": "{{row.name}}",
                           "children": [
                             {
                               "type": "Heading",
