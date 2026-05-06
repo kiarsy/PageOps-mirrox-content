@@ -61,6 +61,11 @@
                                       "rows": "{{ row.lastActions }}",
                                       "columns": [
                                         {
+                                          "field": "head_branch",
+                                          "label": "head_branch",
+                                          "render": "text"
+                                        },
+                                        {
                                           "field": "name",
                                           "label": "Name",
                                           "render": "text"
