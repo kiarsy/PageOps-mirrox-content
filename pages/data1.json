@@ -306,8 +306,7 @@
                 }
               ]
             }
-          ],
-          "visible": false
+          ]
         },
         {
           "type": "Tabs",
@@ -377,7 +376,7 @@
           "style": "pills",
           "fill": true,
           "children": [],
-          "visible": false
+          "visible": true
         }
       ]
     }
