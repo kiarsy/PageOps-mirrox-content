@@ -158,7 +158,7 @@
                                       "items": [
                                         {
                                           "key": "Actions",
-                                          "value": "{{row.lastActions.filter(it1=> it1.conclusion==\"failure\")}}",
+                                          "value": "{{row.lastActions.filter(it1=> return {it1.conclusion==\"failure\"})}}",
                                           "tone": "danger"
                                         },
                                         {
