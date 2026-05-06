@@ -307,14 +307,14 @@
                   "rows": "{{ state.repo.lastActions }}",
                   "columns": [
                     {
-                      "field": "<b>{{row.display_title}}</b></br><span class='small'> #{{row.name}}   {{row.run_started_at}} :: {{row.head_branch}}</span>",
+                      "field": "<b>{{row.display_title}}</b></br><span class='small'> #{{row.name}}   {{row.conclusion}} :: {{row.head_branch}}</span>",
                       "label": "Name",
                       "render": "html"
                     },
                     {
-                      "field": "{{row.conclusion}}",
+                      "field": "{{row.run_started_at}}",
                       "label": "Status",
-                      "render": "badge",
+                      "render": "date",
                       "tone": "success"
                     }
                   ],
