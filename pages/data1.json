@@ -245,7 +245,8 @@
           "label": "Sync",
           "tone": "info",
           "onClick": "loadGithub()",
-          "icon": "cloud"
+          "icon": "cloud",
+          "visible": "{{ !state.loading }}"
         }
       ]
     }
