@@ -317,7 +317,7 @@
                   ],
                   "striped": false,
                   "hover": false,
-                  "bordered": true,
+                  "bordered": false,
                   "borderless": true,
                   "nowrap": true,
                   "sticky": false,
