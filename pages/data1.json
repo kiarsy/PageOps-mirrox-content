@@ -273,7 +273,7 @@
           "items": [
             {
               "label": "Home",
-              "href": "openService({service:'home'})"
+              "onClick": "openService({service:'home'})"
             },
             {
               "label": "{{state.page}}"
