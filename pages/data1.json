@@ -91,14 +91,21 @@
                                 {
                                   "type": "Stack",
                                   "direction": "horizontal",
-                                  "gap": "md",
+                                  "gap": "xs",
                                   "children": [
                                     {
                                       "type": "Badge",
                                       "label": "Failed",
                                       "tone": "pink"
+                                    },
+                                    {
+                                      "type": "Text",
+                                      "content": "{{ failed.head_branch }}"
                                     }
-                                  ]
+                                  ],
+                                  "align": "start",
+                                  "justify": "start",
+                                  "wrap": true
                                 },
                                 {
                                   "type": "Html",
