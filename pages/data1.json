@@ -139,11 +139,26 @@
       "subtitle": "github and services",
       "actions": [
         {
+          "type": "Dropdown",
+          "label": "Environment",
+          "tone": "primary",
+          "items": [
+            {
+              "label": "Stage",
+              "icon": "check"
+            },
+            {
+              "label": "Production",
+              "icon": "check"
+            }
+          ]
+        },
+        {
           "type": "Button",
           "label": "Sync",
           "tone": "info",
           "onClick": "loadGithub()",
-          "icon": "cloud"
+          "icon": "check-circle"
         }
       ]
     }
