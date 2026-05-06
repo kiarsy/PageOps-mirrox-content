@@ -129,107 +129,125 @@
               ]
             },
             {
-              "type": "Section",
-              "title": "Services",
+              "type": "Row",
+              "deck": true,
               "children": [
                 {
-                  "type": "Row",
-                  "deck": true,
+                  "type": "Col",
+                  "lg": 6,
                   "children": [
                     {
-                      "type": "For",
-                      "items": "{{ state.repos }}",
-                      "as": "row",
+                      "type": "Section",
+                      "title": "Services",
                       "children": [
                         {
-                          "type": "Col",
-                          "lg": 2,
+                          "type": "Row",
+                          "deck": true,
                           "children": [
                             {
-                              "type": "Card",
+                              "type": "For",
+                              "items": "{{ state.repos }}",
+                              "as": "row",
                               "children": [
                                 {
-                                  "type": "Grid",
-                                  "cols": 1,
-                                  "gap": "xs",
+                                  "type": "Col",
+                                  "lg": 2,
                                   "children": [
                                     {
-                                      "type": "KeyValue",
-                                      "items": [
-                                        {
-                                          "value": "{{ countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure') }} Failed",
-                                          "tone": "{{(countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure')) > 0 ? 'danger' : 'none' }}",
-                                          "key": "Actions",
-                                          "buttonSize": "sm",
-                                          "buttonVariant": "solid",
-                                          "soft": true,
-                                          "render": "badge"
-                                        },
-                                        {
-                                          "key": "Pull Request",
-                                          "value": "{{row.openPullRequests.length}} open PRs",
-                                          "render": "badge",
-                                          "tone": "{{row.openPullRequests.length > 0 ? 'warning' : 'none'}}"
-                                        },
-                                        {
-                                          "key": "Last Update",
-                                          "value": "{{relativeTime(row.updated_at)}}"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "Space",
-                                      "size": "md",
-                                      "direction": "vertical"
-                                    },
-                                    {
-                                      "type": "Stack",
-                                      "direction": "horizontal",
-                                      "gap": "sm",
+                                      "type": "Card",
                                       "children": [
                                         {
-                                          "type": "Button",
-                                          "label": "Github",
-                                          "tone": "info",
-                                          "variant": "outline",
-                                          "icon": "git-fork",
-                                          "href": "{{row.html_url}}",
-                                          "openInNew": true
-                                        },
-                                        {
-                                          "type": "Button",
-                                          "label": "Details",
-                                          "tone": "primary",
-                                          "variant": "ghost",
-                                          "icon": "list-details",
-                                          "onClick": "openService({service:row.name})"
+                                          "type": "Grid",
+                                          "cols": 1,
+                                          "gap": "xs",
+                                          "children": [
+                                            {
+                                              "type": "KeyValue",
+                                              "items": [
+                                                {
+                                                  "value": "{{ countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure') }} Failed",
+                                                  "tone": "{{(countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure')) > 0 ? 'danger' : 'none' }}",
+                                                  "key": "Actions",
+                                                  "buttonSize": "sm",
+                                                  "buttonVariant": "solid",
+                                                  "soft": true,
+                                                  "render": "badge"
+                                                },
+                                                {
+                                                  "key": "Pull Request",
+                                                  "value": "{{row.openPullRequests.length}} open PRs",
+                                                  "render": "badge",
+                                                  "tone": "{{row.openPullRequests.length > 0 ? 'warning' : 'none'}}"
+                                                },
+                                                {
+                                                  "key": "Last Update",
+                                                  "value": "{{relativeTime(row.updated_at)}}"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "Space",
+                                              "size": "md",
+                                              "direction": "vertical"
+                                            },
+                                            {
+                                              "type": "Stack",
+                                              "direction": "horizontal",
+                                              "gap": "sm",
+                                              "children": [
+                                                {
+                                                  "type": "Button",
+                                                  "label": "Github",
+                                                  "tone": "info",
+                                                  "variant": "outline",
+                                                  "icon": "git-fork",
+                                                  "href": "{{row.html_url}}",
+                                                  "openInNew": true
+                                                },
+                                                {
+                                                  "type": "Button",
+                                                  "label": "Details",
+                                                  "tone": "primary",
+                                                  "variant": "ghost",
+                                                  "icon": "list-details",
+                                                  "onClick": "openService({service:row.name})"
+                                                }
+                                              ],
+                                              "justify": "start"
+                                            }
+                                          ]
                                         }
                                       ],
-                                      "justify": "start"
+                                      "ribbonPosition": "bottom-end",
+                                      "ribbonTone": "yellow",
+                                      "stampTone": "azure",
+                                      "status": "{{ (countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure'))>0?'warning':'success' }}",
+                                      "title": "{{row.name}}",
+                                      "actions": [],
+                                      "statusPosition": "top"
                                     }
                                   ]
                                 }
-                              ],
-                              "ribbonPosition": "bottom-end",
-                              "ribbonTone": "yellow",
-                              "stampTone": "azure",
-                              "status": "{{ (countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure'))>0?'warning':'success' }}",
-                              "title": "{{row.name}}",
-                              "actions": [],
-                              "statusPosition": "top"
+                              ]
                             }
                           ]
                         }
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "Col",
+                  "lg": 6,
+                  "children": [
+                    {
+                      "type": "Section",
+                      "title": "Packages",
+                      "children": []
+                    }
+                  ]
                 }
               ]
-            },
-            {
-              "type": "Section",
-              "title": "Packages",
-              "children": []
             }
           ]
         }
