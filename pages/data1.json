@@ -121,7 +121,7 @@
                       "children": [
                         {
                           "type": "Col",
-                          "lg": 2,
+                          "lg": 3,
                           "children": [
                             {
                               "type": "Card",
