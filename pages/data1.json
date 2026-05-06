@@ -343,7 +343,8 @@
                     },
                     {
                       "field": "created_at",
-                      "render": "date"
+                      "render": "date",
+                      "align": "end"
                     }
                   ],
                   "striped": false,
