@@ -90,7 +90,7 @@
                                   "children": [
                                     {
                                       "type": "Table",
-                                      "rows": "{{ {{row.openPullRequests}} }}",
+                                      "rows": "{{ row.openPullRequests }}",
                                       "columns": [
                                         {
                                           "field": "name",
