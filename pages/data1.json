@@ -89,6 +89,11 @@
                               "as": "failed",
                               "children": [
                                 {
+                                  "type": "Badge",
+                                  "label": "Failed",
+                                  "tone": "pink"
+                                },
+                                {
                                   "type": "Html",
                                   "content": "{{ failed.name + \" on \" + failed.head_branch + \" at \" + run_started_at }}"
                                 }
