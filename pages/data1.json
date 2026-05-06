@@ -94,8 +94,7 @@
                               "variant": "ghost"
                             }
                           ],
-                          "padded": true,
-                          "stamp": "check"
+                          "padded": true
                         }
                       ]
                     }
