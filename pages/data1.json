@@ -33,11 +33,6 @@
           "test": "{{ !state.loading }}",
           "children": [
             {
-              "type": "Space",
-              "size": "md",
-              "direction": "vertical"
-            },
-            {
               "type": "Row",
               "deck": true,
               "children": [
@@ -48,7 +43,7 @@
                   "children": [
                     {
                       "type": "Col",
-                      "lg": 1,
+                      "lg": 2,
                       "children": [
                         {
                           "type": "Card",
