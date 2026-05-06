@@ -49,7 +49,7 @@
                   "children": [
                     {
                       "type": "Col",
-                      "lg": 3,
+                      "lg": 4,
                       "children": [
                         {
                           "type": "StatCard",
@@ -62,7 +62,7 @@
                     },
                     {
                       "type": "Col",
-                      "lg": 3,
+                      "lg": 4,
                       "children": [
                         {
                           "type": "StatCard",
@@ -75,7 +75,7 @@
                     },
                     {
                       "type": "Col",
-                      "lg": 3,
+                      "lg": 4,
                       "children": [
                         {
                           "type": "StatCard",
@@ -88,7 +88,7 @@
                     },
                     {
                       "type": "Col",
-                      "lg": 3,
+                      "lg": 4,
                       "children": [
                         {
                           "type": "StatCard",
@@ -101,13 +101,26 @@
                     },
                     {
                       "type": "Col",
-                      "lg": 3,
+                      "lg": 4,
                       "children": [
                         {
                           "type": "StatCard",
                           "label": "Pods",
                           "icon": "device-laptop",
                           "tone": "azure"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "lg": 4,
+                      "children": [
+                        {
+                          "type": "StatCard",
+                          "label": "Packages",
+                          "value": "{{ 4 }}",
+                          "icon": "package",
+                          "tone": "primary"
                         }
                       ]
                     }
