@@ -39,8 +39,9 @@
           "children": [
             {
               "type": "Section",
-              "title": "one glance",
-              "children": []
+              "title": "One Glance",
+              "children": [],
+              "description": "asd"
             },
             {
               "type": "Row",
