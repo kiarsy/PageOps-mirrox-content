@@ -49,12 +49,11 @@
           "items": [
             {
               "label": "Staging",
-              "icon": "{{state.environment == 'Staging' ? 'check':''}}",
-              "divider": false
+              "icon": "{{state.environment == 'Staging' ? 'check':''}}"
             },
             {
               "label": "Production",
-              "icon": "check"
+              "icon": "{{state.environment == 'Staging' ? 'check':''}}"
             }
           ],
           "variant": "outline"
