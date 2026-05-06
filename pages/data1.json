@@ -317,7 +317,11 @@
                       "render": "badge",
                       "tone": "success"
                     }
-                  ]
+                  ],
+                  "striped": false,
+                  "hover": false,
+                  "bordered": true,
+                  "borderless": false
                 }
               ],
               "icon": "player-play"
