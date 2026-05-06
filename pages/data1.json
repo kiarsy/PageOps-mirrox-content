@@ -361,7 +361,8 @@
               "icon": "git-pull-request"
             }
           ],
-          "style": "underline"
+          "style": "pills",
+          "fill": true
         }
       ]
     }
