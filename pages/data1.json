@@ -24,64 +24,9 @@
           "items": "{{ state.navigation }}"
         },
         {
-          "type": "Tabs",
-          "tabs": [
-            {
-              "label": "Tab 1",
-              "children": []
-            },
-            {
-              "label": "Tab 2",
-              "children": []
-            }
-          ]
-        },
-        {
-          "type": "Table",
-          "rows": [],
-          "columns": [
-            {
-              "field": "name",
-              "label": "Name",
-              "render": "text"
-            },
-            {
-              "field": "status",
-              "label": "Status",
-              "render": "badge",
-              "tone": "success"
-            }
-          ]
-        },
-        {
-          "type": "List",
-          "items": [
-            {
-              "title": "First item",
-              "subtitle": "A subtitle",
-              "icon": "circle"
-            },
-            {
-              "title": "Second item",
-              "subtitle": "Another one",
-              "icon": "circle"
-            }
-          ],
-          "children": [
-            {
-              "type": "Markdown",
-              "content": "{{state.navigation}}"
-            }
-          ]
-        },
-        {
           "type": "Navigation",
           "style": "tabs",
           "items": "{{ {{state.navigation}} }}"
-        },
-        {
-          "type": "Card",
-          "children": []
         },
         {
           "type": "If",
