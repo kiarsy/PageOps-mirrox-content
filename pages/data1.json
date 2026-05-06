@@ -19,6 +19,11 @@
           "type": "Divider"
         },
         {
+          "type": "Navigation",
+          "style": "tabs",
+          "items": "{{ state.navigation }}"
+        },
+        {
           "type": "Tabs",
           "tabs": [
             {
