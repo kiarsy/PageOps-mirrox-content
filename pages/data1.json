@@ -157,7 +157,7 @@
                                       "type": "KeyValue",
                                       "items": [
                                         {
-                                          "value": "{{ countWhere(row.lastActions, 'conclusion',  ['startup_failure','failure']) }}",
+                                          "value": "{{ countWhereArray(row.lastActions, 'conclusion',  ['startup_failure','failure']) }}",
                                           "tone": "danger"
                                         },
                                         {
