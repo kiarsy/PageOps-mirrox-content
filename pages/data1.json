@@ -78,7 +78,7 @@
                               "children": [
                                 {
                                   "type": "Html",
-                                  "content": "{{ action.head_branch + \" on + action.run_started_at }}",
+                                  "content": "{{ action.head_branch + \" on \" + action.run_started_at }}",
                                   "children": []
                                 }
                               ]
