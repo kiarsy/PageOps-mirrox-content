@@ -311,10 +311,9 @@
                       "render": "text"
                     },
                     {
-                      "field": "status",
-                      "label": "Status",
-                      "render": "badge",
-                      "tone": "success"
+                      "field": "title",
+                      "label": "",
+                      "render": "text"
                     }
                   ],
                   "striped": false,
