@@ -160,7 +160,7 @@
                             {
                               "type": "Dropdown",
                               "label": "options",
-                              "tone": "primary",
+                              "tone": "blue",
                               "items": [
                                 {
                                   "label": "Staging",
@@ -179,7 +179,9 @@
                                   "label": "Github Repo",
                                   "icon": "settings"
                                 }
-                              ]
+                              ],
+                              "icon": "settings",
+                              "variant": "ghost"
                             }
                           ],
                           "padded": false,
