@@ -309,74 +309,83 @@
           ]
         },
         {
-          "type": "Tabs",
-          "tabs": [
+          "type": "Row",
+          "deck": true,
+          "children": [
             {
-              "label": "Actions",
+              "type": "Col",
+              "lg": 6,
               "children": [
                 {
-                  "type": "Table",
-                  "rows": "{{ state.repo.lastActions }}",
-                  "columns": [
+                  "type": "Card",
+                  "title": "Card title",
+                  "children": [
                     {
-                      "field": "<span class=\"badge bg-{{row.conclusion=='success'?'success':'danger'}}-lt\">{{row.conclusion}}</span> <b>{{row.display_title}}</b></br><span class='small'> <b>{{row.name}}</b> {{row.head_branch}}</span>",
-                      "label": "Name",
-                      "render": "html"
-                    },
-                    {
-                      "field": "{{row.run_started_at}}",
-                      "render": "date",
-                      "tone": "success",
-                      "align": "end"
+                      "type": "Table",
+                      "rows": "{{ state.repo.lastActions }}",
+                      "columns": [
+                        {
+                          "field": "<span class=\"badge bg-{{row.conclusion=='success'?'success':'danger'}}-lt\">{{row.conclusion}}</span> <b>{{row.display_title}}</b></br><span class='small'> <b>{{row.name}}</b> {{row.head_branch}}</span>",
+                          "label": "Name",
+                          "render": "html"
+                        },
+                        {
+                          "field": "{{row.run_started_at}}",
+                          "render": "date",
+                          "tone": "success",
+                          "align": "end"
+                        }
+                      ],
+                      "striped": false,
+                      "hover": false,
+                      "bordered": false,
+                      "borderless": false,
+                      "rowHref": "{{ row.html_url }}",
+                      "rowOpenInNew": true,
+                      "nowrap": true
                     }
-                  ],
-                  "striped": false,
-                  "hover": false,
-                  "bordered": false,
-                  "borderless": false,
-                  "rowHref": "{{ row.html_url }}",
-                  "rowOpenInNew": true,
-                  "nowrap": true
+                  ]
                 }
-              ],
-              "icon": "player-play"
+              ]
             },
             {
-              "label": "Pull Requests",
+              "type": "Col",
+              "lg": 6,
               "children": [
                 {
-                  "type": "Table",
-                  "rows": "{{ state.repo.openPullRequests }}",
-                  "columns": [
+                  "type": "Card",
+                  "title": "Card title",
+                  "children": [
                     {
-                      "field": "<b>{{row.title}}</b></br><span class='small'> #{{row.id}}   {{row.head}} :: {{row.base}}</span>",
-                      "render": "html",
-                      "label": "Open Prs"
-                    },
-                    {
-                      "field": "created_at",
-                      "render": "date",
-                      "align": "end"
+                      "type": "Table",
+                      "rows": "{{ state.repo.openPullRequests }}",
+                      "columns": [
+                        {
+                          "field": "<b>{{row.title}}</b></br><span class='small'> #{{row.id}}   {{row.head}} :: {{row.base}}</span>",
+                          "render": "html",
+                          "label": "Open Prs"
+                        },
+                        {
+                          "field": "created_at",
+                          "render": "date",
+                          "align": "end"
+                        }
+                      ],
+                      "striped": false,
+                      "hover": false,
+                      "bordered": false,
+                      "borderless": false,
+                      "nowrap": true,
+                      "sticky": false,
+                      "size": "md",
+                      "rowHref": "{{ row.html_url }}",
+                      "rowOpenInNew": true
                     }
-                  ],
-                  "striped": false,
-                  "hover": false,
-                  "bordered": false,
-                  "borderless": false,
-                  "nowrap": true,
-                  "sticky": false,
-                  "size": "md",
-                  "rowHref": "{{ row.html_url }}",
-                  "rowOpenInNew": true
+                  ]
                 }
-              ],
-              "icon": "git-pull-request"
+              ]
             }
-          ],
-          "style": "pills",
-          "fill": false,
-          "children": [],
-          "visible": true
+          ]
         }
       ]
     }
