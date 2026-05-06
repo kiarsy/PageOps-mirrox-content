@@ -79,7 +79,7 @@
                                 {
                                   "type": "Stack",
                                   "direction": "horizontal",
-                                  "gap": "md",
+                                  "gap": "xs",
                                   "children": [
                                     {
                                       "type": "Badge",
@@ -90,7 +90,10 @@
                                       "type": "Text",
                                       "content": "{{action.head_branch}}"
                                     }
-                                  ]
+                                  ],
+                                  "align": "start",
+                                  "justify": "start",
+                                  "wrap": true
                                 }
                               ]
                             },
