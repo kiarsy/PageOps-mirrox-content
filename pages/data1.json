@@ -167,7 +167,7 @@
                                         },
                                         {
                                           "key": "Pull Request",
-                                          "value": "{{row.openPullRequests.length}}",
+                                          "value": "{{row.openPullRequests.length}} open PRs",
                                           "render": "text"
                                         },
                                         {
