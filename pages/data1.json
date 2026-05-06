@@ -17,6 +17,11 @@
       "title": "Pojrct monitoring",
       "children": [
         {
+          "type": "Space",
+          "size": "md",
+          "direction": "vertical"
+        },
+        {
           "type": "If",
           "test": "{{ state.loading }}",
           "children": [
