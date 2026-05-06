@@ -76,7 +76,10 @@
                             }
                           ]
                         }
-                      ]
+                      ],
+                      "ribbonPosition": "top-end",
+                      "ribbon": "Healthy",
+                      "ribbonTone": "success"
                     }
                   ]
                 }
