@@ -150,10 +150,9 @@
                               "render": "text"
                             },
                             {
-                              "field": "status",
-                              "label": "Status",
-                              "render": "badge",
-                              "tone": "success"
+                              "field": "{{relativeTime(row.updated_at)}}",
+                              "label": "",
+                              "render": "text"
                             }
                           ]
                         },
