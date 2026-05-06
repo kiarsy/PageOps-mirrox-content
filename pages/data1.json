@@ -48,22 +48,54 @@
                     {
                       "type": "Col",
                       "lg": 6,
-                      "children": []
+                      "children": [
+                        {
+                          "type": "StatCard",
+                          "label": "Metric",
+                          "value": 0,
+                          "icon": "chart",
+                          "tone": "primary"
+                        }
+                      ]
                     },
                     {
                       "type": "Col",
                       "lg": 6,
-                      "children": []
+                      "children": [
+                        {
+                          "type": "StatCard",
+                          "label": "Metric",
+                          "value": 0,
+                          "icon": "chart",
+                          "tone": "primary"
+                        }
+                      ]
                     },
                     {
                       "type": "Col",
                       "lg": 6,
-                      "children": []
+                      "children": [
+                        {
+                          "type": "StatCard",
+                          "label": "Metric",
+                          "value": 0,
+                          "icon": "chart",
+                          "tone": "primary"
+                        }
+                      ]
                     },
                     {
                       "type": "Col",
                       "lg": 6,
-                      "children": []
+                      "children": [
+                        {
+                          "type": "StatCard",
+                          "label": "Metric",
+                          "value": 0,
+                          "icon": "chart",
+                          "tone": "primary"
+                        }
+                      ]
                     }
                   ]
                 }
