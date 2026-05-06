@@ -50,7 +50,38 @@
                   "children": [
                     {
                       "type": "Card",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "Badge",
+                          "label": "New",
+                          "tone": "primary"
+                        },
+                        {
+                          "type": "Grid",
+                          "cols": 3,
+                          "gap": "md",
+                          "children": [
+                            {
+                              "type": "Tag",
+                              "label": "tag",
+                              "tone": "secondary"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "KeyValue",
+                          "items": [
+                            {
+                              "key": "Name",
+                              "value": "Acme"
+                            },
+                            {
+                              "key": "Status",
+                              "value": "Active"
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
