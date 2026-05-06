@@ -80,7 +80,7 @@
                                     {
                                       "type": "Button",
                                       "label": "Github",
-                                      "tone": "primary"
+                                      "tone": "info"
                                     },
                                     {
                                       "type": "Button",
