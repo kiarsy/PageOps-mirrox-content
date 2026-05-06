@@ -55,20 +55,17 @@
                           "type": "KeyValue",
                           "items": [
                             {
-                              "key": "Name",
-                              "value": "CNema.Shared"
-                            },
-                            {
-                              "key": "Status",
-                              "value": "Active"
-                            },
-                            {
                               "key": "Last Update",
                               "value": "3 days ago (2026-05-04T22:38:16Z)"
                             },
                             {
                               "key": "Actions",
                               "value": "Good"
+                            },
+                            {
+                              "key": "Pull Request",
+                              "value": "2 open",
+                              "render": "text"
                             }
                           ]
                         }
