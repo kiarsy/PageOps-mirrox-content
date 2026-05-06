@@ -33,9 +33,67 @@
           "test": "{{ !state.loading }}",
           "children": [
             {
-              "type": "Navigation",
-              "style": "tabs",
-              "items": "{{ state.navigation }}"
+              "type": "Row",
+              "deck": true,
+              "children": [
+                {
+                  "type": "For",
+                  "items": "{{ data.users.items }}",
+                  "as": "row",
+                  "children": [
+                    {
+                      "type": "Col",
+                      "lg": 2,
+                      "children": [
+                        {
+                          "type": "Card",
+                          "children": [
+                            {
+                              "type": "Grid",
+                              "cols": 1,
+                              "gap": "xs",
+                              "children": [
+                                {
+                                  "type": "KeyValue",
+                                  "items": [
+                                    {
+                                      "key": "Actions",
+                                      "value": "1 Failed",
+                                      "tone": "danger"
+                                    },
+                                    {
+                                      "key": "Pull Request",
+                                      "value": "2 open",
+                                      "render": "text"
+                                    },
+                                    {
+                                      "key": "Last Update",
+                                      "value": "3 days ago (2026-05-04T22:38:16Z)"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "Button",
+                                  "label": "Details",
+                                  "tone": "primary",
+                                  "variant": "outline"
+                                }
+                              ]
+                            }
+                          ],
+                          "ribbonPosition": "top-end",
+                          "ribbon": "Healthy",
+                          "ribbonTone": "success",
+                          "stampTone": "azure",
+                          "status": "green",
+                          "title": "CNema.Shared",
+                          "actions": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "type": "Divider"
@@ -43,58 +101,7 @@
             {
               "type": "Row",
               "deck": true,
-              "children": [
-                {
-                  "type": "Col",
-                  "lg": 2,
-                  "children": [
-                    {
-                      "type": "Card",
-                      "children": [
-                        {
-                          "type": "Grid",
-                          "cols": 1,
-                          "gap": "xs",
-                          "children": [
-                            {
-                              "type": "KeyValue",
-                              "items": [
-                                {
-                                  "key": "Actions",
-                                  "value": "1 Failed",
-                                  "tone": "danger"
-                                },
-                                {
-                                  "key": "Pull Request",
-                                  "value": "2 open",
-                                  "render": "text"
-                                },
-                                {
-                                  "key": "Last Update",
-                                  "value": "3 days ago (2026-05-04T22:38:16Z)"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "Button",
-                              "label": "Details",
-                              "tone": "primary",
-                              "variant": "outline"
-                            }
-                          ]
-                        }
-                      ],
-                      "ribbonPosition": "top-end",
-                      "ribbon": "Healthy",
-                      "ribbonTone": "success",
-                      "stampTone": "azure",
-                      "status": "green",
-                      "title": "CNema.Shared",
-                      "actions": []
-                    }
-                  ]
-                }
-              ]
+              "children": []
             },
             {
               "type": "Row",
