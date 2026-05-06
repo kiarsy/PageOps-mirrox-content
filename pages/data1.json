@@ -316,12 +316,14 @@
                     }
                   ],
                   "striped": false,
-                  "hover": true,
+                  "hover": false,
                   "bordered": true,
                   "borderless": false,
                   "nowrap": true,
                   "sticky": false,
-                  "size": "md"
+                  "size": "md",
+                  "rowOpenInNew": true,
+                  "rowHref": "{{ html_url }}"
                 }
               ]
             },
