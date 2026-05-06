@@ -58,7 +58,7 @@
                                   "children": [
                                     {
                                       "type": "Table",
-                                      "rows": "{{ {{row.lastActions}} }}",
+                                      "rows": "{{ row.lastActions }}",
                                       "columns": [
                                         {
                                           "field": "name",
