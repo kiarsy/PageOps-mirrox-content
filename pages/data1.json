@@ -195,13 +195,7 @@
                               "stampTone": "azure",
                               "status": "green",
                               "title": "{{row.name}}",
-                              "actions": [
-                                {
-                                  "type": "Badge",
-                                  "label": "New",
-                                  "tone": "primary"
-                                }
-                              ],
+                              "actions": [],
                               "statusPosition": "start"
                             }
                           ]
