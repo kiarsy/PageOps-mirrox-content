@@ -318,7 +318,7 @@
                       "tone": "success"
                     },
                     {
-                      "field": "row.conclusion",
+                      "field": "{{row.conclusion}}",
                       "label": "",
                       "render": "badge",
                       "tone": "{{row.conclusion=='success'?'success':'danger'}}"
