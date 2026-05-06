@@ -62,7 +62,7 @@
                                       "columns": [
                                         {
                                           "field": "head_branch",
-                                          "label": "head_branch",
+                                          "label": "branch",
                                           "render": "text"
                                         },
                                         {
