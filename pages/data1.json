@@ -200,7 +200,7 @@
                                           "onClick": "openService({service:row.name})"
                                         }
                                       ],
-                                      "justify": "between"
+                                      "justify": "start"
                                     }
                                   ]
                                 }
