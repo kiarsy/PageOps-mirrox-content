@@ -296,6 +296,17 @@
           ]
         },
         {
+          "type": "Row",
+          "deck": true,
+          "children": [
+            {
+              "type": "Col",
+              "lg": 12,
+              "children": []
+            }
+          ]
+        },
+        {
           "type": "Text",
           "content": "{{state.page}}"
         }
