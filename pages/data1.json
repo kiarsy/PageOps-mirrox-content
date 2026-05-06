@@ -308,7 +308,7 @@
                   "columns": [
                     {
                       "field": "{{row.title + \"</br>\"}}",
-                      "render": "text"
+                      "render": "html"
                     },
                     {
                       "field": "created_at",
