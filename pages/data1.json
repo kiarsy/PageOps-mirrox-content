@@ -128,7 +128,8 @@
                             {
                               "type": "Heading",
                               "content": "PRs",
-                              "level": 3
+                              "level": 3,
+                              "visible": "{{ row.openPullRequests.length>0 }}"
                             },
                             {
                               "type": "For",
