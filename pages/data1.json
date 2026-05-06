@@ -314,7 +314,8 @@
                     {
                       "field": "{{row.run_started_at}}",
                       "render": "date",
-                      "tone": "success"
+                      "tone": "success",
+                      "align": "end"
                     }
                   ],
                   "striped": false,
