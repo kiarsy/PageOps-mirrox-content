@@ -303,6 +303,11 @@
               "label": "Tab 1",
               "children": [
                 {
+                  "type": "Text",
+                  "content": "Some text",
+                  "size": "xs"
+                },
+                {
                   "type": "Table",
                   "rows": "{{ state.repo.openPullRequests }}",
                   "columns": [
