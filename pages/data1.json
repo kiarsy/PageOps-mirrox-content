@@ -48,84 +48,9 @@
                       "lg": 2,
                       "children": [
                         {
-                          "type": "Section",
-                          "title": "{{row.name}}",
-                          "children": [
-                            {
-                              "type": "Card",
-                              "children": [
-                                {
-                                  "type": "Tabs",
-                                  "tabs": [
-                                    {
-                                      "label": "Actions",
-                                      "children": [
-                                        {
-                                          "type": "Table",
-                                          "rows": "{{ row.lastActions }}",
-                                          "columns": [
-                                            {
-                                              "field": "conclusion",
-                                              "label": "Status",
-                                              "render": "badge",
-                                              "tone": "{{ value == 'success' ? 'success' : 'danger' }}"
-                                            },
-                                            {
-                                              "field": "head_branch",
-                                              "label": "branch",
-                                              "render": "text"
-                                            },
-                                            {
-                                              "field": "name",
-                                              "label": "Name",
-                                              "render": "text"
-                                            }
-                                          ],
-                                          "striped": true,
-                                          "hover": true,
-                                          "bordered": false,
-                                          "borderless": true,
-                                          "nowrap": true,
-                                          "rowHref": "{{ row.html_url }}"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "label": "PRs",
-                                      "children": [
-                                        {
-                                          "type": "Table",
-                                          "rows": "{{ row.openPullRequests }}",
-                                          "columns": [
-                                            {
-                                              "field": "title",
-                                              "label": "title",
-                                              "render": "text"
-                                            },
-                                            {
-                                              "field": "base",
-                                              "label": "base",
-                                              "render": "text"
-                                            },
-                                            {
-                                              "field": "head",
-                                              "label": "head",
-                                              "render": "text"
-                                            }
-                                          ],
-                                          "rowHref": "{{ row.html_url }}"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ],
-                              "stampTone": "green",
-                              "ribbonTone": "green",
-                              "actions": [],
-                              "padded": true
-                            }
-                          ]
+                          "type": "Button",
+                          "label": "Click me",
+                          "tone": "primary"
                         }
                       ]
                     }
