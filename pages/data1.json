@@ -330,7 +330,8 @@
                   "rowHref": "{{ row.html_url }}",
                   "rowOpenInNew": true
                 }
-              ]
+              ],
+              "icon": "git-pull-request"
             },
             {
               "label": "Tab 2",
