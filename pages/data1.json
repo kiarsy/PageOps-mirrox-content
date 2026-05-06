@@ -157,8 +157,9 @@
                                       "type": "KeyValue",
                                       "items": [
                                         {
-                                          "value": "{{ countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure') }}",
-                                          "tone": "danger"
+                                          "value": "{{ countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure') }} Failed",
+                                          "tone": "danger",
+                                          "key": "Actions"
                                         },
                                         {
                                           "key": "Pull Request",
