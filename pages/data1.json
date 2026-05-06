@@ -38,6 +38,11 @@
           "test": "{{ !state.loading }}",
           "children": [
             {
+              "type": "Section",
+              "title": "Section",
+              "children": []
+            },
+            {
               "type": "Row",
               "deck": true,
               "children": [
