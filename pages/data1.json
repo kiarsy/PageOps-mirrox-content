@@ -80,13 +80,14 @@
                                     {
                                       "type": "Button",
                                       "label": "Github",
-                                      "tone": "info"
+                                      "tone": "info",
+                                      "variant": "outline"
                                     },
                                     {
                                       "type": "Button",
                                       "label": "Details",
                                       "tone": "primary",
-                                      "variant": "outline"
+                                      "variant": "solid"
                                     }
                                   ],
                                   "justify": "between"
