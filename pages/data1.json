@@ -52,7 +52,7 @@
                         {
                           "type": "StatCard",
                           "label": "Failed Actions",
-                          "value": "{{ 1 }}",
+                          "value": "{{ 4 }}",
                           "icon": "x",
                           "tone": "danger"
                         }
@@ -64,10 +64,10 @@
                       "children": [
                         {
                           "type": "StatCard",
-                          "label": "Metric",
-                          "value": 0,
-                          "icon": "chart",
-                          "tone": "primary"
+                          "label": "Failed repos",
+                          "value": "{{ 2 }}",
+                          "icon": "x",
+                          "tone": "danger"
                         }
                       ]
                     },
