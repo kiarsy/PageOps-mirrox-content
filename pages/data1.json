@@ -51,6 +51,19 @@
                       "children": [
                         {
                           "type": "StatCard",
+                          "label": "Running Actions",
+                          "value": 0,
+                          "icon": "chart",
+                          "tone": "azure"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Col",
+                      "lg": 2,
+                      "children": [
+                        {
+                          "type": "StatCard",
                           "label": "Failed Actions",
                           "value": "{{ 4 }}",
                           "icon": "x",
