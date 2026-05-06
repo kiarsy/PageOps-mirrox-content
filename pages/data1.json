@@ -62,7 +62,12 @@
                                   "children": []
                                 }
                               ]
-                            },
+                            }
+                          ],
+                          "subtitle": "healthy",
+                          "stampTone": "green",
+                          "ribbonTone": "green",
+                          "actions": [
                             {
                               "type": "Dropdown",
                               "label": "Actions",
@@ -88,10 +93,6 @@
                               ]
                             }
                           ],
-                          "subtitle": "healthy",
-                          "stampTone": "green",
-                          "ribbonTone": "green",
-                          "actions": [],
                           "padded": true
                         }
                       ]
