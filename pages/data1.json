@@ -44,7 +44,28 @@
                 {
                   "type": "Row",
                   "deck": true,
-                  "children": []
+                  "children": [
+                    {
+                      "type": "Col",
+                      "lg": 6,
+                      "children": []
+                    },
+                    {
+                      "type": "Col",
+                      "lg": 6,
+                      "children": []
+                    },
+                    {
+                      "type": "Col",
+                      "lg": 6,
+                      "children": []
+                    },
+                    {
+                      "type": "Col",
+                      "lg": 6,
+                      "children": []
+                    }
+                  ]
                 }
               ],
               "description": "asd"
