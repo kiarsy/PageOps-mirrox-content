@@ -86,7 +86,7 @@
                           "ribbonTone": "success",
                           "stampTone": "azure",
                           "status": "green",
-                          "title": "CNema.Shared",
+                          "title": "{{row.name}}",
                           "actions": []
                         }
                       ]
