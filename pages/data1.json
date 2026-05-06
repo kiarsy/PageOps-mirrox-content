@@ -55,17 +55,18 @@
                           "type": "KeyValue",
                           "items": [
                             {
-                              "key": "Last Update",
-                              "value": "3 days ago (2026-05-04T22:38:16Z)"
-                            },
-                            {
                               "key": "Actions",
-                              "value": "1 Failed"
+                              "value": "1 Failed",
+                              "tone": "danger"
                             },
                             {
                               "key": "Pull Request",
                               "value": "2 open",
                               "render": "text"
+                            },
+                            {
+                              "key": "Last Update",
+                              "value": "3 days ago (2026-05-04T22:38:16Z)"
                             }
                           ]
                         }
@@ -75,7 +76,14 @@
                       "ribbonTone": "success",
                       "stampTone": "azure",
                       "status": "green",
-                      "title": "CNema.Shared"
+                      "title": "CNema.Shared",
+                      "actions": [
+                        {
+                          "type": "Button",
+                          "label": "Details",
+                          "tone": "primary"
+                        }
+                      ]
                     }
                   ]
                 }
