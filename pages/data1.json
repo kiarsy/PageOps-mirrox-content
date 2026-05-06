@@ -321,7 +321,9 @@
                   "striped": false,
                   "hover": false,
                   "bordered": true,
-                  "borderless": false
+                  "borderless": false,
+                  "rowHref": "{{ row.html_url }}",
+                  "rowOpenInNew": true
                 }
               ],
               "icon": "player-play"
