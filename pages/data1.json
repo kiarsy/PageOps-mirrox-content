@@ -60,7 +60,7 @@
                   "children": [
                     {
                       "type": "Col",
-                      "lg": 2,
+                      "lg": 3,
                       "children": [
                         {
                           "type": "Card",
@@ -155,6 +155,7 @@
                             }
                           ],
                           "subtitle": "asdasd",
+                          "stampTone": "pink",
                           "ribbon": "asdasd",
                           "ribbonTone": "green"
                         }
