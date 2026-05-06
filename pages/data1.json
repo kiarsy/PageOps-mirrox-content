@@ -168,7 +168,7 @@
                                   "icon": "edit"
                                 },
                                 {
-                                  "label": "Delete",
+                                  "label": "Production",
                                   "icon": "trash",
                                   "tone": "danger"
                                 },
