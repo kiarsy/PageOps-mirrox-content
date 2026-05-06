@@ -55,7 +55,25 @@
                               "tabs": [
                                 {
                                   "label": "Actions",
-                                  "children": []
+                                  "children": [
+                                    {
+                                      "type": "Table",
+                                      "rows": "{{ {{row.lastActions}} }}",
+                                      "columns": [
+                                        {
+                                          "field": "name",
+                                          "label": "Name",
+                                          "render": "text"
+                                        },
+                                        {
+                                          "field": "status",
+                                          "label": "Status",
+                                          "render": "badge",
+                                          "tone": "success"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 },
                                 {
                                   "label": "PRs",
