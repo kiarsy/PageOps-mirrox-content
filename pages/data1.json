@@ -309,7 +309,7 @@
                     {
                       "field": "<b>{{row.display_title}}</b></br><span class='small'> #{{row.name}}   {{row.head}} :: {{row.base}}</span>",
                       "label": "Name",
-                      "render": "text"
+                      "render": "html"
                     },
                     {
                       "field": "{{row.conclusion}}",
