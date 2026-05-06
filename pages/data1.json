@@ -269,6 +269,18 @@
     "Service-details": {
       "tree": [
         {
+          "type": "Breadcrumb",
+          "items": [
+            {
+              "label": "Home",
+              "href": "/"
+            },
+            {
+              "label": "{{state.page}}"
+            }
+          ]
+        },
+        {
           "type": "Heading",
           "content": "Heading",
           "level": 2,
