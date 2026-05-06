@@ -129,108 +129,96 @@
               ]
             },
             {
-              "type": "Space",
-              "size": "md",
-              "direction": "vertical"
-            },
-            {
-              "type": "Tabs",
-              "tabs": [
+              "type": "Section",
+              "title": "Services",
+              "children": [
                 {
-                  "label": "Services",
+                  "type": "Row",
+                  "deck": true,
                   "children": [
                     {
-                      "type": "Row",
-                      "deck": true,
+                      "type": "For",
+                      "items": "{{ state.repos }}",
+                      "as": "row",
                       "children": [
                         {
-                          "type": "For",
-                          "items": "{{ state.repos }}",
-                          "as": "row",
+                          "type": "Col",
+                          "lg": 3,
                           "children": [
                             {
-                              "type": "Col",
-                              "lg": 3,
+                              "type": "Card",
                               "children": [
                                 {
-                                  "type": "Card",
+                                  "type": "Grid",
+                                  "cols": 1,
+                                  "gap": "xs",
                                   "children": [
                                     {
-                                      "type": "Grid",
-                                      "cols": 1,
-                                      "gap": "xs",
-                                      "children": [
+                                      "type": "KeyValue",
+                                      "items": [
                                         {
-                                          "type": "KeyValue",
-                                          "items": [
-                                            {
-                                              "key": "Actions",
-                                              "value": "1 Failed",
-                                              "tone": "danger"
-                                            },
-                                            {
-                                              "key": "Pull Request",
-                                              "value": "2 open",
-                                              "render": "text"
-                                            },
-                                            {
-                                              "key": "Last Update",
-                                              "value": "3 days ago ({{row.updated_at}})"
-                                            }
-                                          ]
+                                          "key": "Actions",
+                                          "value": "1 Failed",
+                                          "tone": "danger"
                                         },
                                         {
-                                          "type": "Stack",
-                                          "direction": "horizontal",
-                                          "gap": "md",
-                                          "children": [
-                                            {
-                                              "type": "Button",
-                                              "label": "Github",
-                                              "tone": "info",
-                                              "variant": "outline",
-                                              "icon": "git-fork"
-                                            },
-                                            {
-                                              "type": "Button",
-                                              "label": "Details",
-                                              "tone": "primary",
-                                              "variant": "solid",
-                                              "icon": "list-details",
-                                              "onClick": "openService({service:row.name})"
-                                            }
-                                          ],
-                                          "justify": "between"
+                                          "key": "Pull Request",
+                                          "value": "2 open",
+                                          "render": "text"
+                                        },
+                                        {
+                                          "key": "Last Update",
+                                          "value": "3 days ago ({{row.updated_at}})"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "type": "Stack",
+                                      "direction": "horizontal",
+                                      "gap": "md",
+                                      "children": [
+                                        {
+                                          "type": "Button",
+                                          "label": "Github",
+                                          "tone": "info",
+                                          "variant": "outline",
+                                          "icon": "git-fork"
+                                        },
+                                        {
+                                          "type": "Button",
+                                          "label": "Details",
+                                          "tone": "primary",
+                                          "variant": "solid",
+                                          "icon": "list-details",
+                                          "onClick": "openService({service:row.name})"
+                                        }
+                                      ],
+                                      "justify": "between"
                                     }
-                                  ],
-                                  "ribbonPosition": "top-end",
-                                  "ribbon": "Healthy",
-                                  "ribbonTone": "success",
-                                  "stampTone": "azure",
-                                  "status": "green",
-                                  "title": "{{row.name}}",
-                                  "actions": [],
-                                  "statusPosition": "start"
+                                  ]
                                 }
-                              ]
+                              ],
+                              "ribbonPosition": "top-end",
+                              "ribbon": "Healthy",
+                              "ribbonTone": "success",
+                              "stampTone": "azure",
+                              "status": "green",
+                              "title": "{{row.name}}",
+                              "actions": [],
+                              "statusPosition": "start"
                             }
                           ]
                         }
                       ]
                     }
-                  ],
-                  "icon": "server"
-                },
-                {
-                  "label": "Packages",
-                  "children": [],
-                  "icon": "package"
+                  ]
                 }
-              ],
-              "style": "tabs",
-              "fill": true
+              ]
+            },
+            {
+              "type": "Section",
+              "title": "Packages",
+              "children": []
             }
           ]
         }
@@ -284,7 +272,7 @@
       "tabs": []
     }
   ],
-  "width": "wide",
+  "width": "narrow",
   "subpages": {
     "Service-details": {
       "tree": [
