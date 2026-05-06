@@ -57,7 +57,7 @@
                   "children": [
                     {
                       "type": "Col",
-                      "lg": 2,
+                      "lg": 1,
                       "children": [
                         {
                           "type": "Card",
