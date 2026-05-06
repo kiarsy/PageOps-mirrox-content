@@ -23,10 +23,6 @@
           "direction": "vertical"
         },
         {
-          "type": "Widget",
-          "pageId": ""
-        },
-        {
           "type": "If",
           "test": "{{ state.loading }}",
           "children": [
