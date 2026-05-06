@@ -251,6 +251,16 @@
           "visible": "{{ !state.loading }}"
         }
       ]
+    },
+    {
+      "type": "If",
+      "test": "{{ state.page!='home' }}",
+      "children": [
+        {
+          "type": "Widget",
+          "subpageId": "Service-details"
+        }
+      ]
     }
   ],
   "width": "narrow",
