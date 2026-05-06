@@ -45,29 +45,9 @@
           "test": "{{ !state.loading }}",
           "children": [
             {
-              "type": "Stack",
-              "direction": "vertical",
-              "gap": "lg",
-              "children": [
-                {
-                  "type": "Col",
-                  "lg": 12,
-                  "children": [
-                    {
-                      "type": "For",
-                      "items": "{{ state.repos }}",
-                      "as": "row",
-                      "children": [
-                        {
-                          "type": "Button",
-                          "label": "{{row.name}}",
-                          "tone": "primary"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
+              "type": "Navigation",
+              "style": "tabs",
+              "items": "{{ state.navigation }}"
             }
           ]
         }
