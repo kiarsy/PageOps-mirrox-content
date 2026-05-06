@@ -255,7 +255,7 @@
     },
     {
       "type": "If",
-      "test": "{{ !state.loading&state.page!='home' }}",
+      "test": "{{ !state.loading&&state.page!='home' }}",
       "children": [
         {
           "type": "Widget",
