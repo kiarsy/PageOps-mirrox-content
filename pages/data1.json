@@ -64,7 +64,7 @@
                                           "field": "conclusion",
                                           "label": "Status",
                                           "render": "badge",
-                                          "tone": "{{1==2 ? 'success' : 'danger'}}"
+                                          "tone": "{{ row.conclusion === 'success' ? 'success' : 'danger' }}"
                                         },
                                         {
                                           "field": "head_branch",
