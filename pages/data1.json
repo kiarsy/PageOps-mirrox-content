@@ -255,13 +255,14 @@
     },
     {
       "type": "If",
-      "test": "{{ state.page!='home' }}",
+      "test": "{{ !state.loading&state.page!='home' }}",
       "children": [
         {
           "type": "Widget",
           "subpageId": "Service-details"
         }
-      ]
+      ],
+      "tabs": []
     }
   ],
   "width": "narrow",
