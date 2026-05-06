@@ -169,7 +169,7 @@
                               "variant": "ghost"
                             }
                           ],
-                          "padded": false,
+                          "padded": true,
                           "stamp": "check"
                         }
                       ]
