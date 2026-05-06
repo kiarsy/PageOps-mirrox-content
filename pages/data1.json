@@ -182,7 +182,9 @@
                                           "label": "Github",
                                           "tone": "info",
                                           "variant": "outline",
-                                          "icon": "git-fork"
+                                          "icon": "git-fork",
+                                          "href": "{{row.html_url}}",
+                                          "openInNew": true
                                         },
                                         {
                                           "type": "Button",
