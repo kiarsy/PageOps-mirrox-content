@@ -54,7 +54,7 @@
                         {
                           "type": "StatCard",
                           "label": "Running Actions",
-                          "value": "{{ 0 }}",
+                          "value": "{{ state.statics.runningActions }}",
                           "icon": "player-play",
                           "tone": "azure"
                         }
