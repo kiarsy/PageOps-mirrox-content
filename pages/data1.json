@@ -269,23 +269,24 @@
     "Service-details": {
       "tree": [
         {
-          "type": "Breadcrumb",
-          "items": [
+          "type": "Page",
+          "title": "{{state.page}}",
+          "children": [
             {
-              "label": "Home",
-              "onClick": "openService({service:'home'})"
-            },
-            {
-              "label": "{{state.page}}"
+              "type": "Breadcrumb",
+              "items": [
+                {
+                  "label": "Home",
+                  "onClick": "openService({service:'home'})"
+                },
+                {
+                  "label": "{{state.page}}"
+                }
+              ],
+              "children": []
             }
           ],
-          "children": []
-        },
-        {
-          "type": "Heading",
-          "content": "Heading",
-          "level": 2,
-          "children": []
+          "pretitle": "details"
         },
         {
           "type": "Text",
