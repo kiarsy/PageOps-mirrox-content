@@ -34,24 +34,6 @@
           "test": "{{ !state.loading }}",
           "children": [
             {
-              "type": "Accordion",
-              "items": [
-                {
-                  "title": "Section one",
-                  "body": "Content for section one.",
-                  "defaultOpen": true
-                },
-                {
-                  "title": "Section two",
-                  "body": "Content for section two."
-                },
-                {
-                  "title": "Section three",
-                  "body": "Content for section three."
-                }
-              ]
-            },
-            {
               "type": "Row",
               "deck": true,
               "children": [
