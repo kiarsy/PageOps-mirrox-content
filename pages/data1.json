@@ -32,6 +32,21 @@
           ]
         },
         {
+          "type": "List",
+          "items": [
+            {
+              "title": "First item",
+              "subtitle": "A subtitle",
+              "icon": "circle"
+            },
+            {
+              "title": "Second item",
+              "subtitle": "Another one",
+              "icon": "circle"
+            }
+          ]
+        },
+        {
           "type": "Card",
           "title": "Card title",
           "children": []
