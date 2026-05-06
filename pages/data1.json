@@ -141,7 +141,7 @@
       "actions": [
         {
           "type": "Dropdown",
-          "label": "Environment",
+          "label": "{{state.environment}}",
           "tone": "azure",
           "items": [
             {
