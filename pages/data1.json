@@ -160,7 +160,7 @@
                           "actions": [
                             {
                               "type": "Dropdown",
-                              "label": "Run",
+                              "label": "options",
                               "tone": "primary",
                               "items": [
                                 {
