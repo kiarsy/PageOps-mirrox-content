@@ -159,7 +159,10 @@
                                         {
                                           "value": "{{ countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure') }} Failed",
                                           "tone": "danger",
-                                          "key": "Actions"
+                                          "key": "Actions",
+                                          "buttonSize": "sm",
+                                          "buttonVariant": "solid",
+                                          "soft": true
                                         },
                                         {
                                           "key": "Pull Request",
