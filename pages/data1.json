@@ -298,6 +298,21 @@
         {
           "type": "Text",
           "content": "{{state.page}}"
+        },
+        {
+          "type": "Breadcrumb",
+          "items": [
+            {
+              "label": "Home",
+              "href": "/"
+            },
+            {
+              "label": "{{state.page}}"
+            },
+            {
+              "label": "Page"
+            }
+          ]
         }
       ]
     }
