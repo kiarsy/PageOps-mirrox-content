@@ -61,6 +61,12 @@
                                       "rows": "{{ row.lastActions }}",
                                       "columns": [
                                         {
+                                          "field": "status",
+                                          "label": "Status",
+                                          "render": "badge",
+                                          "tone": "success"
+                                        },
+                                        {
                                           "field": "head_branch",
                                           "label": "branch",
                                           "render": "text"
@@ -69,12 +75,6 @@
                                           "field": "name",
                                           "label": "Name",
                                           "render": "text"
-                                        },
-                                        {
-                                          "field": "status",
-                                          "label": "Status",
-                                          "render": "badge",
-                                          "tone": "success"
                                         }
                                       ],
                                       "striped": true,
