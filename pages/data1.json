@@ -48,8 +48,8 @@
           "tone": "azure",
           "items": [
             {
-              "label": "Stage",
-              "icon": "{{state.environment == 'Stage' ? 'check':''}}",
+              "label": "Staging",
+              "icon": "{{state.environment == 'Staging' ? 'check':''}}",
               "divider": false
             },
             {
