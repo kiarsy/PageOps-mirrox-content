@@ -62,22 +62,18 @@
                         {
                           "type": "Card",
                           "title": "{{row.name}}",
-                          "children": [],
-                          "subtitle": "healthy",
-                          "stampTone": "green",
-                          "ribbonTone": "green",
-                          "actions": [
+                          "children": [
                             {
                               "type": "Dropdown",
-                              "label": "options",
-                              "tone": "blue",
+                              "label": "Actions",
+                              "tone": "primary",
                               "items": [
                                 {
-                                  "label": "Staging",
+                                  "label": "Edit",
                                   "icon": "edit"
                                 },
                                 {
-                                  "label": "Production",
+                                  "label": "Delete",
                                   "icon": "trash",
                                   "tone": "danger"
                                 },
@@ -86,14 +82,16 @@
                                   "label": ""
                                 },
                                 {
-                                  "label": "Github Repo",
+                                  "label": "Settings",
                                   "icon": "settings"
                                 }
-                              ],
-                              "icon": "settings",
-                              "variant": "ghost"
+                              ]
                             }
                           ],
+                          "subtitle": "healthy",
+                          "stampTone": "green",
+                          "ribbonTone": "green",
+                          "actions": [],
                           "padded": true
                         }
                       ]
