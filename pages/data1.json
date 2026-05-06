@@ -37,7 +37,7 @@
         },
         {
           "type": "If",
-          "test": "{{ !state.loading }}",
+          "test": "{{ !state.loading&&state.page=='home' }}",
           "children": [
             {
               "type": "Section",
