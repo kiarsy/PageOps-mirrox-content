@@ -103,77 +103,83 @@
               "description": "asd"
             },
             {
-              "type": "Row",
-              "deck": true,
+              "type": "Section",
+              "title": "Services",
               "children": [
                 {
-                  "type": "For",
-                  "items": "{{ state.repos }}",
-                  "as": "row",
+                  "type": "Row",
+                  "deck": true,
                   "children": [
                     {
-                      "type": "Col",
-                      "lg": 2,
+                      "type": "For",
+                      "items": "{{ state.repos }}",
+                      "as": "row",
                       "children": [
                         {
-                          "type": "Card",
+                          "type": "Col",
+                          "lg": 2,
                           "children": [
                             {
-                              "type": "Grid",
-                              "cols": 1,
-                              "gap": "xs",
+                              "type": "Card",
                               "children": [
                                 {
-                                  "type": "KeyValue",
-                                  "items": [
-                                    {
-                                      "key": "Actions",
-                                      "value": "1 Failed",
-                                      "tone": "danger"
-                                    },
-                                    {
-                                      "key": "Pull Request",
-                                      "value": "2 open",
-                                      "render": "text"
-                                    },
-                                    {
-                                      "key": "Last Update",
-                                      "value": "3 days ago ({{row.updated_at}})"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "Stack",
-                                  "direction": "horizontal",
-                                  "gap": "md",
+                                  "type": "Grid",
+                                  "cols": 1,
+                                  "gap": "xs",
                                   "children": [
                                     {
-                                      "type": "Button",
-                                      "label": "Github",
-                                      "tone": "info",
-                                      "variant": "outline",
-                                      "icon": "git-compare"
+                                      "type": "KeyValue",
+                                      "items": [
+                                        {
+                                          "key": "Actions",
+                                          "value": "1 Failed",
+                                          "tone": "danger"
+                                        },
+                                        {
+                                          "key": "Pull Request",
+                                          "value": "2 open",
+                                          "render": "text"
+                                        },
+                                        {
+                                          "key": "Last Update",
+                                          "value": "3 days ago ({{row.updated_at}})"
+                                        }
+                                      ]
                                     },
                                     {
-                                      "type": "Button",
-                                      "label": "Details",
-                                      "tone": "primary",
-                                      "variant": "solid",
-                                      "icon": "list-details"
+                                      "type": "Stack",
+                                      "direction": "horizontal",
+                                      "gap": "md",
+                                      "children": [
+                                        {
+                                          "type": "Button",
+                                          "label": "Github",
+                                          "tone": "info",
+                                          "variant": "outline",
+                                          "icon": "git-compare"
+                                        },
+                                        {
+                                          "type": "Button",
+                                          "label": "Details",
+                                          "tone": "primary",
+                                          "variant": "solid",
+                                          "icon": "list-details"
+                                        }
+                                      ],
+                                      "justify": "between"
                                     }
-                                  ],
-                                  "justify": "between"
+                                  ]
                                 }
-                              ]
+                              ],
+                              "ribbonPosition": "top-end",
+                              "ribbon": "Healthy",
+                              "ribbonTone": "success",
+                              "stampTone": "azure",
+                              "status": "green",
+                              "title": "{{row.name}}",
+                              "actions": []
                             }
-                          ],
-                          "ribbonPosition": "top-end",
-                          "ribbon": "Healthy",
-                          "ribbonTone": "success",
-                          "stampTone": "azure",
-                          "status": "green",
-                          "title": "{{row.name}}",
-                          "actions": []
+                          ]
                         }
                       ]
                     }
