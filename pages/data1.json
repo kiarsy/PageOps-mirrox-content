@@ -72,7 +72,9 @@
                         },
                         {
                           "type": "Button",
-                          "label": "Details"
+                          "label": "Details",
+                          "tone": "primary",
+                          "variant": "outline"
                         }
                       ],
                       "ribbonPosition": "top-end",
