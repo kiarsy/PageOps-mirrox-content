@@ -53,7 +53,7 @@
             },
             {
               "label": "Production",
-              "icon": "{{state.environment == 'Staging' ? 'check':''}}"
+              "icon": "{{state.environment == 'Production' ? 'check':''}}"
             }
           ],
           "variant": "outline"
