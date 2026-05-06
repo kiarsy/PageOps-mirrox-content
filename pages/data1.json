@@ -93,7 +93,8 @@
                                       "type": "Button",
                                       "label": "Details",
                                       "tone": "primary",
-                                      "variant": "solid"
+                                      "variant": "solid",
+                                      "icon": "list-details"
                                     }
                                   ],
                                   "justify": "between"
