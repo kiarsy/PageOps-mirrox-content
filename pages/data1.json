@@ -312,7 +312,6 @@
                     },
                     {
                       "field": "created_at",
-                      "label": "created_at",
                       "render": "date"
                     }
                   ],
