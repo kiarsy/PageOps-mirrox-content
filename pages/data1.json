@@ -211,10 +211,9 @@
                                 }
                               ],
                               "ribbonPosition": "bottom-end",
-                              "ribbon": "{{ (countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure'))>0?'attention':'' }}",
                               "ribbonTone": "yellow",
                               "stampTone": "azure",
-                              "status": "green",
+                              "status": "{{ (countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure'))>0?'success':'warning' }}",
                               "title": "{{row.name}}",
                               "actions": [],
                               "statusPosition": "start"
