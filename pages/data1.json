@@ -49,7 +49,8 @@
           "items": [
             {
               "label": "Stage",
-              "icon": "check"
+              "icon": "{{state.environment == 'Stage' ? 'check':''}}",
+              "divider": false
             },
             {
               "label": "Production",
