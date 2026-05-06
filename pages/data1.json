@@ -141,7 +141,7 @@
         {
           "type": "Dropdown",
           "label": "Environment",
-          "tone": "primary",
+          "tone": "azure",
           "items": [
             {
               "label": "Stage",
@@ -151,14 +151,15 @@
               "label": "Production",
               "icon": "check"
             }
-          ]
+          ],
+          "variant": "outline"
         },
         {
           "type": "Button",
           "label": "Sync",
           "tone": "info",
           "onClick": "loadGithub()",
-          "icon": "check-circle"
+          "icon": "cloud"
         }
       ]
     }
