@@ -169,7 +169,7 @@
                                         },
                                         {
                                           "key": "Last Update",
-                                          "value": "{{relativeTime({row.updated_at})}}"
+                                          "value": "{{relativeTime(row.updated_at)}}"
                                         }
                                       ]
                                     },
