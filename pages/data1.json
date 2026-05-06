@@ -35,21 +35,22 @@
           "test": "{{ !state.loading }}",
           "children": [
             {
-              "type": "Row",
-              "deck": true,
+              "type": "Stack",
+              "direction": "vertical",
+              "gap": "md",
               "children": [
                 {
-                  "type": "For",
-                  "items": "{{ state.repos }}",
-                  "as": "row",
+                  "type": "Col",
+                  "lg": 12,
                   "children": [
                     {
-                      "type": "Col",
-                      "lg": 1,
+                      "type": "For",
+                      "items": "{{ state.repos }}",
+                      "as": "row",
                       "children": [
                         {
                           "type": "Button",
-                          "label": "{{ row.name }}",
+                          "label": "Click me",
                           "tone": "primary"
                         }
                       ]
