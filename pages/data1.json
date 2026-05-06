@@ -89,9 +89,16 @@
                               "as": "failed",
                               "children": [
                                 {
-                                  "type": "Badge",
-                                  "label": "Failed",
-                                  "tone": "pink"
+                                  "type": "Stack",
+                                  "direction": "horizontal",
+                                  "gap": "md",
+                                  "children": [
+                                    {
+                                      "type": "Badge",
+                                      "label": "Failed",
+                                      "tone": "pink"
+                                    }
+                                  ]
                                 },
                                 {
                                   "type": "Html",
