@@ -95,7 +95,7 @@
                               "children": [
                                 {
                                   "type": "Html",
-                                  "content": "<a href=\"{{pr.html_url}}\">PR{{pr.id}}: {{ pr.title}}<a/>"
+                                  "content": "<a href=\"{{pr.html_url}}\">pr{{pr.id}}: {{ pr.title}}<a/>"
                                 }
                               ]
                             }
