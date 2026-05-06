@@ -230,7 +230,7 @@
                 }
               ],
               "style": "tabs",
-              "fill": false
+              "fill": true
             }
           ]
         }
