@@ -84,7 +84,8 @@
                                           "hover": true,
                                           "bordered": false,
                                           "borderless": true,
-                                          "nowrap": true
+                                          "nowrap": true,
+                                          "rowHref": "{{ row.html_url }}"
                                         }
                                       ]
                                     },
@@ -110,7 +111,8 @@
                                               "label": "head",
                                               "render": "text"
                                             }
-                                          ]
+                                          ],
+                                          "rowHref": "{{ row.html_url }}"
                                         }
                                       ]
                                     }
