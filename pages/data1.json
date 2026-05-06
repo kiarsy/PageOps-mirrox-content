@@ -154,7 +154,8 @@
                               ]
                             }
                           ],
-                          "subtitle": "<a>sss</a>"
+                          "subtitle": "<a>sss</a>",
+                          "stampTone": "primary"
                         }
                       ]
                     }
