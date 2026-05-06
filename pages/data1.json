@@ -37,7 +37,7 @@
             {
               "type": "Stack",
               "direction": "vertical",
-              "gap": "md",
+              "gap": "lg",
               "children": [
                 {
                   "type": "Col",
