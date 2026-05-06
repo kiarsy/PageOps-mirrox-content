@@ -32,6 +32,11 @@
           ]
         },
         {
+          "type": "Card",
+          "title": "Card title",
+          "children": []
+        },
+        {
           "type": "If",
           "test": "{{ state.loading }}",
           "children": [
