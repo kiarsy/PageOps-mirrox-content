@@ -164,7 +164,9 @@
             }
           ]
         }
-      ]
+      ],
+      "pretitle": "asd",
+      "subtitle": "asd"
     }
   ],
   "width": "wide"
