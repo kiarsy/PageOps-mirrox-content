@@ -76,7 +76,12 @@
                                           "render": "badge",
                                           "tone": "success"
                                         }
-                                      ]
+                                      ],
+                                      "striped": true,
+                                      "hover": true,
+                                      "bordered": false,
+                                      "borderless": true,
+                                      "nowrap": true
                                     }
                                   ]
                                 },
