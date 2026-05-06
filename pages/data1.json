@@ -195,7 +195,7 @@
                                           "type": "Button",
                                           "label": "Details",
                                           "tone": "primary",
-                                          "variant": "solid",
+                                          "variant": "ghost",
                                           "icon": "list-details",
                                           "onClick": "openService({service:row.name})"
                                         }
