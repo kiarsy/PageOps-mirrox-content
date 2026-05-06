@@ -52,7 +52,6 @@
                           "children": [
                             {
                               "type": "Card",
-                              "title": "{{row.name}}",
                               "children": [
                                 {
                                   "type": "Tabs",
@@ -118,35 +117,9 @@
                                   ]
                                 }
                               ],
-                              "subtitle": "healthy",
                               "stampTone": "green",
                               "ribbonTone": "green",
-                              "actions": [
-                                {
-                                  "type": "Dropdown",
-                                  "label": "Actions",
-                                  "tone": "primary",
-                                  "items": [
-                                    {
-                                      "label": "Edit",
-                                      "icon": "edit"
-                                    },
-                                    {
-                                      "label": "Delete",
-                                      "icon": "trash",
-                                      "tone": "danger"
-                                    },
-                                    {
-                                      "divider": true,
-                                      "label": ""
-                                    },
-                                    {
-                                      "label": "Settings",
-                                      "icon": "settings"
-                                    }
-                                  ]
-                                }
-                              ],
+                              "actions": [],
                               "padded": true
                             }
                           ]
