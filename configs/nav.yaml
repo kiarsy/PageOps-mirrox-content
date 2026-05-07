@@ -1,0 +1,14 @@
+position: top
+items:
+  - pageId: data1
+    visible: true
+  - pageId: everything
+    visible: true
+  - pageId: new-page
+    visible: true
+  - pageId: data1
+    visible: true
+  - pageId: everything
+    visible: true
+  - pageId: new-page
+    visible: true
