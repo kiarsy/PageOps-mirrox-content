@@ -5,4 +5,4 @@ theme:
   accent: azure
   mode: dark
 public: false
-viewerLayout: standalone
+viewerLayout: shell
