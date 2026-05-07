@@ -1,4 +1,4 @@
-position: top
+position: left
 items:
   - pageId: data1
     visible: true
