@@ -8,4 +8,4 @@ theme:
   scaling: 100%
   mode: dark
 public: false
-viewerLayout: shell
+viewerLayout: standalone
