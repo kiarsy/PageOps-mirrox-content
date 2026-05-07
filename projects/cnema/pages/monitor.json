@@ -14,6 +14,118 @@
     "openService": "// write your handler here\nconsole.log(state.repos.find(it => it.name == service))\nvar repo = state.repos.find(it => it.name == service);\n                                  \n                                  \nset({ page: service, repo: repo })",
     "openModal": "set({ modalOpen: true })\n"
   },
+  "subpages": {
+    "Service-details": {
+      "tree": [
+        {
+          "type": "Row",
+          "deck": true,
+          "children": [
+            {
+              "type": "Col",
+              "lg": 12,
+              "children": [
+                {
+                  "type": "Breadcrumb",
+                  "items": [
+                    {
+                      "label": "Home",
+                      "onClick": "openService({service:'home'})",
+                      "href": "asdasd"
+                    },
+                    {
+                      "label": "{{state.page}}",
+                      "href": "asdasd"
+                    }
+                  ],
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Row",
+          "deck": true,
+          "children": [
+            {
+              "type": "Col",
+              "lg": 6,
+              "children": [
+                {
+                  "type": "Card",
+                  "title": "Actions",
+                  "children": [
+                    {
+                      "type": "Table",
+                      "rows": "{{ state.repo.lastActions }}",
+                      "columns": [
+                        {
+                          "field": "<span class=\"badge bg-{{row.conclusion=='success'?'success':'danger'}}-lt\">{{row.conclusion}}</span> <b>{{row.display_title}}</b></br><span class='small'> <b>{{row.name}}</b> {{row.head_branch}}</span>",
+                          "label": "Name",
+                          "render": "html"
+                        },
+                        {
+                          "field": "{{row.run_started_at}}",
+                          "render": "date",
+                          "tone": "success",
+                          "align": "end"
+                        }
+                      ],
+                      "striped": false,
+                      "hover": false,
+                      "bordered": false,
+                      "borderless": false,
+                      "rowHref": "{{ row.html_url }}",
+                      "rowOpenInNew": true,
+                      "nowrap": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Col",
+              "lg": 6,
+              "children": [
+                {
+                  "type": "Card",
+                  "title": "Pull Requests",
+                  "children": [
+                    {
+                      "type": "Table",
+                      "rows": "{{ state.repo.openPullRequests }}",
+                      "columns": [
+                        {
+                          "field": "<b>{{row.title}}</b></br><span class='small'> #{{row.id}}   {{row.head}} :: {{row.base}}</span>",
+                          "render": "html",
+                          "label": "Open Prs"
+                        },
+                        {
+                          "field": "created_at",
+                          "render": "date",
+                          "align": "end"
+                        }
+                      ],
+                      "striped": false,
+                      "hover": false,
+                      "bordered": false,
+                      "borderless": false,
+                      "nowrap": true,
+                      "sticky": false,
+                      "size": "md",
+                      "rowHref": "{{ row.html_url }}",
+                      "rowOpenInNew": true
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
   "tree": [
     {
       "type": "Page",
@@ -260,119 +372,5 @@
       ],
       "tabs": []
     }
-  ],
-  "width": "narrow",
-  "subpages": {
-    "Service-details": {
-      "tree": [
-        {
-          "type": "Row",
-          "deck": true,
-          "children": [
-            {
-              "type": "Col",
-              "lg": 12,
-              "children": [
-                {
-                  "type": "Breadcrumb",
-                  "items": [
-                    {
-                      "label": "Home",
-                      "onClick": "openService({service:'home'})",
-                      "href": "asdasd"
-                    },
-                    {
-                      "label": "{{state.page}}",
-                      "href": "asdasd"
-                    }
-                  ],
-                  "children": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Row",
-          "deck": true,
-          "children": [
-            {
-              "type": "Col",
-              "lg": 6,
-              "children": [
-                {
-                  "type": "Card",
-                  "title": "Actions",
-                  "children": [
-                    {
-                      "type": "Table",
-                      "rows": "{{ state.repo.lastActions }}",
-                      "columns": [
-                        {
-                          "field": "<span class=\"badge bg-{{row.conclusion=='success'?'success':'danger'}}-lt\">{{row.conclusion}}</span> <b>{{row.display_title}}</b></br><span class='small'> <b>{{row.name}}</b> {{row.head_branch}}</span>",
-                          "label": "Name",
-                          "render": "html"
-                        },
-                        {
-                          "field": "{{row.run_started_at}}",
-                          "render": "date",
-                          "tone": "success",
-                          "align": "end"
-                        }
-                      ],
-                      "striped": false,
-                      "hover": false,
-                      "bordered": false,
-                      "borderless": false,
-                      "rowHref": "{{ row.html_url }}",
-                      "rowOpenInNew": true,
-                      "nowrap": true
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "Col",
-              "lg": 6,
-              "children": [
-                {
-                  "type": "Card",
-                  "title": "Pull Requests",
-                  "children": [
-                    {
-                      "type": "Table",
-                      "rows": "{{ state.repo.openPullRequests }}",
-                      "columns": [
-                        {
-                          "field": "<b>{{row.title}}</b></br><span class='small'> #{{row.id}}   {{row.head}} :: {{row.base}}</span>",
-                          "render": "html",
-                          "label": "Open Prs"
-                        },
-                        {
-                          "field": "created_at",
-                          "render": "date",
-                          "align": "end"
-                        }
-                      ],
-                      "striped": false,
-                      "hover": false,
-                      "bordered": false,
-                      "borderless": false,
-                      "nowrap": true,
-                      "sticky": false,
-                      "size": "md",
-                      "rowHref": "{{ row.html_url }}",
-                      "rowOpenInNew": true
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    }
-  },
-  "icon": "adjustments-horizontal"
+  ]
 }
