@@ -1,5 +1,5 @@
 position: left
 items:
-  - kind: project
-    projectId: cnema
+  - kind: page
+    pageId: everything
     visible: true
