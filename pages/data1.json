@@ -20,18 +20,6 @@
       "title": "Cnema monitoring services",
       "children": [
         {
-          "type": "Modal",
-          "open": "modalOpen",
-          "title": "Modal title",
-          "body": "Modal body content.",
-          "size": "sm",
-          "children": [],
-          "visible": "{{ true }}",
-          "closeLabel": "aaa",
-          "centered": true,
-          "scrollable": true
-        },
-        {
           "type": "Space",
           "size": "xl",
           "direction": "vertical"
