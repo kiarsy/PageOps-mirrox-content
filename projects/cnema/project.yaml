@@ -2,4 +2,4 @@ title: Cnema Streaming App
 description: Description for sho
 defaultPage: index
 public: false
-viewerLayout: standalone
+viewerLayout: shell
