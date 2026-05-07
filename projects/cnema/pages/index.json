@@ -16,7 +16,10 @@
           "tone": "primary",
           "icon": "brand-gitlab",
           "size": "lg",
-          "variant": "outline"
+          "variant": "outline",
+          "loading": true,
+          "block": false,
+          "pill": true
         }
       ]
     }
