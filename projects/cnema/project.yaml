@@ -1,5 +1,7 @@
 title: Cnema Streaming App
 description: Description for sho
 defaultPage: index
+theme:
+  mode: dark
 public: false
 viewerLayout: shell
