@@ -50,6 +50,17 @@
       ]
     },
     {
+      "type": "Spinner",
+      "tone": "primary"
+    },
+    {
+      "type": "Progress",
+      "value": 60,
+      "tone": "primary",
+      "label": "Progress",
+      "showValue": true
+    },
+    {
       "type": "Tracker",
       "cells": [
         {
@@ -143,7 +154,8 @@
           "tone": "success"
         }
       ],
-      "size": "md"
+      "size": "sm",
+      "children": []
     },
     {
       "type": "Row",
@@ -165,10 +177,6 @@
           "type": "Col",
           "lg": 2,
           "children": [
-            {
-              "type": "Spinner",
-              "tone": "primary"
-            },
             {
               "type": "Col",
               "lg": 6,
