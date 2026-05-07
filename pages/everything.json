@@ -1,6 +1,6 @@
 {
-  "title": "Component gallery",
-  "path": "/gallery",
+  "title": "everything",
+  "path": "/everything",
   "state": {
     "modalOpen": false,
     "formName": "",
