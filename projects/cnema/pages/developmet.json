@@ -12,14 +12,8 @@
       "subtitle": "Drag components from the palette to get started.",
       "children": [
         {
-          "type": "Chart",
-          "mode": "line",
-          "series": "{{ [1,2,3] }}",
-          "labels": "{{ ['mon','ss','asd'] }}",
-          "tone": "primary",
-          "smooth": true,
-          "height": 240,
-          "legend": false
+          "type": "Component",
+          "componentId": "cnema/aa"
         }
       ]
     }
