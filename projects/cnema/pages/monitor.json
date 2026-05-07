@@ -347,18 +347,12 @@
           "variant": "outline"
         },
         {
-          "type": "Spinner",
-          "tone": "primary",
-          "visible": "{{ state.loading }}",
-          "size": "lg"
-        },
-        {
           "type": "Button",
           "label": "Sync",
           "tone": "info",
           "onClick": "loadGithub()",
           "icon": "cloud",
-          "visible": "{{ !state.loading }}"
+          "loading": "{{ state.loading }}"
         }
       ]
     },
