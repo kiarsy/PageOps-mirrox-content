@@ -9,7 +9,13 @@
       "type": "Page",
       "pretitle": "welcome",
       "title": "Cnema streaming app monitoring",
-      "children": []
+      "children": [
+        {
+          "type": "Button",
+          "label": "Click me",
+          "tone": "primary"
+        }
+      ]
     }
   ]
 }
