@@ -25,12 +25,28 @@
     },
     {
       "type": "Chart",
-      "mode": "area",
-      "series": "{{ [1,2,3] }}",
-      "labels": "{{ [\"a\",\"b\",\"c\"] }}",
-      "tone": "primary",
+      "mode": "spark",
+      "height": 220,
+      "tone": "purple",
       "smooth": true,
-      "height": 240
+      "series": [
+        {
+          "name": "Trend",
+          "data": [
+            3,
+            4,
+            3.5,
+            5,
+            4.5,
+            6,
+            5.5,
+            7,
+            6,
+            8
+          ],
+          "group": "apexcharts-axis-0"
+        }
+      ]
     }
   ]
 }
