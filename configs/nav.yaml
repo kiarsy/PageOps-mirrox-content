@@ -1,2 +1,5 @@
 position: left
-items: []
+items:
+  - kind: project
+    projectId: cnema
+    visible: true
