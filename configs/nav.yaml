@@ -1,13 +1,7 @@
 position: left
 items:
   - kind: page
-    pageId: data1
-    visible: true
-  - kind: page
     pageId: everything
-    visible: true
-  - kind: page
-    pageId: new-page
     visible: true
   - kind: project
     projectId: cnema
