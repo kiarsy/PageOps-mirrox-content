@@ -344,7 +344,7 @@
           "type": "Button",
           "label": "Sync",
           "tone": "info",
-          "onClick": "loadGithub()",
+          "onClick": "set({modalOpen:true});\n\n//loadGithub()",
           "icon": "cloud",
           "visible": "{{ !state.loading }}"
         }
