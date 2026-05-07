@@ -145,7 +145,8 @@
               "type": "Skeleton",
               "width": "100%",
               "height": "12px",
-              "lines": 3
+              "lines": 3,
+              "variant": "circle"
             }
           ]
         },
