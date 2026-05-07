@@ -3,6 +3,9 @@ description: Description for sho
 defaultPage: index
 theme:
   accent: azure
+  gray: purple
+  radius: full
+  scaling: 100%
   mode: dark
 public: false
 viewerLayout: shell
