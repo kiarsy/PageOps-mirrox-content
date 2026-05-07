@@ -7,8 +7,9 @@ script: |
   // Example:
   //   const users = await api('users/list', { limit: 10 });
   //   return users.slice(0, 5);
-
-  return { ok: true, test };
+  console.log(args, cfg, me);
+  return { ok: true, args };
 params:
   test:
     in: path
+    required: true
