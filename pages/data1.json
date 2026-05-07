@@ -9,15 +9,24 @@
   "data": {},
   "on": {
     "switchEnvironment": "set({\n  environment: environment\n});\nreturn loadGithub()",
-    "loadGithub": "set({ loading: true });\n                  \n  var repos = (await api(\"cnema-test\")).data;\n  var packages = (await api(\"cnema-test2\")).data;\n                  \n  // var repos = await api(\"cnema-get-repos\");\n                  \n  // repos = await Promise.all(\n  //   repos.data.map(async (it) => {\n                  \n  //     var [lastActions, openPullRequests] = await Promise.all([\n  //       api(\"cnema-get-actions\", {\n  //         repo: it.name,\n  //         per_page: 5\n  //       }),\n  //       api(\"cnema-get-pull-requests\", {\n  //         repo: it.name\n  //       })\n  //     ]);\n                  \n  //     lastActions = lastActions.data.workflow_runs.map(it => {\n  //       return {\n  //         name: it.name,\n  //         head_branch: it.head_branch,\n  //         display_title: it.display_title,\n  //         status: it.status,\n  //         conclusion: it.conclusion,\n  //         html_url: it.html_url,\n  //         run_started_at: it.run_started_at,\n  //         commit: {\n  //           id: it.head_commit.id,\n  //           message: it.head_commit.message\n  //         }\n  //       }\n  //     });\n                  \n  //     openPullRequests = openPullRequests.data.map(it => {\n  //       return {\n  //         title: it.title,\n  //         created_at: it.created_at,\n  //         html_url: it.html_url,\n  //         head: it.head.ref,\n  //         base: it.base.ref,\n  //       }\n  //     });\n  //     return {\n  //       name: it.name,\n  //       html_url: it.html_url,\n  //       updated_at: it.updated_at,\n  //       created_at: it.created_at,\n  //       lastActions,\n  //       openPullRequests\n  //     };\n  //   })\n  // );\n              \nvar failureStates = ['startup_failure','failure'];\n  repos = repos.sort((a, b) => new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime())\n  var runningActions = repos.flatMap(it => { return it.lastActions.filter(action => action.conclusion == 'running') });\n                  \n  var failedActions = repos.flatMap(it => { return it.lastActions.filter(action => failureStates.includes(action.conclusion)) });\n  var failedRepos = repos.filter(it => { return it.lastActions.filter(action => failureStates.includes(action.conclusion)).length > 0 })\n                  \n  var navigation = repos.map(it => {\n    return {\n      \"label\": it.name,\n      \"icon\": \"home\",\n      \"active\": false,\n      \"onClick\": \"openService({service:'\" + it.name + \"'})\"\n    }\n  });\n                  \n                  \n  set({\n    loading: false,\n    navigation: [{\n      \"label\": \"Home\",\n      \"icon\": \"home\",\n      \"active\": true,\n      \"onClick\": \"openService({service:'home'})\"\n                  \n    }, ...navigation],\n    repos: repos,\n    packages: packages,\n    statics: {\n      runningActions,\n      failedActions,\n      failedRepos,\n      totalRepos: repos.length\n    }\n  });\n\n  console.log('packages:',packages)",
+    "loadGithub": "set({ loading: true });\n                            \n  var repos = (await api(\"cnema-test\")).data;\n  var packages = (await api(\"cnema-test2\")).data;\n                            \n  // var repos = await api(\"cnema-get-repos\");\n                            \n  // repos = await Promise.all(\n  //   repos.data.map(async (it) => {\n                            \n  //     var [lastActions, openPullRequests] = await Promise.all([\n  //       api(\"cnema-get-actions\", {\n  //         repo: it.name,\n  //         per_page: 5\n  //       }),\n  //       api(\"cnema-get-pull-requests\", {\n  //         repo: it.name\n  //       })\n  //     ]);\n                            \n  //     lastActions = lastActions.data.workflow_runs.map(it => {\n  //       return {\n  //         name: it.name,\n  //         head_branch: it.head_branch,\n  //         display_title: it.display_title,\n  //         status: it.status,\n  //         conclusion: it.conclusion,\n  //         html_url: it.html_url,\n  //         run_started_at: it.run_started_at,\n  //         commit: {\n  //           id: it.head_commit.id,\n  //           message: it.head_commit.message\n  //         }\n  //       }\n  //     });\n                            \n  //     openPullRequests = openPullRequests.data.map(it => {\n  //       return {\n  //         title: it.title,\n  //         created_at: it.created_at,\n  //         html_url: it.html_url,\n  //         head: it.head.ref,\n  //         base: it.base.ref,\n  //       }\n  //     });\n  //     return {\n  //       name: it.name,\n  //       html_url: it.html_url,\n  //       updated_at: it.updated_at,\n  //       created_at: it.created_at,\n  //       lastActions,\n  //       openPullRequests\n  //     };\n  //   })\n  // );\n                        \nvar failureStates = ['startup_failure','failure'];\n  repos = repos.sort((a, b) => new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime())\n  var runningActions = repos.flatMap(it => { return it.lastActions.filter(action => action.conclusion == 'running') });\n                            \n  var failedActions = repos.flatMap(it => { return it.lastActions.filter(action => failureStates.includes(action.conclusion)) });\n  var failedRepos = repos.filter(it => { return it.lastActions.filter(action => failureStates.includes(action.conclusion)).length > 0 })\n                            \n  var navigation = repos.map(it => {\n    return {\n      \"label\": it.name,\n      \"icon\": \"home\",\n      \"active\": false,\n      \"onClick\": \"openService({service:'\" + it.name + \"'})\"\n    }\n  });\n                            \n                            \n  set({\n    loading: false,\n    navigation: [{\n      \"label\": \"Home\",\n      \"icon\": \"home\",\n      \"active\": true,\n      \"onClick\": \"openService({service:'home'})\"\n                            \n    }, ...navigation],\n    repos: repos,\n    packages: packages,\n    statics: {\n      runningActions,\n      failedActions,\n      failedRepos,\n      totalRepos: repos.length\n    }\n  });\n          \n  console.log('packages:',packages)",
     "load": "loadGithub()",
-    "openService": "// write your handler here\nconsole.log(state.repos.find(it => it.name == service))\nvar repo = state.repos.find(it => it.name == service);\n                        \n                        \nset({ page: service, repo: repo })"
+    "openService": "// write your handler here\nconsole.log(state.repos.find(it => it.name == service))\nvar repo = state.repos.find(it => it.name == service);\n                                  \n                                  \nset({ page: service, repo: repo })"
   },
   "tree": [
     {
       "type": "Page",
       "title": "Cnema monitoring services",
       "children": [
+        {
+          "type": "Modal",
+          "open": "modalOpen",
+          "title": "Modal title",
+          "body": "Modal body content.",
+          "size": "md",
+          "children": [],
+          "visible": "{{ true }}"
+        },
         {
           "type": "Space",
           "size": "xl",
@@ -291,10 +300,9 @@
                               "render": "text"
                             },
                             {
-                              "field": "status",
-                              "label": "Status",
-                              "render": "badge",
-                              "tone": "success"
+                              "field": "updated_at",
+                              "label": "",
+                              "render": "date"
                             }
                           ]
                         }
