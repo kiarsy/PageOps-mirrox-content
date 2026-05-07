@@ -1,0 +1,16 @@
+{
+  "title": "developmet",
+  "path": "/cnema/developmet",
+  "state": {},
+  "data": {},
+  "on": {},
+  "tree": [
+    {
+      "type": "Page",
+      "pretitle": "New",
+      "title": "developmet",
+      "subtitle": "Drag components from the palette to get started.",
+      "children": []
+    }
+  ]
+}
