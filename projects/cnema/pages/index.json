@@ -1,0 +1,14 @@
+{
+  "title": "index",
+  "path": "/cnema/index",
+  "state": {},
+  "data": {},
+  "on": {},
+  "tree": [
+    {
+      "type": "Page",
+      "title": "index",
+      "children": []
+    }
+  ]
+}
