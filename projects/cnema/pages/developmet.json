@@ -10,7 +10,44 @@
       "pretitle": "New",
       "title": "developmet",
       "subtitle": "Drag components from the palette to get started.",
-      "children": []
+      "children": [
+        {
+          "type": "Chart",
+          "mode": "area",
+          "series": [
+            {
+              "name": "Visitors",
+              "data": [
+                12,
+                18,
+                22,
+                28,
+                35,
+                31,
+                40,
+                36,
+                42
+              ],
+              "group": "apexcharts-axis-0"
+            }
+          ],
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun",
+            "Mon",
+            "Tue"
+          ],
+          "tone": "primary",
+          "smooth": true,
+          "height": 240,
+          "legend": false
+        }
+      ]
     }
   ]
 }
