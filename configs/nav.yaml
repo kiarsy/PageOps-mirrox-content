@@ -3,3 +3,6 @@ items:
   - kind: project
     projectId: cnema
     visible: true
+  - kind: page
+    pageId: everything
+    visible: true
