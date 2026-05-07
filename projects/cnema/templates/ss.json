@@ -1,5 +1,25 @@
 {
-  "name": "ss",
-  "tree": [],
-  "description": ""
+  "title": "ss",
+  "path": "/",
+  "state": {},
+  "data": {},
+  "on": {},
+  "tree": [
+    {
+      "type": "Row",
+      "deck": true,
+      "children": [
+        {
+          "type": "Col",
+          "lg": 6,
+          "children": [
+            {
+              "type": "Text",
+              "content": "Some text"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
