@@ -13,7 +13,10 @@
         {
           "type": "Button",
           "label": "Click me",
-          "tone": "primary"
+          "tone": "primary",
+          "icon": "brand-gitlab",
+          "size": "lg",
+          "variant": "outline"
         }
       ]
     }
