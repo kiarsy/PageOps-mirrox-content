@@ -1,6 +1,6 @@
 {
-  "title": "Cnema1",
-  "path": "/cnemamonitor",
+  "title": "monitor",
+  "path": "/cnema/monitor",
   "state": {
     "loading": true,
     "environment": "Staging",
