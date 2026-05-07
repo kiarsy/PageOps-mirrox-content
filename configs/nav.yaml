@@ -1,14 +1,14 @@
 position: left
 items:
-  - pageId: data1
+  - kind: page
+    pageId: data1
     visible: true
-  - pageId: everything
+  - kind: page
+    pageId: everything
     visible: true
-  - pageId: new-page
+  - kind: page
+    pageId: new-page
     visible: true
-  - pageId: data1
-    visible: false
-  - pageId: everything
-    visible: false
-  - pageId: new-page
-    visible: false
+  - kind: project
+    projectId: cnema
+    visible: true
