@@ -13,7 +13,7 @@
       "children": [
         {
           "type": "Chart",
-          "mode": "area",
+          "mode": "line",
           "series": "{{ [1,2,3] }}",
           "labels": "{{ ['mon','ss','asd'] }}",
           "tone": "primary",
