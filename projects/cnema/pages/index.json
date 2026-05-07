@@ -26,34 +26,8 @@
     {
       "type": "Chart",
       "mode": "area",
-      "series": [
-        {
-          "name": "Visitors",
-          "data": [
-            12,
-            18,
-            22,
-            28,
-            35,
-            31,
-            40,
-            36,
-            42
-          ],
-          "group": "apexcharts-axis-0"
-        }
-      ],
-      "labels": [
-        "Mon",
-        "Tue",
-        "Wed",
-        "Thu",
-        "Fri",
-        "Sat",
-        "Sun",
-        "Mon",
-        "Tue"
-      ],
+      "series": "{{ [1,2,3] }}",
+      "labels": "{{ [\"a\",\"b\",\"c\"] }}",
       "tone": "primary",
       "smooth": true,
       "height": 240
