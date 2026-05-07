@@ -1,5 +1,13 @@
 {
-  "name": "aa",
-  "tree": [],
-  "description": ""
+  "title": "aa",
+  "path": "/",
+  "state": {},
+  "data": {},
+  "on": {},
+  "tree": [
+    {
+      "type": "Text",
+      "content": "Some text"
+    }
+  ]
 }
