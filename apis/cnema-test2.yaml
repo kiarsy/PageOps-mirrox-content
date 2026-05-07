@@ -1,9 +1,9 @@
 name: cnema-test2
 method: GET
 static:
-  - id: 11773243
-    name: cnema-analytics-service
-    package_type: container
+  - id: 11765615
+    name: CNema.Shared.Observability
+    package_type: nuget
     owner:
       login: eleos-cnema
       id: 279451430
@@ -24,15 +24,16 @@ static:
       type: Organization
       user_view_type: public
       site_admin: false
+    version_count: 8
     visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-analytics-service
-    created_at: 2026-04-27T21:27:13Z
-    updated_at: 2026-05-03T00:49:23Z
+    url: https://api.github.com/orgs/eleos-cnema/packages/nuget/CNema.Shared.Observability
+    created_at: 2026-04-27T13:51:14Z
+    updated_at: 2026-04-27T13:51:14Z
     repository:
-      id: 1221771293
-      node_id: R_kgDOSNLAHQ
-      name: CNema.AnalyticsService
-      full_name: eleos-cnema/CNema.AnalyticsService
+      id: 1221769680
+      node_id: R_kgDOSNK50A
+      name: CNema.Shared
+      full_name: eleos-cnema/CNema.Shared
       private: true
       owner:
         login: eleos-cnema
@@ -54,50 +55,50 @@ static:
         type: Organization
         user_view_type: public
         site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.AnalyticsService
+      html_url: https://github.com/eleos-cnema/CNema.Shared
       description: null
       fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.AnalyticsService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-analytics-service
-  - id: 11773311
-    name: cnema-api-gateway
-    package_type: container
+      url: https://api.github.com/repos/eleos-cnema/CNema.Shared
+      forks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/forks
+      keys_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/keys{/key_id}
+      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/collaborators{/collaborator}
+      teams_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/teams
+      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/hooks
+      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/events{/number}
+      events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/events
+      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/assignees{/user}
+      branches_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/branches{/branch}
+      tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/tags
+      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/blobs{/sha}
+      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/tags{/sha}
+      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/refs{/sha}
+      trees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/trees{/sha}
+      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/statuses/{sha}
+      languages_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/languages
+      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/stargazers
+      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contributors
+      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscribers
+      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscription
+      commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/commits{/sha}
+      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/commits{/sha}
+      comments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/comments{/number}
+      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/comments{/number}
+      contents_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contents/{+path}
+      compare_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/compare/{base}...{head}
+      merges_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/merges
+      archive_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/{archive_format}{/ref}
+      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/downloads
+      issues_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues{/number}
+      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/pulls{/number}
+      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/milestones{/number}
+      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/notifications{?since,all,participating}
+      labels_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/labels{/name}
+      releases_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/releases{/id}
+      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/deployments
+    html_url: https://github.com/orgs/eleos-cnema/packages/nuget/package/CNema.Shared.Observability
+  - id: 11765621
+    name: CNema.Shared.Contracts
+    package_type: nuget
     owner:
       login: eleos-cnema
       id: 279451430
@@ -118,15 +119,16 @@ static:
       type: Organization
       user_view_type: public
       site_admin: false
+    version_count: 13
     visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-api-gateway
-    created_at: 2026-04-27T21:32:43Z
-    updated_at: 2026-05-02T15:56:15Z
+    url: https://api.github.com/orgs/eleos-cnema/packages/nuget/CNema.Shared.Contracts
+    created_at: 2026-04-27T13:51:23Z
+    updated_at: 2026-04-27T13:51:23Z
     repository:
-      id: 1221770100
-      node_id: R_kgDOSNK7dA
-      name: CNema.ApiGateway
-      full_name: eleos-cnema/CNema.ApiGateway
+      id: 1221769680
+      node_id: R_kgDOSNK50A
+      name: CNema.Shared
+      full_name: eleos-cnema/CNema.Shared
       private: true
       owner:
         login: eleos-cnema
@@ -148,50 +150,50 @@ static:
         type: Organization
         user_view_type: public
         site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.ApiGateway
+      html_url: https://github.com/eleos-cnema/CNema.Shared
       description: null
       fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.ApiGateway/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-api-gateway
-  - id: 11773318
-    name: cnema-catalog-service
-    package_type: container
+      url: https://api.github.com/repos/eleos-cnema/CNema.Shared
+      forks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/forks
+      keys_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/keys{/key_id}
+      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/collaborators{/collaborator}
+      teams_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/teams
+      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/hooks
+      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/events{/number}
+      events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/events
+      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/assignees{/user}
+      branches_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/branches{/branch}
+      tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/tags
+      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/blobs{/sha}
+      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/tags{/sha}
+      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/refs{/sha}
+      trees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/trees{/sha}
+      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/statuses/{sha}
+      languages_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/languages
+      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/stargazers
+      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contributors
+      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscribers
+      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscription
+      commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/commits{/sha}
+      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/commits{/sha}
+      comments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/comments{/number}
+      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/comments{/number}
+      contents_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contents/{+path}
+      compare_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/compare/{base}...{head}
+      merges_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/merges
+      archive_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/{archive_format}{/ref}
+      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/downloads
+      issues_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues{/number}
+      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/pulls{/number}
+      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/milestones{/number}
+      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/notifications{?since,all,participating}
+      labels_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/labels{/name}
+      releases_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/releases{/id}
+      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/deployments
+    html_url: https://github.com/orgs/eleos-cnema/packages/nuget/package/CNema.Shared.Contracts
+  - id: 11773841
+    name: CNema.Shared.Web
+    package_type: nuget
     owner:
       login: eleos-cnema
       id: 279451430
@@ -212,15 +214,16 @@ static:
       type: Organization
       user_view_type: public
       site_admin: false
+    version_count: 12
     visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-catalog-service
-    created_at: 2026-04-27T21:33:01Z
-    updated_at: 2026-05-04T00:04:26Z
+    url: https://api.github.com/orgs/eleos-cnema/packages/nuget/CNema.Shared.Web
+    created_at: 2026-04-27T22:05:46Z
+    updated_at: 2026-04-27T22:05:46Z
     repository:
-      id: 1221770325
-      node_id: R_kgDOSNK8VQ
-      name: CNema.CatalogService
-      full_name: eleos-cnema/CNema.CatalogService
+      id: 1221769680
+      node_id: R_kgDOSNK50A
+      name: CNema.Shared
+      full_name: eleos-cnema/CNema.Shared
       private: true
       owner:
         login: eleos-cnema
@@ -242,50 +245,50 @@ static:
         type: Organization
         user_view_type: public
         site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.CatalogService
+      html_url: https://github.com/eleos-cnema/CNema.Shared
       description: null
       fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.CatalogService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-catalog-service
-  - id: 11773319
-    name: cnema-download-service
-    package_type: container
+      url: https://api.github.com/repos/eleos-cnema/CNema.Shared
+      forks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/forks
+      keys_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/keys{/key_id}
+      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/collaborators{/collaborator}
+      teams_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/teams
+      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/hooks
+      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/events{/number}
+      events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/events
+      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/assignees{/user}
+      branches_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/branches{/branch}
+      tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/tags
+      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/blobs{/sha}
+      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/tags{/sha}
+      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/refs{/sha}
+      trees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/trees{/sha}
+      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/statuses/{sha}
+      languages_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/languages
+      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/stargazers
+      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contributors
+      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscribers
+      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscription
+      commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/commits{/sha}
+      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/commits{/sha}
+      comments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/comments{/number}
+      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/comments{/number}
+      contents_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contents/{+path}
+      compare_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/compare/{base}...{head}
+      merges_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/merges
+      archive_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/{archive_format}{/ref}
+      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/downloads
+      issues_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues{/number}
+      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/pulls{/number}
+      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/milestones{/number}
+      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/notifications{?since,all,participating}
+      labels_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/labels{/name}
+      releases_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/releases{/id}
+      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/deployments
+    html_url: https://github.com/orgs/eleos-cnema/packages/nuget/package/CNema.Shared.Web
+  - id: 11892147
+    name: CNema.Shared.MessageBus
+    package_type: nuget
     owner:
       login: eleos-cnema
       id: 279451430
@@ -306,15 +309,16 @@ static:
       type: Organization
       user_view_type: public
       site_admin: false
+    version_count: 5
     visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-download-service
-    created_at: 2026-04-27T21:33:09Z
-    updated_at: 2026-05-04T22:51:43Z
+    url: https://api.github.com/orgs/eleos-cnema/packages/nuget/CNema.Shared.MessageBus
+    created_at: 2026-05-03T00:37:29Z
+    updated_at: 2026-05-03T00:37:29Z
     repository:
-      id: 1221770984
-      node_id: R_kgDOSNK-6A
-      name: CNema.DownloadService
-      full_name: eleos-cnema/CNema.DownloadService
+      id: 1221769680
+      node_id: R_kgDOSNK50A
+      name: CNema.Shared
+      full_name: eleos-cnema/CNema.Shared
       private: true
       owner:
         login: eleos-cnema
@@ -336,50 +340,50 @@ static:
         type: Organization
         user_view_type: public
         site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.DownloadService
+      html_url: https://github.com/eleos-cnema/CNema.Shared
       description: null
       fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.DownloadService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-download-service
-  - id: 11773320
-    name: cnema-identity-service
-    package_type: container
+      url: https://api.github.com/repos/eleos-cnema/CNema.Shared
+      forks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/forks
+      keys_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/keys{/key_id}
+      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/collaborators{/collaborator}
+      teams_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/teams
+      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/hooks
+      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/events{/number}
+      events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/events
+      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/assignees{/user}
+      branches_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/branches{/branch}
+      tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/tags
+      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/blobs{/sha}
+      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/tags{/sha}
+      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/refs{/sha}
+      trees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/trees{/sha}
+      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/statuses/{sha}
+      languages_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/languages
+      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/stargazers
+      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contributors
+      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscribers
+      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscription
+      commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/commits{/sha}
+      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/commits{/sha}
+      comments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/comments{/number}
+      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/comments{/number}
+      contents_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contents/{+path}
+      compare_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/compare/{base}...{head}
+      merges_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/merges
+      archive_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/{archive_format}{/ref}
+      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/downloads
+      issues_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues{/number}
+      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/pulls{/number}
+      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/milestones{/number}
+      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/notifications{?since,all,participating}
+      labels_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/labels{/name}
+      releases_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/releases{/id}
+      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/deployments
+    html_url: https://github.com/orgs/eleos-cnema/packages/nuget/package/CNema.Shared.MessageBus
+  - id: 11765619
+    name: CNema.Shared.Saga
+    package_type: nuget
     owner:
       login: eleos-cnema
       id: 279451430
@@ -400,15 +404,16 @@ static:
       type: Organization
       user_view_type: public
       site_admin: false
+    version_count: 2
     visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-identity-service
-    created_at: 2026-04-27T21:33:17Z
-    updated_at: 2026-05-03T00:49:38Z
+    url: https://api.github.com/orgs/eleos-cnema/packages/nuget/CNema.Shared.Saga
+    created_at: 2026-04-27T13:51:22Z
+    updated_at: 2026-04-27T13:51:22Z
     repository:
-      id: 1221769964
-      node_id: R_kgDOSNK67A
-      name: CNema.IdentityService
-      full_name: eleos-cnema/CNema.IdentityService
+      id: 1221769680
+      node_id: R_kgDOSNK50A
+      name: CNema.Shared
+      full_name: eleos-cnema/CNema.Shared
       private: true
       owner:
         login: eleos-cnema
@@ -430,50 +435,50 @@ static:
         type: Organization
         user_view_type: public
         site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.IdentityService
+      html_url: https://github.com/eleos-cnema/CNema.Shared
       description: null
       fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.IdentityService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-identity-service
-  - id: 11773321
-    name: cnema-management-service
-    package_type: container
+      url: https://api.github.com/repos/eleos-cnema/CNema.Shared
+      forks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/forks
+      keys_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/keys{/key_id}
+      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/collaborators{/collaborator}
+      teams_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/teams
+      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/hooks
+      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/events{/number}
+      events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/events
+      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/assignees{/user}
+      branches_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/branches{/branch}
+      tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/tags
+      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/blobs{/sha}
+      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/tags{/sha}
+      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/refs{/sha}
+      trees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/trees{/sha}
+      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/statuses/{sha}
+      languages_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/languages
+      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/stargazers
+      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contributors
+      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscribers
+      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscription
+      commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/commits{/sha}
+      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/commits{/sha}
+      comments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/comments{/number}
+      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/comments{/number}
+      contents_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contents/{+path}
+      compare_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/compare/{base}...{head}
+      merges_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/merges
+      archive_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/{archive_format}{/ref}
+      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/downloads
+      issues_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues{/number}
+      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/pulls{/number}
+      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/milestones{/number}
+      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/notifications{?since,all,participating}
+      labels_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/labels{/name}
+      releases_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/releases{/id}
+      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/deployments
+    html_url: https://github.com/orgs/eleos-cnema/packages/nuget/package/CNema.Shared.Saga
+  - id: 11866719
+    name: CNema.Shared.Omdb
+    package_type: nuget
     owner:
       login: eleos-cnema
       id: 279451430
@@ -494,15 +499,16 @@ static:
       type: Organization
       user_view_type: public
       site_admin: false
+    version_count: 2
     visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-management-service
-    created_at: 2026-04-27T21:33:21Z
-    updated_at: 2026-05-03T00:49:42Z
+    url: https://api.github.com/orgs/eleos-cnema/packages/nuget/CNema.Shared.Omdb
+    created_at: 2026-05-01T12:12:27Z
+    updated_at: 2026-05-01T12:12:27Z
     repository:
-      id: 1221771519
-      node_id: R_kgDOSNLA_w
-      name: CNema.ManagementService
-      full_name: eleos-cnema/CNema.ManagementService
+      id: 1221769680
+      node_id: R_kgDOSNK50A
+      name: CNema.Shared
+      full_name: eleos-cnema/CNema.Shared
       private: true
       owner:
         login: eleos-cnema
@@ -524,890 +530,44 @@ static:
         type: Organization
         user_view_type: public
         site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.ManagementService
+      html_url: https://github.com/eleos-cnema/CNema.Shared
       description: null
       fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.ManagementService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-management-service
-  - id: 11773323
-    name: cnema-search-service
-    package_type: container
-    owner:
-      login: eleos-cnema
-      id: 279451430
-      node_id: O_kgDOEKgXJg
-      avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-      gravatar_id: ""
-      url: https://api.github.com/users/eleos-cnema
-      html_url: https://github.com/eleos-cnema
-      followers_url: https://api.github.com/users/eleos-cnema/followers
-      following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-      gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-      starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-      subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-      organizations_url: https://api.github.com/users/eleos-cnema/orgs
-      repos_url: https://api.github.com/users/eleos-cnema/repos
-      events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-      received_events_url: https://api.github.com/users/eleos-cnema/received_events
-      type: Organization
-      user_view_type: public
-      site_admin: false
-    visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-search-service
-    created_at: 2026-04-27T21:33:40Z
-    updated_at: 2026-05-05T21:23:46Z
-    repository:
-      id: 1221770484
-      node_id: R_kgDOSNK89A
-      name: CNema.SearchService
-      full_name: eleos-cnema/CNema.SearchService
-      private: true
-      owner:
-        login: eleos-cnema
-        id: 279451430
-        node_id: O_kgDOEKgXJg
-        avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-        gravatar_id: ""
-        url: https://api.github.com/users/eleos-cnema
-        html_url: https://github.com/eleos-cnema
-        followers_url: https://api.github.com/users/eleos-cnema/followers
-        following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-        gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-        starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-        subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-        organizations_url: https://api.github.com/users/eleos-cnema/orgs
-        repos_url: https://api.github.com/users/eleos-cnema/repos
-        events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-        received_events_url: https://api.github.com/users/eleos-cnema/received_events
-        type: Organization
-        user_view_type: public
-        site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.SearchService
-      description: null
-      fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.SearchService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.SearchService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-search-service
-  - id: 11773329
-    name: cnema-subtitle-service
-    package_type: container
-    owner:
-      login: eleos-cnema
-      id: 279451430
-      node_id: O_kgDOEKgXJg
-      avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-      gravatar_id: ""
-      url: https://api.github.com/users/eleos-cnema
-      html_url: https://github.com/eleos-cnema
-      followers_url: https://api.github.com/users/eleos-cnema/followers
-      following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-      gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-      starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-      subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-      organizations_url: https://api.github.com/users/eleos-cnema/orgs
-      repos_url: https://api.github.com/users/eleos-cnema/repos
-      events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-      received_events_url: https://api.github.com/users/eleos-cnema/received_events
-      type: Organization
-      user_view_type: public
-      site_admin: false
-    visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-subtitle-service
-    created_at: 2026-04-27T21:34:16Z
-    updated_at: 2026-05-03T15:11:46Z
-    repository:
-      id: 1221771172
-      node_id: R_kgDOSNK_pA
-      name: CNema.SubtitleService
-      full_name: eleos-cnema/CNema.SubtitleService
-      private: true
-      owner:
-        login: eleos-cnema
-        id: 279451430
-        node_id: O_kgDOEKgXJg
-        avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-        gravatar_id: ""
-        url: https://api.github.com/users/eleos-cnema
-        html_url: https://github.com/eleos-cnema
-        followers_url: https://api.github.com/users/eleos-cnema/followers
-        following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-        gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-        starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-        subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-        organizations_url: https://api.github.com/users/eleos-cnema/orgs
-        repos_url: https://api.github.com/users/eleos-cnema/repos
-        events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-        received_events_url: https://api.github.com/users/eleos-cnema/received_events
-        type: Organization
-        user_view_type: public
-        site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.SubtitleService
-      description: null
-      fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.SubtitleService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-subtitle-service
-  - id: 11773331
-    name: cnema-torrent-service
-    package_type: container
-    owner:
-      login: eleos-cnema
-      id: 279451430
-      node_id: O_kgDOEKgXJg
-      avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-      gravatar_id: ""
-      url: https://api.github.com/users/eleos-cnema
-      html_url: https://github.com/eleos-cnema
-      followers_url: https://api.github.com/users/eleos-cnema/followers
-      following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-      gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-      starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-      subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-      organizations_url: https://api.github.com/users/eleos-cnema/orgs
-      repos_url: https://api.github.com/users/eleos-cnema/repos
-      events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-      received_events_url: https://api.github.com/users/eleos-cnema/received_events
-      type: Organization
-      user_view_type: public
-      site_admin: false
-    visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-torrent-service
-    created_at: 2026-04-27T21:34:25Z
-    updated_at: 2026-05-04T22:52:35Z
-    repository:
-      id: 1221770707
-      node_id: R_kgDOSNK90w
-      name: CNema.TorrentService
-      full_name: eleos-cnema/CNema.TorrentService
-      private: true
-      owner:
-        login: eleos-cnema
-        id: 279451430
-        node_id: O_kgDOEKgXJg
-        avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-        gravatar_id: ""
-        url: https://api.github.com/users/eleos-cnema
-        html_url: https://github.com/eleos-cnema
-        followers_url: https://api.github.com/users/eleos-cnema/followers
-        following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-        gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-        starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-        subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-        organizations_url: https://api.github.com/users/eleos-cnema/orgs
-        repos_url: https://api.github.com/users/eleos-cnema/repos
-        events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-        received_events_url: https://api.github.com/users/eleos-cnema/received_events
-        type: Organization
-        user_view_type: public
-        site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.TorrentService
-      description: null
-      fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.TorrentService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-torrent-service
-  - id: 11773334
-    name: cnema-transcode-service
-    package_type: container
-    owner:
-      login: eleos-cnema
-      id: 279451430
-      node_id: O_kgDOEKgXJg
-      avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-      gravatar_id: ""
-      url: https://api.github.com/users/eleos-cnema
-      html_url: https://github.com/eleos-cnema
-      followers_url: https://api.github.com/users/eleos-cnema/followers
-      following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-      gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-      starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-      subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-      organizations_url: https://api.github.com/users/eleos-cnema/orgs
-      repos_url: https://api.github.com/users/eleos-cnema/repos
-      events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-      received_events_url: https://api.github.com/users/eleos-cnema/received_events
-      type: Organization
-      user_view_type: public
-      site_admin: false
-    visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-transcode-service
-    created_at: 2026-04-27T21:34:40Z
-    updated_at: 2026-05-03T01:19:27Z
-    repository:
-      id: 1221770811
-      node_id: R_kgDOSNK-Ow
-      name: CNema.TranscodeService
-      full_name: eleos-cnema/CNema.TranscodeService
-      private: true
-      owner:
-        login: eleos-cnema
-        id: 279451430
-        node_id: O_kgDOEKgXJg
-        avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-        gravatar_id: ""
-        url: https://api.github.com/users/eleos-cnema
-        html_url: https://github.com/eleos-cnema
-        followers_url: https://api.github.com/users/eleos-cnema/followers
-        following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-        gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-        starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-        subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-        organizations_url: https://api.github.com/users/eleos-cnema/orgs
-        repos_url: https://api.github.com/users/eleos-cnema/repos
-        events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-        received_events_url: https://api.github.com/users/eleos-cnema/received_events
-        type: Organization
-        user_view_type: public
-        site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.TranscodeService
-      description: null
-      fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.TranscodeService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-transcode-service
-  - id: 11773337
-    name: cnema-storage-service
-    package_type: container
-    owner:
-      login: eleos-cnema
-      id: 279451430
-      node_id: O_kgDOEKgXJg
-      avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-      gravatar_id: ""
-      url: https://api.github.com/users/eleos-cnema
-      html_url: https://github.com/eleos-cnema
-      followers_url: https://api.github.com/users/eleos-cnema/followers
-      following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-      gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-      starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-      subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-      organizations_url: https://api.github.com/users/eleos-cnema/orgs
-      repos_url: https://api.github.com/users/eleos-cnema/repos
-      events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-      received_events_url: https://api.github.com/users/eleos-cnema/received_events
-      type: Organization
-      user_view_type: public
-      site_admin: false
-    visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-storage-service
-    created_at: 2026-04-27T21:34:45Z
-    updated_at: 2026-05-03T00:49:08Z
-    repository:
-      id: 1221770899
-      node_id: R_kgDOSNK-kw
-      name: CNema.StorageService
-      full_name: eleos-cnema/CNema.StorageService
-      private: true
-      owner:
-        login: eleos-cnema
-        id: 279451430
-        node_id: O_kgDOEKgXJg
-        avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-        gravatar_id: ""
-        url: https://api.github.com/users/eleos-cnema
-        html_url: https://github.com/eleos-cnema
-        followers_url: https://api.github.com/users/eleos-cnema/followers
-        following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-        gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-        starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-        subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-        organizations_url: https://api.github.com/users/eleos-cnema/orgs
-        repos_url: https://api.github.com/users/eleos-cnema/repos
-        events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-        received_events_url: https://api.github.com/users/eleos-cnema/received_events
-        type: Organization
-        user_view_type: public
-        site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.StorageService
-      description: null
-      fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.StorageService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.StorageService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-storage-service
-  - id: 11773340
-    name: cnema-streaming-service
-    package_type: container
-    owner:
-      login: eleos-cnema
-      id: 279451430
-      node_id: O_kgDOEKgXJg
-      avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-      gravatar_id: ""
-      url: https://api.github.com/users/eleos-cnema
-      html_url: https://github.com/eleos-cnema
-      followers_url: https://api.github.com/users/eleos-cnema/followers
-      following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-      gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-      starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-      subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-      organizations_url: https://api.github.com/users/eleos-cnema/orgs
-      repos_url: https://api.github.com/users/eleos-cnema/repos
-      events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-      received_events_url: https://api.github.com/users/eleos-cnema/received_events
-      type: Organization
-      user_view_type: public
-      site_admin: false
-    visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-streaming-service
-    created_at: 2026-04-27T21:34:48Z
-    updated_at: 2026-05-03T12:52:58Z
-    repository:
-      id: 1221771074
-      node_id: R_kgDOSNK_Qg
-      name: CNema.StreamingService
-      full_name: eleos-cnema/CNema.StreamingService
-      private: true
-      owner:
-        login: eleos-cnema
-        id: 279451430
-        node_id: O_kgDOEKgXJg
-        avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-        gravatar_id: ""
-        url: https://api.github.com/users/eleos-cnema
-        html_url: https://github.com/eleos-cnema
-        followers_url: https://api.github.com/users/eleos-cnema/followers
-        following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-        gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-        starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-        subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-        organizations_url: https://api.github.com/users/eleos-cnema/orgs
-        repos_url: https://api.github.com/users/eleos-cnema/repos
-        events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-        received_events_url: https://api.github.com/users/eleos-cnema/received_events
-        type: Organization
-        user_view_type: public
-        site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.StreamingService
-      description: null
-      fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.StreamingService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-streaming-service
-  - id: 11773990
-    name: cnema-notification-service
-    package_type: container
-    owner:
-      login: eleos-cnema
-      id: 279451430
-      node_id: O_kgDOEKgXJg
-      avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-      gravatar_id: ""
-      url: https://api.github.com/users/eleos-cnema
-      html_url: https://github.com/eleos-cnema
-      followers_url: https://api.github.com/users/eleos-cnema/followers
-      following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-      gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-      starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-      subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-      organizations_url: https://api.github.com/users/eleos-cnema/orgs
-      repos_url: https://api.github.com/users/eleos-cnema/repos
-      events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-      received_events_url: https://api.github.com/users/eleos-cnema/received_events
-      type: Organization
-      user_view_type: public
-      site_admin: false
-    visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-notification-service
-    created_at: 2026-04-27T22:13:15Z
-    updated_at: 2026-05-03T00:50:10Z
-    repository:
-      id: 1221771398
-      node_id: R_kgDOSNLAhg
-      name: CNema.NotificationService
-      full_name: eleos-cnema/CNema.NotificationService
-      private: true
-      owner:
-        login: eleos-cnema
-        id: 279451430
-        node_id: O_kgDOEKgXJg
-        avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-        gravatar_id: ""
-        url: https://api.github.com/users/eleos-cnema
-        html_url: https://github.com/eleos-cnema
-        followers_url: https://api.github.com/users/eleos-cnema/followers
-        following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-        gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-        starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-        subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-        organizations_url: https://api.github.com/users/eleos-cnema/orgs
-        repos_url: https://api.github.com/users/eleos-cnema/repos
-        events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-        received_events_url: https://api.github.com/users/eleos-cnema/received_events
-        type: Organization
-        user_view_type: public
-        site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.NotificationService
-      description: null
-      fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.NotificationService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-notification-service
-  - id: 11774008
-    name: cnema-subscription-service
-    package_type: container
-    owner:
-      login: eleos-cnema
-      id: 279451430
-      node_id: O_kgDOEKgXJg
-      avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-      gravatar_id: ""
-      url: https://api.github.com/users/eleos-cnema
-      html_url: https://github.com/eleos-cnema
-      followers_url: https://api.github.com/users/eleos-cnema/followers
-      following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-      gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-      starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-      subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-      organizations_url: https://api.github.com/users/eleos-cnema/orgs
-      repos_url: https://api.github.com/users/eleos-cnema/repos
-      events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-      received_events_url: https://api.github.com/users/eleos-cnema/received_events
-      type: Organization
-      user_view_type: public
-      site_admin: false
-    visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-subscription-service
-    created_at: 2026-04-27T22:14:44Z
-    updated_at: 2026-05-03T00:49:02Z
-    repository:
-      id: 1221770567
-      node_id: R_kgDOSNK9Rw
-      name: CNema.SubscriptionService
-      full_name: eleos-cnema/CNema.SubscriptionService
-      private: true
-      owner:
-        login: eleos-cnema
-        id: 279451430
-        node_id: O_kgDOEKgXJg
-        avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-        gravatar_id: ""
-        url: https://api.github.com/users/eleos-cnema
-        html_url: https://github.com/eleos-cnema
-        followers_url: https://api.github.com/users/eleos-cnema/followers
-        following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-        gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-        starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-        subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-        organizations_url: https://api.github.com/users/eleos-cnema/orgs
-        repos_url: https://api.github.com/users/eleos-cnema/repos
-        events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-        received_events_url: https://api.github.com/users/eleos-cnema/received_events
-        type: Organization
-        user_view_type: public
-        site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.SubscriptionService
-      description: null
-      fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.SubscriptionService/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-subscription-service
-  - id: 11840170
-    name: cnema-web
-    package_type: container
-    owner:
-      login: eleos-cnema
-      id: 279451430
-      node_id: O_kgDOEKgXJg
-      avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-      gravatar_id: ""
-      url: https://api.github.com/users/eleos-cnema
-      html_url: https://github.com/eleos-cnema
-      followers_url: https://api.github.com/users/eleos-cnema/followers
-      following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-      gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-      starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-      subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-      organizations_url: https://api.github.com/users/eleos-cnema/orgs
-      repos_url: https://api.github.com/users/eleos-cnema/repos
-      events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-      received_events_url: https://api.github.com/users/eleos-cnema/received_events
-      type: Organization
-      user_view_type: public
-      site_admin: false
-    visibility: private
-    url: https://api.github.com/orgs/eleos-cnema/packages/container/cnema-web
-    created_at: 2026-04-30T11:19:20Z
-    updated_at: 2026-05-03T16:26:59Z
-    repository:
-      id: 1221771816
-      node_id: R_kgDOSNLCKA
-      name: CNema.web
-      full_name: eleos-cnema/CNema.web
-      private: true
-      owner:
-        login: eleos-cnema
-        id: 279451430
-        node_id: O_kgDOEKgXJg
-        avatar_url: https://avatars.githubusercontent.com/u/279451430?v=4
-        gravatar_id: ""
-        url: https://api.github.com/users/eleos-cnema
-        html_url: https://github.com/eleos-cnema
-        followers_url: https://api.github.com/users/eleos-cnema/followers
-        following_url: https://api.github.com/users/eleos-cnema/following{/other_user}
-        gists_url: https://api.github.com/users/eleos-cnema/gists{/gist_id}
-        starred_url: https://api.github.com/users/eleos-cnema/starred{/owner}{/repo}
-        subscriptions_url: https://api.github.com/users/eleos-cnema/subscriptions
-        organizations_url: https://api.github.com/users/eleos-cnema/orgs
-        repos_url: https://api.github.com/users/eleos-cnema/repos
-        events_url: https://api.github.com/users/eleos-cnema/events{/privacy}
-        received_events_url: https://api.github.com/users/eleos-cnema/received_events
-        type: Organization
-        user_view_type: public
-        site_admin: false
-      html_url: https://github.com/eleos-cnema/CNema.web
-      description: null
-      fork: false
-      url: https://api.github.com/repos/eleos-cnema/CNema.web
-      forks_url: https://api.github.com/repos/eleos-cnema/CNema.web/forks
-      keys_url: https://api.github.com/repos/eleos-cnema/CNema.web/keys{/key_id}
-      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.web/collaborators{/collaborator}
-      teams_url: https://api.github.com/repos/eleos-cnema/CNema.web/teams
-      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.web/hooks
-      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.web/issues/events{/number}
-      events_url: https://api.github.com/repos/eleos-cnema/CNema.web/events
-      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.web/assignees{/user}
-      branches_url: https://api.github.com/repos/eleos-cnema/CNema.web/branches{/branch}
-      tags_url: https://api.github.com/repos/eleos-cnema/CNema.web/tags
-      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.web/git/blobs{/sha}
-      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.web/git/tags{/sha}
-      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.web/git/refs{/sha}
-      trees_url: https://api.github.com/repos/eleos-cnema/CNema.web/git/trees{/sha}
-      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.web/statuses/{sha}
-      languages_url: https://api.github.com/repos/eleos-cnema/CNema.web/languages
-      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.web/stargazers
-      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.web/contributors
-      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.web/subscribers
-      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.web/subscription
-      commits_url: https://api.github.com/repos/eleos-cnema/CNema.web/commits{/sha}
-      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.web/git/commits{/sha}
-      comments_url: https://api.github.com/repos/eleos-cnema/CNema.web/comments{/number}
-      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.web/issues/comments{/number}
-      contents_url: https://api.github.com/repos/eleos-cnema/CNema.web/contents/{+path}
-      compare_url: https://api.github.com/repos/eleos-cnema/CNema.web/compare/{base}...{head}
-      merges_url: https://api.github.com/repos/eleos-cnema/CNema.web/merges
-      archive_url: https://api.github.com/repos/eleos-cnema/CNema.web/{archive_format}{/ref}
-      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.web/downloads
-      issues_url: https://api.github.com/repos/eleos-cnema/CNema.web/issues{/number}
-      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.web/pulls{/number}
-      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.web/milestones{/number}
-      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.web/notifications{?since,all,participating}
-      labels_url: https://api.github.com/repos/eleos-cnema/CNema.web/labels{/name}
-      releases_url: https://api.github.com/repos/eleos-cnema/CNema.web/releases{/id}
-      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.web/deployments
-    html_url: https://github.com/orgs/eleos-cnema/packages/container/package/cnema-web
+      url: https://api.github.com/repos/eleos-cnema/CNema.Shared
+      forks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/forks
+      keys_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/keys{/key_id}
+      collaborators_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/collaborators{/collaborator}
+      teams_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/teams
+      hooks_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/hooks
+      issue_events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/events{/number}
+      events_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/events
+      assignees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/assignees{/user}
+      branches_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/branches{/branch}
+      tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/tags
+      blobs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/blobs{/sha}
+      git_tags_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/tags{/sha}
+      git_refs_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/refs{/sha}
+      trees_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/trees{/sha}
+      statuses_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/statuses/{sha}
+      languages_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/languages
+      stargazers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/stargazers
+      contributors_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contributors
+      subscribers_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscribers
+      subscription_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/subscription
+      commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/commits{/sha}
+      git_commits_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/git/commits{/sha}
+      comments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/comments{/number}
+      issue_comment_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues/comments{/number}
+      contents_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/contents/{+path}
+      compare_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/compare/{base}...{head}
+      merges_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/merges
+      archive_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/{archive_format}{/ref}
+      downloads_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/downloads
+      issues_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/issues{/number}
+      pulls_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/pulls{/number}
+      milestones_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/milestones{/number}
+      notifications_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/notifications{?since,all,participating}
+      labels_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/labels{/name}
+      releases_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/releases{/id}
+      deployments_url: https://api.github.com/repos/eleos-cnema/CNema.Shared/deployments
+    html_url: https://github.com/orgs/eleos-cnema/packages/nuget/package/CNema.Shared.Omdb
