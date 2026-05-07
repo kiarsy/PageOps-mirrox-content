@@ -3,4 +3,4 @@ icon: video
 description: Description for sho
 defaultPage: monitor
 public: true
-viewerLayout: shell
+viewerLayout: standalone
