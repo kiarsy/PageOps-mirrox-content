@@ -23,9 +23,12 @@
           "open": "modalOpen",
           "title": "Modal title",
           "body": "Modal body content.",
-          "size": "md",
+          "size": "sm",
           "children": [],
-          "visible": "{{ true }}"
+          "visible": "{{ true }}",
+          "closeLabel": "aaa",
+          "centered": true,
+          "scrollable": true
         },
         {
           "type": "Space",
