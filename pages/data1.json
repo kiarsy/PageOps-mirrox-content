@@ -280,7 +280,25 @@
                     {
                       "type": "Section",
                       "title": "Packages",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "Table",
+                          "rows": "{{ state.packages }}",
+                          "columns": [
+                            {
+                              "field": "name",
+                              "label": "Name",
+                              "render": "text"
+                            },
+                            {
+                              "field": "status",
+                              "label": "Status",
+                              "render": "badge",
+                              "tone": "success"
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
