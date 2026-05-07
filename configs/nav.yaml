@@ -1,5 +1,2 @@
 position: left
-items:
-  - kind: page
-    pageId: everything
-    visible: true
+items: []
