@@ -7,8 +7,8 @@ items:
   - pageId: new-page
     visible: true
   - pageId: data1
-    visible: true
+    visible: false
   - pageId: everything
-    visible: true
+    visible: false
   - pageId: new-page
-    visible: true
+    visible: false
