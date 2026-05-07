@@ -7,9 +7,8 @@
   "tree": [
     {
       "type": "Page",
-      "pretitle": "New",
-      "title": "index",
-      "subtitle": "Drag components from the palette to get started.",
+      "pretitle": "welcome",
+      "title": "Cnema streaming app monitoring",
       "children": []
     }
   ]
