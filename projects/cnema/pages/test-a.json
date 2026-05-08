@@ -7,8 +7,10 @@
   "tree": [
     {
       "type": "Page",
-      "title": "test/a",
+      "title": "ddd",
       "children": []
     }
-  ]
+  ],
+  "icon": "arrows-move-horizontal"
+}"
 }
