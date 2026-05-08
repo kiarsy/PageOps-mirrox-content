@@ -290,11 +290,6 @@
                               "field": "{{row.openPullRequests.length}}",
                               "label": "PRs",
                               "render": "badge"
-                            },
-                            {
-                              "field": "<a>More</a><a>actions</a><a>PRs</a>",
-                              "label": "",
-                              "render": "html"
                             }
                           ]
                         }
