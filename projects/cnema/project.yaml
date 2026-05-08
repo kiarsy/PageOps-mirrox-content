@@ -4,3 +4,9 @@ description: Description for sho
 defaultPage: monitor
 public: true
 viewerLayout: standalone
+menu:
+  items:
+    - pageId: monitor
+    - pageId: developmet
+    - pageId: test-a
+      hidden: true
