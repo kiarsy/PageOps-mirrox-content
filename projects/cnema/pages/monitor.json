@@ -233,7 +233,6 @@
                     },
                     {
                       "type": "Col",
-                      "lg": 2,
                       "children": [
                         {
                           "type": "StatCard",
@@ -243,7 +242,9 @@
                           "tone": "primary"
                         }
                       ],
-                      "sm": 4
+                      "sm": 4,
+                      "md": 4,
+                      "span": 2
                     }
                   ]
                 }
