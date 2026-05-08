@@ -173,7 +173,8 @@
                           "icon": "player-play",
                           "tone": "azure"
                         }
-                      ]
+                      ],
+                      "sm": 4
                     },
                     {
                       "type": "Col",
@@ -186,7 +187,8 @@
                           "icon": "player-play",
                           "tone": "red"
                         }
-                      ]
+                      ],
+                      "sm": 4
                     },
                     {
                       "type": "Col",
@@ -199,7 +201,8 @@
                           "icon": "share",
                           "tone": "red"
                         }
-                      ]
+                      ],
+                      "sm": 4
                     },
                     {
                       "type": "Col",
@@ -212,7 +215,8 @@
                           "icon": "server",
                           "tone": "azure"
                         }
-                      ]
+                      ],
+                      "sm": 4
                     },
                     {
                       "type": "Col",
@@ -224,7 +228,8 @@
                           "icon": "device-laptop",
                           "tone": "azure"
                         }
-                      ]
+                      ],
+                      "sm": 4
                     },
                     {
                       "type": "Col",
@@ -237,7 +242,8 @@
                           "icon": "package",
                           "tone": "primary"
                         }
-                      ]
+                      ],
+                      "sm": 4
                     }
                   ]
                 }
@@ -368,6 +374,5 @@
       ],
       "tabs": []
     }
-  ],
-  "icon": "activity"
+  ]
 }
