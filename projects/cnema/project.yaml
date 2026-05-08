@@ -9,4 +9,3 @@ menu:
     - pageId: monitor
     - pageId: developmet
     - pageId: test-a
-      hidden: true

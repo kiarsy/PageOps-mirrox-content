@@ -1,16 +1,17 @@
 {
-  "title": "test/a",
-  "path": "/cnema/test/a",
+  "title": "Untitled page",
+  "path": "/untitled",
   "state": {},
   "data": {},
   "on": {},
   "tree": [
     {
       "type": "Page",
-      "title": "ddd",
+      "pretitle": "New",
+      "title": "Untitled page",
+      "subtitle": "Drag components from the palette to get started.",
       "children": []
     }
   ],
-  "icon": "arrows-move-horizontal"
-}"
+  "icon": "access-point"
 }
