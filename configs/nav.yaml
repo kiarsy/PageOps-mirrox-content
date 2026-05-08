@@ -1,4 +1,4 @@
-position: top
+position: right
 items:
   - kind: project
     projectId: cnema
