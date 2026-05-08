@@ -7,5 +7,8 @@ viewerLayout: standalone
 menu:
   items:
     - pageId: monitor
+      hidden: false
     - pageId: developmet
+      hidden: false
     - pageId: test-a
+      hidden: true
