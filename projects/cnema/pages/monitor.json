@@ -174,7 +174,8 @@
                           "tone": "azure"
                         }
                       ],
-                      "sm": 4
+                      "sm": 4,
+                      "md": 4
                     },
                     {
                       "type": "Col",
@@ -188,7 +189,8 @@
                           "tone": "red"
                         }
                       ],
-                      "sm": 4
+                      "sm": 4,
+                      "md": 4
                     },
                     {
                       "type": "Col",
@@ -202,7 +204,8 @@
                           "tone": "red"
                         }
                       ],
-                      "sm": 4
+                      "sm": 4,
+                      "md": 4
                     },
                     {
                       "type": "Col",
@@ -216,7 +219,8 @@
                           "tone": "azure"
                         }
                       ],
-                      "sm": 4
+                      "sm": 4,
+                      "md": 4
                     },
                     {
                       "type": "Col",
@@ -229,7 +233,8 @@
                           "tone": "azure"
                         }
                       ],
-                      "sm": 4
+                      "sm": 4,
+                      "md": 4
                     },
                     {
                       "type": "Col",
