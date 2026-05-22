@@ -75,7 +75,7 @@
                     },
                     {
                       "type": "Button",
-                      "label": "{{state.repo.url}}",
+                      "label": "{{ state.repo.repo.url }}",
                       "tone": "primary",
                       "variant": "outline",
                       "icon": "brand-github",
