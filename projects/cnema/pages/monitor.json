@@ -272,7 +272,7 @@
                           "rows": "{{ state.repos }}",
                           "columns": [
                             {
-                              "field": "repository.name",
+                              "field": "repo.name",
                               "label": "Name",
                               "render": "text"
                             },
