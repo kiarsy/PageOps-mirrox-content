@@ -354,7 +354,18 @@
                               "field": "",
                               "label": "",
                               "render": "actions",
-                              "actions": "[\n        { \"label\": \"Edit\",   \"icon\": \"pencil\", \"tone\": \"primary\", \"variant\": \"ghost\", \"size\": \"sm\",\n          \"onClick\": \"editUser\",   \"args\": { \"id\": \"{{ row.id }}\" } },\n        { \"label\": \"Delete\", \"icon\": \"trash\",  \"tone\": \"danger\",  \"variant\": \"ghost\", \"size\": \"sm\",\n          \"onClick\": \"deleteUser\", \"args\": { \"id\": \"{{ row.id }}\" },\n          \"visible\": \"{{ me.roles.includes('admin') }}\" }\n      ]"
+                              "actions": [
+                                {
+                                  "label": "Edit",
+                                  "variant": "ghost",
+                                  "size": "sm"
+                                },
+                                {
+                                  "label": "Edit",
+                                  "variant": "ghost",
+                                  "size": "sm"
+                                }
+                              ]
                             }
                           ],
                           "onRowClick": "openService({service:row.repo.name})",
