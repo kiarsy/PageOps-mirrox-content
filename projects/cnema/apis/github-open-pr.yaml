@@ -7,5 +7,5 @@ params:
     in: path
     default: StreamingDomain
   branch:
-    in: query
+    in: path
     default: main
