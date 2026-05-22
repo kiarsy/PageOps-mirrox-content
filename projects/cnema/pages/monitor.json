@@ -351,6 +351,7 @@
         {
           "type": "Dropdown",
           "label": "{{state.environment}}",
+          "tone": "red",
           "items": [
             {
               "label": "Staging",
