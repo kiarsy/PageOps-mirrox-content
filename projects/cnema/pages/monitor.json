@@ -134,14 +134,6 @@
       "title": "{{ 'Cnema monitoring services }}",
       "children": [
         {
-          "type": "Text",
-          "content": "Production",
-          "size": "xl",
-          "muted": false,
-          "weight": "normal",
-          "visible": "{{ (state.environment == 'Production') }}"
-        },
-        {
           "type": "Space",
           "size": "xl",
           "direction": "vertical"
