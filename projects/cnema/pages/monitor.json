@@ -272,7 +272,7 @@
                           "rows": "{{ state.repos }}",
                           "columns": [
                             {
-                              "field": "lastAction.finalStatus",
+                              "field": "{{\"\"}}",
                               "label": "",
                               "render": "status",
                               "tone": "{{ row.lastAction.finalStatus == 'FAILED' ? 'danger' : row.lastAction.finalStatus == 'RUNNING' ? 'warning' : 'success' }}"
