@@ -72,6 +72,14 @@
                       "label": "Release",
                       "tone": "primary",
                       "variant": "outline"
+                    },
+                    {
+                      "type": "Button",
+                      "label": "Repo",
+                      "tone": "primary",
+                      "variant": "outline",
+                      "icon": "brand-github",
+                      "href": "{{state.repo.url}}"
                     }
                   ],
                   "align": "start",
