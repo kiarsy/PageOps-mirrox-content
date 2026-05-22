@@ -1,12 +1,11 @@
 name: github-action-run
 method: POST
+url: https://api.github.com/repos/eleos-cnema/{repo}/actions/workflows/publish.yml/dispatches
 auth: GIT_TOKEN
 params:
-  Repo:
+  repo:
     in: path
     default: StreamingDomain
   ref:
     in: body
     default: staging
-static:
-  ok: true
