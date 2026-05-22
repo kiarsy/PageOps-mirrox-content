@@ -94,7 +94,7 @@
                   "children": [
                     {
                       "type": "Table",
-                      "rows": "{{ state.repo.openPullRequests }}",
+                      "rows": "{{ state.repo.prs }}",
                       "columns": [
                         {
                           "field": "<b>{{row.title}}</b></br><span class='small'> #{{row.id}}   {{row.head}} :: {{row.base}}</span>",
