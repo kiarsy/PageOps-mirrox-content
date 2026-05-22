@@ -53,7 +53,7 @@ script: >-
   function parseAction(actions) {
     var total = actions.total_count;
 
-    actions = (actions && actions.workflow_runs.length > 0) ? actions.workflow_runs.map(action => {
+    var result = (actions && actions.workflow_runs.length > 0) ? actions.workflow_runs.map(action => {
 
       var failureStates = ['startup_failure', 'failure'];
       var runningStates = ['in_progress', 'queued'];
@@ -79,15 +79,14 @@ script: >-
               'COMPLETED'
 
       }
-    }) : actions;
-
+    }) : [];
 
     return {
-      actions: actions,
+      actions: result,
       totalActions: total,
-      runningActions: actions.filter(action => action.finalStatus == 'RUNNING'),
-      failedActions: actions.filter(action => action.finalStatus == 'FAILED'),
-      lastAction: (actions && actions.length > 0) ? actions[0] : {},
+      runningActions: result.filter(action => action.finalStatus == 'RUNNING'),
+      failedActions: result.filter(action => action.finalStatus == 'FAILED'),
+      lastAction: (result && result.length > 0) ? result[0] : {},
       openPRs: 0
     }
   }
