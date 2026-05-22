@@ -79,7 +79,7 @@
                       "tone": "primary",
                       "variant": "outline",
                       "icon": "brand-github",
-                      "href": "{{state.repo.url}}"
+                      "href": "{{ state.repo.repo.url }}"
                     }
                   ],
                   "align": "start",
