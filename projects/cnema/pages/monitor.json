@@ -52,7 +52,7 @@
             {
               "type": "Text",
               "content": "Some text",
-              "tone": "success"
+              "tone": "warning"
             }
           ],
           "actions": []
