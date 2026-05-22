@@ -1,0 +1,11 @@
+name: github-open-pr
+method: GET
+url: https://api.github.com/repos/eleos-cnema/{repo}/pulls?state=open&base={branch}&per_page=100
+auth: GIT_TOKEN
+params:
+  repo:
+    in: path
+    default: StreamingDomain
+  branch:
+    in: query
+    default: main
