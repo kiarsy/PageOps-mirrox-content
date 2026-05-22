@@ -83,7 +83,7 @@
                       "hover": false,
                       "bordered": false,
                       "borderless": false,
-                      "rowHref": "{{ row.html }}",
+                      "rowHref": "{{ row.url }}",
                       "rowOpenInNew": true,
                       "nowrap": true
                     }
