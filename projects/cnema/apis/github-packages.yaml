@@ -5,3 +5,4 @@ auth: GIT_TOKEN
 params:
   PackageType:
     in: path
+    description: nuget-container
