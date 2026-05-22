@@ -322,7 +322,7 @@
                           "rows": "{{ state.packages }}",
                           "columns": [
                             {
-                              "field": "name",
+                              "field": "{{ '<a href=\"' + row.repo.url + '\" target=\"_blank\">' + row.repo.name + '</a>' }}",
                               "label": "Name",
                               "render": "text"
                             },
