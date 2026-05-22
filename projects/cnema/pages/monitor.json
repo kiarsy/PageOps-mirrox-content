@@ -272,7 +272,7 @@
                           "rows": "{{ state.repos }}",
                           "columns": [
                             {
-                              "field": "<a href=\"//\">aa</a>",
+                              "field": "{{ '<a href=\"' + row.repo.url + '\" target=\"_blank\">' + row.repo.name + '</a>' }}",
                               "label": "",
                               "render": "html"
                             },
