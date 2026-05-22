@@ -58,7 +58,7 @@
                   "children": [
                     {
                       "type": "Table",
-                      "rows": "{{ state.repo.actions }}",
+                      "rows": "{{ state.repo.actions.actions }}",
                       "columns": [
                         {
                           "field": "<span class=\"badge bg-{{row.conclusion=='success'?'success':'danger'}}-lt\">{{row.conclusion}}</span> <b>{{row.display_title}}</b></br><span class='small'> <b>{{row.name}}</b> {{row.head_branch}}</span>",
