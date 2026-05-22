@@ -272,7 +272,7 @@
                           "rows": "{{ state.repos }}",
                           "columns": [
                             {
-                              "field": "{{ '<a href=\"' + row.repo.url + '\" target=\"_blank\">' + row.repo.name + '</a>' }}",
+                              "field": "{{ '<a href=\"' + row.repo.url + '\" target=\"_blank\"  rel=\"noopener\">' + row.repo.name + '</a>' }}",
                               "label": "",
                               "render": "html"
                             },
@@ -327,7 +327,7 @@
                           "rows": "{{ state.packages }}",
                           "columns": [
                             {
-                              "field": "{{ '<a href=\"' + row.url + '\" target=\"_blank\">' + row.name + '</a>' }}",
+                              "field": "{{ '<a href=\"' + row.url + '\" target=\"_blank\"  rel=\"noopener\">' + row.name + '</a>' }}",
                               "label": "Name",
                               "render": "html"
                             },
