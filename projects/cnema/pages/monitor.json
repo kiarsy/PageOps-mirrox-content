@@ -24,23 +24,6 @@
           "children": [
             {
               "type": "Col",
-              "lg": 6,
-              "children": [
-                {
-                  "type": "Button",
-                  "label": "Click me",
-                  "tone": "primary"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Row",
-          "deck": true,
-          "children": [
-            {
-              "type": "Col",
               "lg": 12,
               "children": [
                 {
@@ -57,6 +40,23 @@
                     }
                   ],
                   "children": []
+                },
+                {
+                  "type": "Row",
+                  "deck": true,
+                  "children": [
+                    {
+                      "type": "Col",
+                      "lg": 6,
+                      "children": [
+                        {
+                          "type": "Button",
+                          "label": "Click me",
+                          "tone": "primary"
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
