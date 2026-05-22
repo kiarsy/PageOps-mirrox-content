@@ -287,8 +287,8 @@
                               "render": "badge"
                             },
                             {
-                              "field": "{{runningActions}",
-                              "label": "runnign actions",
+                              "field": "{{runningActions.length}",
+                              "label": "running actions",
                               "render": "badge"
                             },
                             {
