@@ -5,7 +5,7 @@ auth: GIT_TOKEN
 params:
   repo:
     in: path
-    default: StreamingDomain
+    default: CNema.NotificationService
   branch:
     in: path
-    default: main
+    default: staging
