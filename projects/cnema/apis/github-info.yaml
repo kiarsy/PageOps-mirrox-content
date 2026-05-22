@@ -89,6 +89,7 @@ script: >-
         runningActions: actions.filter(action => action.finalStatus == 'RUNNING'),
         failedActions: actions.filter(action => action.finalStatus == 'FAILED'),
         lastAction: (actions && actions.length > 0) ? actions[0] : {},
+        openPRs: 0
       };
     })
   );
