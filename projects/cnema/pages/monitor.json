@@ -62,6 +62,12 @@
                       "rows": "{{ state.repo.actions.actions }}",
                       "columns": [
                         {
+                          "field": "{{\"\"}}",
+                          "label": "",
+                          "render": "text",
+                          "tone": "{{ row.actions.lastAction.finalStatus == 'FAILED' ? 'danger' : row.actions.lastAction.finalStatus == 'RUNNING' ? 'warning' : 'success' }}"
+                        },
+                        {
                           "field": "<span class=\"badge bg-{{row.conclusion=='success'?'success':'danger'}}-lt\">{{row.conclusion}}</span> <b>{{row. head_commit}}</b></br><span class='small'> <b>{{row.name}}</b> {{row.head_branch}}</span>",
                           "label": "Name",
                           "render": "html"
@@ -383,7 +389,8 @@
       "children": [
         {
           "type": "Widget",
-          "subpageId": "Service-details"
+          "subpageId": "Service-details",
+          "children": []
         }
       ],
       "tabs": []
