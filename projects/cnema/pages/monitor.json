@@ -275,7 +275,7 @@
                               "field": "lastAction.finalStatus",
                               "label": "",
                               "render": "status",
-                              "tone": "{{lastAction.finalStatus == 'FAILED' ? 'danger' :lastAction.finalStatus === 'RUNNING' ? 'warning' : 'ss' }}"
+                              "tone": "{{ row.lastAction.finalStatus == 'FAILED' ? 'danger' : row.lastAction.finalStatus == 'RUNNING' ? 'warning' : 'success' }}"
                             },
                             {
                               "field": "{{ '<a href=\"' + row.repo.url + '\" target=\"_blank\"  rel=\"noopener\">' + row.repo.name + '</a>' }}",
