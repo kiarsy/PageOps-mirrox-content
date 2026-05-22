@@ -57,7 +57,7 @@
               "children": [
                 {
                   "type": "Stack",
-                  "direction": "vertical",
+                  "direction": "horizontal",
                   "gap": "md",
                   "children": [
                     {
