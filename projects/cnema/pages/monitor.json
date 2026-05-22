@@ -278,9 +278,9 @@
                               "tone": "{{ row.actions.lastAction.finalStatus == 'FAILED' ? 'danger' : row.actions.lastAction.finalStatus == 'RUNNING' ? 'warning' : 'success' }}"
                             },
                             {
-                              "field": "{{ '<a href=\"' + row.repo.url + '\" target=\"_blank\"  rel=\"noopener\">' + row.repo.name + '</a>' }}",
+                              "field": "row.repo.name",
                               "label": "",
-                              "render": "html"
+                              "render": "text"
                             },
                             {
                               "field": "{{ relativeTime(row.repo.updated_at) }}",
