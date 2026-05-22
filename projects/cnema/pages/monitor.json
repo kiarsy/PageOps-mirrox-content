@@ -288,17 +288,17 @@
                               "render": "text"
                             },
                             {
-                              "field": "action.totalActions",
+                              "field": "actions.totalActions",
                               "label": "Actions",
                               "render": "badge"
                             },
                             {
-                              "field": "{{count(row.action.runningActions)}}",
+                              "field": "{{count(row.actions.runningActions)}}",
                               "label": "running actions",
                               "render": "badge"
                             },
                             {
-                              "field": "action.openPRs",
+                              "field": "actions.openPRs",
                               "label": "PRs",
                               "render": "badge"
                             }
