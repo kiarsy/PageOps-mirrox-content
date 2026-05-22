@@ -53,6 +53,7 @@ script: >-
   const repoWithActions = await Promise.all(
     repos.map(async (it) => {
       var actions = await api('github-action-top5', { Repo: it.name, limit: 10 });
+      var total = actions.total_count;
       actions = (actions && actions.workflow_runs.length > 0) ? actions.workflow_runs.map(action => {
 
         var failureStates = ['startup_failure', 'failure'];
@@ -84,6 +85,7 @@ script: >-
       return {
         repo: it,
         actions: actions,
+        totalActions:total,
         runningActions: actions.filter(action => action.finalStatus == 'RUNNING'),
         failedActions: actions.filter(action => action.finalStatus == 'FAILED'),
         lastAction: (actions && actions.length > 0) ? actions[0] : {},
