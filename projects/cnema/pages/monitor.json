@@ -287,7 +287,7 @@
                               "render": "badge"
                             },
                             {
-                              "field": "{{count(runningActions }}",
+                              "field": "{{runningActions}",
                               "label": "runnign actions",
                               "render": "badge"
                             },
