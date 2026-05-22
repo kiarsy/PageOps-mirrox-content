@@ -131,7 +131,7 @@
   "tree": [
     {
       "type": "Page",
-      "title": "Cnema monitoring services",
+      "title": "{{ \"Cnema monitoring services\"+state.environment == 'Production'?\"red\":\"info\" }}",
       "children": [
         {
           "type": "Space",
