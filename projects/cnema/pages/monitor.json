@@ -64,7 +64,7 @@
                         {
                           "field": "{{\"\"}}",
                           "label": "",
-                          "render": "text",
+                          "render": "status",
                           "tone": "{{ row.actions.lastAction.finalStatus == 'FAILED' ? 'danger' : row.actions.lastAction.finalStatus == 'RUNNING' ? 'warning' : 'success' }}"
                         },
                         {
