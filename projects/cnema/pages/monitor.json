@@ -277,7 +277,7 @@
                               "render": "text"
                             },
                             {
-                              "field": "{{default(row.updated_at, 0) }}",
+                              "field": "{{ json(row) }}",
                               "label": "",
                               "render": "text"
                             },
