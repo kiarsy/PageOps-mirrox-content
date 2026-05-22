@@ -1,0 +1,5 @@
+name: github-repos
+method: GET
+url: https://api.github.com/orgs/eleos-cnema/repos?per_page=100&page=1
+headers:
+  Authorization: Bearer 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
