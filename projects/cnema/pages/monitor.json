@@ -366,7 +366,7 @@
               "tone": "orange"
             }
           ],
-          "variant": "{{ state.environment == 'Production' ? '':'solid' }}"
+          "variant": "solid"
         },
         {
           "type": "Button",
