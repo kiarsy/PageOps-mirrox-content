@@ -115,7 +115,7 @@ script: >-
       var stagingBranchActions = await api('github-action-top5', { Repo: it.name, branch: 'staging', limit: 10 });
 
       var openPrMain = await api('github-open-pr', { repo: it.name, branch: 'main', limit: 10 });
-      var openPrStaging = await api('github-action-top5', { repo: it.name, branch: 'staging', limit: 10 });
+      var openPrStaging = await api('github-open-pr', { repo: it.name, branch: 'staging', limit: 10 });
 
       return {
         repo: it,
