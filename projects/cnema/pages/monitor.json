@@ -71,7 +71,7 @@
                       "type": "Button",
                       "label": "Release",
                       "tone": "primary",
-                      "variant": "ghost"
+                      "variant": "outline"
                     }
                   ],
                   "align": "start",
