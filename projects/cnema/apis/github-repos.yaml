@@ -1,4 +1,4 @@
 name: github-repos
 method: GET
-url: https://api.github.com/orgs/eleos-cnema/repos?per_page=100&page=1
+url: https://api.github.com/orgs/eleos-cnema/repos?per_page=100&page=1&sort=pushed
 auth: GIT_TOKEN
