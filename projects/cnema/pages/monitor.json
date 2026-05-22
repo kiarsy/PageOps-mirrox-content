@@ -61,6 +61,11 @@
                   "onClick": "reDeploy()"
                 }
               ]
+            },
+            {
+              "type": "Button",
+              "label": "Click me",
+              "tone": "primary"
             }
           ]
         },
