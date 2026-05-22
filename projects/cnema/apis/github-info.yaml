@@ -10,6 +10,32 @@ script: >-
   limit: 10 });
 
 
+  nuget = (nuget && nuget.length > 0) ? nuget.map(it => {
+
+    return {
+      id: it.id,
+      name: it.name,
+      url: it.html_url,
+      version_count: it.version_count,
+      updated_at: it.updated_at,
+      created_at: it.created_at,
+    }
+  }) : nuget;
+
+
+
+  container = (container && container.length > 0) ? container.map(it => {
+
+    return {
+      id: it.id,
+      name: it.name,
+      url: it.html_url,
+      updated_at: it.updated_at,
+      created_at: it.created_at,
+    }
+  }) : container;
+
+
   repos = (repos && repos.length > 0) ? repos.map(it => {
     return {
       id: it.id,
