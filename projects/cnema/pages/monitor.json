@@ -65,7 +65,7 @@
                           "field": "{{\"\"}}",
                           "label": "",
                           "render": "status",
-                          "tone": "{{ row.actions.lastAction.finalStatus == 'FAILED' ? 'danger' : row.actions.lastAction.finalStatus == 'RUNNING' ? 'warning' : 'success' }}"
+                          "tone": "{{ row.finalStatus == 'FAILED' ? 'danger' : row.finalStatus == 'RUNNING' ? 'warning' : 'success' }}"
                         },
                         {
                           "field": "<span class=\"badge bg-{{row.conclusion=='success'?'success':'danger'}}-lt\">{{row.conclusion}}</span> <b>{{row. head_commit}}</b></br><span class='small'> <b>{{row.name}}</b> {{row.head_branch}}</span>",
