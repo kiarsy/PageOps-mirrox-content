@@ -93,7 +93,7 @@
                           "render": "html"
                         },
                         {
-                          "field": "{{row.run_started_at}}",
+                          "field": "{{row. updated_at}}",
                           "render": "date",
                           "tone": "success",
                           "align": "end"
