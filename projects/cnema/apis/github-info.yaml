@@ -92,15 +92,40 @@ script: >-
   }
 
 
+
+  function parsePRs(prs) {
+
+    var result = (prs && prs.length > 0) ? prs.map(it => {
+
+      return {
+        id: it.id,
+        title: it.title,
+        number: it.number,
+        created_at: it.created_at,
+        updated_at: it.updated_at,
+        head: it.head.ref,
+        url: it.html_url,
+      }
+    }) : [];
+
+    return [...result]
+  }
+
+
   const repoWithActions = await Promise.all(
     repos.map(async (it) => {
       var mainBranchActions = await api('github-action-top5', { Repo: it.name, branch: 'main', limit: 10 });
       var stagingBranchActions = await api('github-action-top5', { Repo: it.name, branch: 'staging', limit: 10 });
 
+      var openPrMain = await api('github-open-pr', { repo: it.name, branch: 'main', limit: 10 });
+      var openPrStaging = await api('github-action-top5', { repo: it.name, branch: 'staging', limit: 10 });
+
       return {
         repo: it,
         mainActions: parseAction(mainBranchActions),
         stagingActions: parseAction(stagingBranchActions),
+        mainPrs: parsePRs(openPrMain),
+        stagingPrs: parsePRs(openPrStaging),
       };
     })
   );
