@@ -277,7 +277,7 @@
                               "render": "text"
                             },
                             {
-                              "field": "{{relativeTime(repo.updated_at)}}",
+                              "field": "{{ relativeTime(default(row.updated_at, 0)) }}",
                               "label": "",
                               "render": "text"
                             },
