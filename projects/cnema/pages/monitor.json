@@ -302,7 +302,7 @@
                               "render": "text"
                             },
                             {
-                              "field": "row.lastAction.finalStatus",
+                              "field": "lastAction.finalStatus",
                               "label": "",
                               "render": "text"
                             }
