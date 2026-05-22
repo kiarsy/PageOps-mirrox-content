@@ -324,7 +324,7 @@
                             {
                               "field": "{{ '<a href=\"' + row.repo.url + '\" target=\"_blank\">' + row.repo.name + '</a>' }}",
                               "label": "Name",
-                              "render": "text"
+                              "render": "html"
                             },
                             {
                               "field": "{{ relativeTime(row.updated_at) }}",
