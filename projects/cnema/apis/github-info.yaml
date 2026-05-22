@@ -4,13 +4,14 @@ script: >-
   var repos = await api('github-repos', { limit: 10 });
 
 
-  var nuget = await api('github-packages', { PackageType: 'nuget', limit: 10 });
+  var nugets = await api('github-packages', { PackageType: 'nuget', limit: 10
+  });
 
-  var container = await api('github-packages', { PackageType: 'container',
+  var containers = await api('github-packages', { PackageType: 'container',
   limit: 10 });
 
 
-  nuget = (nuget && nuget.length > 0) ? nuget.map(it => {
+  nugets = (nugets && nugets.length > 0) ? nugets.map(it => {
 
     return {
       id: it.id,
@@ -20,11 +21,11 @@ script: >-
       updated_at: it.updated_at,
       created_at: it.created_at,
     }
-  }) : nuget;
+  }) : nugets;
 
 
 
-  container = (container && container.length > 0) ? container.map(it => {
+  containers = (containers && containers.length > 0) ? containers.map(it => {
 
     return {
       id: it.id,
@@ -33,7 +34,7 @@ script: >-
       updated_at: it.updated_at,
       created_at: it.created_at,
     }
-  }) : container;
+  }) : containers;
 
 
   repos = (repos && repos.length > 0) ? repos.map(it => {
@@ -81,4 +82,4 @@ script: >-
   );
 
 
-  return { ok: true, repoWithActions, nuget, container };
+  return { ok: true, repositories:repoWithActions, nugets, containers };
