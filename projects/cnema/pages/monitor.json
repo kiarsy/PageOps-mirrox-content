@@ -93,7 +93,7 @@
                           "render": "html"
                         },
                         {
-                          "field": "{{row. updated_at}}",
+                          "field": "{{ relativeTime(row.repo.updated_at) }}",
                           "render": "date",
                           "tone": "success",
                           "align": "end"
