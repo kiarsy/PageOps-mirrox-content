@@ -322,7 +322,8 @@
                               "field": "row.actions.lastAction.finalStatus",
                               "label": "",
                               "render": "status",
-                              "tone": "{{ row.actions.lastAction.finalStatus == 'FAILED' ? 'danger' : row.actions.lastAction.finalStatus == 'RUNNING' ? 'warning' : 'success' }}"
+                              "tone": "{{ row.actions.lastAction.finalStatus == 'FAILED' ? 'danger' : row.actions.lastAction.finalStatus == 'RUNNING' ? 'warning' : 'success' }}",
+                              "width": "20px"
                             },
                             {
                               "field": "{{row.repo.name}}",
