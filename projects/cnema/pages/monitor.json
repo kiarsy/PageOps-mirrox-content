@@ -181,7 +181,16 @@
                       "rowOpenInNew": true
                     }
                   ],
-                  "padded": false
+                  "padded": false,
+                  "actions": [
+                    {
+                      "type": "Button",
+                      "tone": "primary",
+                      "icon": "brand-github",
+                      "openInNew": true,
+                      "href": "{{ (state.repo.repo.url + \"/pulls\") }}"
+                    }
+                  ]
                 }
               ]
             }
