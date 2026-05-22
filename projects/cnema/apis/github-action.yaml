@@ -1,8 +1,0 @@
-name: github-action
-method: GET
-url: https://api.github.com/repos/eleos-cnema/{Repo}/actions/runs?per_page=5&page=1
-auth: GIT_TOKEN
-params:
-  Repo:
-    in: path
-    default: CNema.Shared
