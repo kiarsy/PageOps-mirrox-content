@@ -64,12 +64,14 @@
                       "type": "Button",
                       "label": "Redeploy",
                       "tone": "primary",
-                      "onClick": "reDeploy()"
+                      "onClick": "reDeploy()",
+                      "variant": "outline"
                     },
                     {
                       "type": "Button",
-                      "label": "Click me",
-                      "tone": "primary"
+                      "label": "Release",
+                      "tone": "primary",
+                      "variant": "ghost"
                     }
                   ],
                   "align": "start",
