@@ -9,9 +9,9 @@
   "data": {},
   "on": {
     "switchEnvironment": "set({\n  environment: environment\n});\nreturn loadGithub()",
-    "loadGithub": "set({ loading: true });\n\nvar githubResult = (await api(\"github-info\")).data;\nconsole.log(githubResult)\nvar packages = githubResult.nugets;\n\nvar runningActions = githubResult.repositories.flatMap(it => it.runningActions);\nvar failedActions = githubResult.repositories.flatMap(it => it.failedActions);\nvar failedRepos = githubResult.repositories.filter(it => { return it.failedActions.length > 0 })\n\n\nvar navigation = githubResult.repositories.map(it => {\n  return {\n    \"label\": it.name,\n    \"icon\": \"home\",\n    \"active\": false,\n    \"onClick\": \"openService({service:'\" + it.name + \"'})\"\n  }\n});\n\n\nset({\n  loading: false,\n  navigation: [{\n    \"label\": \"Home\",\n    \"icon\": \"home\",\n    \"active\": true,\n    \"onClick\": \"openService({service:'home'})\"\n\n  }, ...navigation],\n  repos: githubResult.repositories,\n  packages: packages,\n  statics: {\n    runningActions,\n    failedActions,\n    failedRepos,\n    totalRepos: githubResult.repositories.length\n  }\n});\n\nconsole.log('loadGithub:', {\n  loading: false,\n  navigation: [{\n    \"label\": \"Home\",\n    \"icon\": \"home\",\n    \"active\": true,\n    \"onClick\": \"openService({service:'home'})\"\n\n  }, ...navigation],\n  repos: githubResult.repositories,\n  packages: packages,\n  statics: {\n    runningActions,\n    failedActions,\n    failedRepos,\n    totalRepos: githubResult.repositories.length\n  }\n})",
+    "loadGithub": "set({ loading: true });\n    \nvar githubResult = (await api(\"github-info\")).data;\nconsole.log(githubResult)\nvar packages = githubResult.nugets;\n    \nvar runningActions = githubResult.repositories.flatMap(it => it.runningActions);\nvar failedActions = githubResult.repositories.flatMap(it => it.failedActions);\nvar failedRepos = githubResult.repositories.filter(it => { return it.failedActions.length > 0 })\n    \n    \nvar navigation = githubResult.repositories.map(it => {\n  return {\n    \"label\": it.name,\n    \"icon\": \"home\",\n    \"active\": false,\n    \"onClick\": \"openService({service:'\" + it.name + \"'})\"\n  }\n});\n    \n    \nset({\n  loading: false,\n  navigation: [{\n    \"label\": \"Home\",\n    \"icon\": \"home\",\n    \"active\": true,\n    \"onClick\": \"openService({service:'home'})\"\n    \n  }, ...navigation],\n  repos: githubResult.repositories,\n  packages: packages,\n  statics: {\n    runningActions,\n    failedActions,\n    failedRepos,\n    totalRepos: githubResult.repositories.length\n  }\n});\n    \nconsole.log('loadGithub:', {\n  loading: false,\n  navigation: [{\n    \"label\": \"Home\",\n    \"icon\": \"home\",\n    \"active\": true,\n    \"onClick\": \"openService({service:'home'})\"\n    \n  }, ...navigation],\n  repos: githubResult.repositories,\n  packages: packages,\n  statics: {\n    runningActions,\n    failedActions,\n    failedRepos,\n    totalRepos: githubResult.repositories.length\n  }\n})",
     "load": "loadGithub()",
-    "openService": "// write your handler here\nconsole.log(state.repos.find(it => it.name == service))\nvar repo = state.repos.find(it => it.name == service);\n\n\nset({ page: service, repo: repo })",
+    "openService": "// write your handler here\nconsole.log(state.repos.find(it => it.name == service))\nvar repo = state.repos.find(it => it.name == service);\n    \n    \nset({ page: service, repo: repo })",
     "openModal": "set({ modalOpen: true })"
   },
   "subpages": {
@@ -277,12 +277,12 @@
                               "render": "text"
                             },
                             {
-                              "field": "repo.updated_at",
+                              "field": "{{relativeTime(repo.updated_at)}}",
                               "label": "",
                               "render": "text"
                             },
                             {
-                              "field": "{{countWhere(row.lastActions, 'conclusion',  'startup_failure')  + countWhere(row.lastActions, 'conclusion',  'failure')}}",
+                              "field": "totalActions",
                               "label": "Actions",
                               "render": "badge"
                             },
