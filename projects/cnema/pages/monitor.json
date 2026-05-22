@@ -8,13 +8,13 @@
   },
   "data": {},
   "on": {
-    "switchEnvironment": "console.log(\"- SWTICH ENVIRONMENT\");\n          \nawait set({\n  environment: environment\n});\nawait loadGithub()",
-    "reDeploy": "await api(\"github-action-run\", { repo: state.page, ref: state.environment == 'Staging' ? 'staging' : 'main' });\nawait fetchData();",
+    "switchEnvironment": "console.log(\"- SWTICH ENVIRONMENT\");\n\nawait set({\n  environment: environment\n});\nawait loadGithub()",
+    "reDeploy": "set({ loading: true });\nawait api(\"github-action-run\", { repo: state.page, ref: state.environment == 'Staging' ? 'staging' : 'main' });\nawait fetchData();",
     "fetchData": "console.log(\"- FETCH DATA\");\nset({ loading: true });\nvar githubResult = (await api(\"github-info\")).data;\nset({ data: githubResult });\nreturn loadGithub({ data: githubResult })",
-    "loadGithub": "console.log(\"- LOAD GITHUB\");\nset({ loading: true });\nvar githubResult = data && data.ok ? data : state.data;\n        \nvar packages = githubResult.nugets;\n          \nfunction selectAction(repository) {\n  return state.environment == 'Staging' ? repository.stagingActions : repository.mainActions;\n}\n          \nfunction selectPr(repository) {\n  return state.environment == 'Staging' ? repository.stagingPrs : repository.mainPrs;\n}\n          \ngithubResult.repositories = githubResult.repositories.map(it => {\n  return {\n    ...it,\n    actions: selectAction(it),\n    prs: selectPr(it),\n  }\n});\n          \nvar runningActions = githubResult.repositories.flatMap(it => it.actions.runningActions);\nvar failedActions = githubResult.repositories.flatMap(it => it.actions.failedActions);\nvar failedRepos = githubResult.repositories.filter(it => { return it.actions.lastAction?.finalStatus == 'FAILED' })\n          \nvar navigation = githubResult.repositories.map(it => {\n  return {\n    \"label\": it.name,\n    \"icon\": \"home\",\n    \"active\": false,\n    \"onClick\": \"openService({service:'\" + it.name + \"'})\"\n  }\n});\n          \n          \nset({\n  loading: false,\n  navigation: [{\n    \"label\": \"Home\",\n    \"icon\": \"home\",\n    \"active\": true,\n    \"onClick\": \"openService({service:'home'})\"\n          \n  }, ...navigation],\n  repos: githubResult.repositories,\n  packages: packages,\n  statics: {\n    runningActions,\n    failedActions,\n    failedRepos,\n    totalRepos: githubResult.repositories.length\n  }\n});\n          \nawait openService({ service: state.page, data: githubResult.repositories })",
-    "load": "console.log(\"- LOAD\");\n          \nfetchData()",
-    "openService": "console.log(\"- OPEN SERVICE\");\nvar repos = data && data.length > 0 ? data : state.repos;\nvar repo = repos.find(it => it.repo.name == service);\n          \nset({ page: service, repo: repo })",
-    "openModal": "console.log(\"- OPEN MODAL\");\n          \nset({ modalOpen: true })"
+    "loadGithub": "console.log(\"- LOAD GITHUB\");\nset({ loading: true });\nvar githubResult = data && data.ok ? data : state.data;\n\nvar packages = githubResult.nugets;\n\nfunction selectAction(repository) {\n  return state.environment == 'Staging' ? repository.stagingActions : repository.mainActions;\n}\n\nfunction selectPr(repository) {\n  return state.environment == 'Staging' ? repository.stagingPrs : repository.mainPrs;\n}\n\ngithubResult.repositories = githubResult.repositories.map(it => {\n  return {\n    ...it,\n    actions: selectAction(it),\n    prs: selectPr(it),\n  }\n});\n\nvar runningActions = githubResult.repositories.flatMap(it => it.actions.runningActions);\nvar failedActions = githubResult.repositories.flatMap(it => it.actions.failedActions);\nvar failedRepos = githubResult.repositories.filter(it => { return it.actions.lastAction?.finalStatus == 'FAILED' })\n\nvar navigation = githubResult.repositories.map(it => {\n  return {\n    \"label\": it.name,\n    \"icon\": \"home\",\n    \"active\": false,\n    \"onClick\": \"openService({service:'\" + it.name + \"'})\"\n  }\n});\n\n\nset({\n  loading: false,\n  navigation: [{\n    \"label\": \"Home\",\n    \"icon\": \"home\",\n    \"active\": true,\n    \"onClick\": \"openService({service:'home'})\"\n\n  }, ...navigation],\n  repos: githubResult.repositories,\n  packages: packages,\n  statics: {\n    runningActions,\n    failedActions,\n    failedRepos,\n    totalRepos: githubResult.repositories.length\n  }\n});\n\nawait openService({ service: state.page, data: githubResult.repositories })",
+    "load": "console.log(\"- LOAD\");\n\nfetchData()",
+    "openService": "console.log(\"- OPEN SERVICE\");\nvar repos = data && data.length > 0 ? data : state.repos;\nvar repo = repos.find(it => it.repo.name == service);\n\nset({ page: service, repo: repo })",
+    "openModal": "console.log(\"- OPEN MODAL\");\n\nset({ modalOpen: true })"
   },
   "subpages": {
     "Service-details": {
@@ -294,7 +294,7 @@
                   "children": [
                     {
                       "type": "Section",
-                      "title": "Services",
+                      "title": "Repositories",
                       "children": [
                         {
                           "type": "Table",
