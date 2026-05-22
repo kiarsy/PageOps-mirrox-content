@@ -21,6 +21,11 @@
         {
           "type": "Row",
           "deck": true,
+          "children": []
+        },
+        {
+          "type": "Row",
+          "deck": true,
           "children": [
             {
               "type": "Col",
