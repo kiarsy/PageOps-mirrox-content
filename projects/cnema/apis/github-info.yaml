@@ -85,7 +85,7 @@ script: >-
         repo: it,
         actions: actions,
         runningActions: actions.filter(action => action.finalStatus == 'RUNNING'),
-        failureStates: actions.filter(action => action.finalStatus == 'FAILED'),
+        failedActions: actions.filter(action => action.finalStatus == 'FAILED'),
         lastAction: (actions && actions.length > 0) ? actions[0] : {},
       };
     })
