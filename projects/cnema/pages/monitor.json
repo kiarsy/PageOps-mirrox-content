@@ -69,7 +69,7 @@
                           "width": "20px"
                         },
                         {
-                          "field": "<b>{{row.display_title}}</b></br><span class='small'> <b>{{row.name}}</b> {{row.head_branch}}</span>",
+                          "field": "<b>{{row.display_title}}</b></br><span class='small'> <b>{{row.name}}</b> #{{row.run_number}}</span>",
                           "label": "Name",
                           "render": "html"
                         },
