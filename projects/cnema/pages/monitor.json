@@ -365,7 +365,7 @@
               "tone": "danger"
             }
           ],
-          "variant": "outline"
+          "variant": "{{ state.environment == 'Production'?\"solid\":\"outline\" }}"
         },
         {
           "type": "Button",
