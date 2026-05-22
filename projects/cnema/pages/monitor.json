@@ -366,7 +366,7 @@
               "tone": "orange"
             }
           ],
-          "variant": "outline"
+          "variant": "ghost"
         },
         {
           "type": "Button",
