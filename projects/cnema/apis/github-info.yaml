@@ -21,7 +21,7 @@ script: >-
       updated_at: it.updated_at,
       created_at: it.created_at,
     }
-  }) : nugets;
+  }) : [];
 
 
 
@@ -34,7 +34,7 @@ script: >-
       updated_at: it.updated_at,
       created_at: it.created_at,
     }
-  }) : containers;
+  }) : [];
 
 
   repos = (repos && repos.length > 0) ? repos.map(it => {
@@ -47,7 +47,7 @@ script: >-
       pushed_at: it.pushed_at,
       created_at: it.created_at,
     }
-  }) : repos;
+  }) : [];
 
 
   function parseAction(actions) {
@@ -84,12 +84,13 @@ script: >-
     return {
       actions: result,
       totalActions: total,
-      runningActions: result.filter(action => action.finalStatus == 'RUNNING'),
-      failedActions: result.filter(action => action.finalStatus == 'FAILED'),
+      runningActions: result.filter(action => action.finalStatus == 'RUNNING') ?? [],
+      failedActions: result.filter(action => action.finalStatus == 'FAILED') ?? [],
       lastAction: (result && result.length > 0) ? result[0] : {},
       openPRs: 0
     }
   }
+
 
   const repoWithActions = await Promise.all(
     repos.map(async (it) => {
