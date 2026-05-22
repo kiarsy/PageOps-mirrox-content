@@ -243,7 +243,7 @@
                         {
                           "type": "StatCard",
                           "label": "Packages",
-                          "value": "{{ 4 }}",
+                          "value": "{{ state.packages.length }}",
                           "icon": "package",
                           "tone": "primary"
                         }
