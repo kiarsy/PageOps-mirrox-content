@@ -327,7 +327,7 @@
                               "render": "text"
                             },
                             {
-                              "field": "updated_at",
+                              "field": "{{ relativeTime(row.updated_at) }}",
                               "label": "",
                               "render": "date"
                             }
