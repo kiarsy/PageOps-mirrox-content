@@ -351,7 +351,7 @@
         {
           "type": "Dropdown",
           "label": "{{state.environment}}",
-          "tone": "primary",
+          "tone": "info",
           "items": [
             {
               "label": "Staging",
@@ -364,7 +364,7 @@
               "onClick": "switchEnvironment({environment:\"Production\"})"
             }
           ],
-          "variant": "{{ state.environment=='Staging'?\"outline\":'solid' }}"
+          "variant": "{{ state.environment=='Staging'?\"outline\":'-' }}"
         },
         {
           "type": "Button",
