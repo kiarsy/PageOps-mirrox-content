@@ -55,6 +55,8 @@ script: >-
       var actions = await api('github-action-top5', { Repo: it.name, limit: 10 });
       actions = (actions && actions.workflow_runs.length > 0) ? actions.workflow_runs.map(action => {
 
+        var failureStates = ['startup_failure', 'failure'];
+        var runningStates = ['in_progress', 'queued'];
 
         return {
           id: action.id,
@@ -71,15 +73,23 @@ script: >-
           head_commit: action.head_commit?.message,
           head_branch: action.head_branch,
           workflow_id: action.workflow_id,
+          finalStatus:
+            failureStates.includes(action.conclusion) ? 'FAILED' :
+              runningStates.includes(action.status) ? 'RUNNING' :
+                'COMPLETED'
 
         }
       }) : actions;
+
       return {
         repo: it,
         actions: actions,
+        runningActions: actions.filter(action => action.finalStatus == 'RUNNING'),
+        failureStates: actions.filter(action => action.finalStatus == 'FAILED'),
+        lastAction: (actions && actions.length > 0) ? actions[0] : {},
       };
     })
   );
 
 
-  return { ok: true, repositories:repoWithActions, nugets, containers };
+  return { ok: true, repositories: repoWithActions, nugets, containers };
