@@ -292,7 +292,7 @@
                               "render": "badge"
                             },
                             {
-                              "field": "{{openPRs}}",
+                              "field": "openPRs",
                               "label": "PRs",
                               "render": "badge"
                             }
