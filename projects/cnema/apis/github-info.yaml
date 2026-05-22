@@ -94,9 +94,7 @@ script: >-
 
 
   function parsePRs(prs) {
-
     var result = (prs && prs.length > 0) ? prs.map(it => {
-
       return {
         id: it.id,
         title: it.title,
@@ -107,7 +105,6 @@ script: >-
         url: it.html_url,
       }
     }) : [];
-
     return [...result]
   }
 
