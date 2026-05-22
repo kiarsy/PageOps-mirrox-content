@@ -1,16 +1,16 @@
 name: github-info
 kind: script
-script: |
-  // Compose other APIs and return the result.
-  // Available scope: api(name, params), args, cfg, me, console
-  //
-  // Example:
-  //   const users = await api('users/list', { limit: 10 });
-  //   return users.slice(0, 5);
-
-
-  const repos = await api('github-repos', { limit: 10 });
-  const repos = await api('github-packages', { limit: 10 });
+script: >
   const repos = await api('github-repos', { limit: 10 });
 
-  return { ok: true, repos };
+  const nuget = await api('github-packages', {PackageType:'nuget', limit: 10 });
+
+  const container = await api('github-repos', { PackageType:'container',limit:
+  10 });
+
+  var repoWithActions = repos.map(it=> {
+
+
+  });
+
+  return { ok: true,repoWithActions };
