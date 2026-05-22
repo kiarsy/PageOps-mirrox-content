@@ -56,8 +56,9 @@
               "children": [
                 {
                   "type": "Button",
-                  "label": "Re deploy",
-                  "tone": "primary"
+                  "label": "Click me",
+                  "tone": "primary",
+                  "onClick": "reDeploy()"
                 }
               ]
             }
