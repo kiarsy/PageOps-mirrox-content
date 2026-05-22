@@ -350,7 +350,8 @@
                               "render": "badge"
                             }
                           ],
-                          "onRowClick": "openService({service:row.repo.name})"
+                          "onRowClick": "openService({service:row.repo.name})",
+                          "size": "md"
                         }
                       ]
                     }
