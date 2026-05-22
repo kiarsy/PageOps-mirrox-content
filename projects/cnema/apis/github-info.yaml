@@ -93,7 +93,7 @@ script: >-
 
 
 
-  function parsePRs(prs) {
+  function parsePRs(prs,branch) {
     var result = (prs && prs.length > 0) ? prs.map(it => {
       return {
         id: it.id,
@@ -102,6 +102,7 @@ script: >-
         created_at: it.created_at,
         updated_at: it.updated_at,
         head: it.head.ref,
+        base: branch,
         url: it.html_url,
       }
     }) : [];
@@ -121,8 +122,8 @@ script: >-
         repo: it,
         mainActions: parseAction(mainBranchActions),
         stagingActions: parseAction(stagingBranchActions),
-        mainPrs: parsePRs(openPrMain),
-        stagingPrs: parsePRs(openPrStaging),
+        mainPrs: parsePRs(openPrMain,'main'),
+        stagingPrs: parsePRs(openPrStaging,'staging'),
       };
     })
   );
