@@ -364,7 +364,8 @@
               "onClick": "switchEnvironment({environment:\"Production\"})",
               "tone": "danger"
             }
-          ]
+          ],
+          "variant": "outline"
         },
         {
           "type": "Button",
