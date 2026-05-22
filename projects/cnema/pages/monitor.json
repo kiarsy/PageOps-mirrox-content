@@ -360,7 +360,37 @@
                 },
                 {
                   "type": "Col",
-                  "lg": 6,
+                  "lg": 3,
+                  "children": [
+                    {
+                      "type": "Section",
+                      "title": "Packages",
+                      "children": [
+                        {
+                          "type": "Table",
+                          "rows": "{{ state.packages }}",
+                          "columns": [
+                            {
+                              "field": "{{ '<a href=\"' + row.url + '\" target=\"_blank\"  rel=\"noopener\">' + row.name + '</a>' }}",
+                              "label": "Name",
+                              "render": "html"
+                            },
+                            {
+                              "field": "{{ relativeTime(row.updated_at) }}",
+                              "label": "",
+                              "render": "date"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "md": 12,
+                  "sm": 12
+                },
+                {
+                  "type": "Col",
+                  "lg": 3,
                   "children": [
                     {
                       "type": "Section",
