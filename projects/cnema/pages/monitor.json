@@ -272,6 +272,12 @@
                           "rows": "{{ state.repos }}",
                           "columns": [
                             {
+                              "field": "lastAction.finalStatus",
+                              "label": "",
+                              "render": "status",
+                              "tone": "{{ row.lastAction.finalStatus === 'FAILED' ? 'danger' : row.lastAction.finalStatus === 'RUNNING' ? 'warning' : '' }}"
+                            },
+                            {
                               "field": "{{ '<a href=\"' + row.repo.url + '\" target=\"_blank\"  rel=\"noopener\">' + row.repo.name + '</a>' }}",
                               "label": "",
                               "render": "html"
@@ -300,12 +306,6 @@
                               "field": "repo.updated_at",
                               "label": "",
                               "render": "text"
-                            },
-                            {
-                              "field": "lastAction.finalStatus",
-                              "label": "",
-                              "render": "status",
-                              "tone": "{{ row.lastAction.finalStatus === 'FAILED' ? 'danger' : row.lastAction.finalStatus === 'RUNNING' ? 'warning' : '' }}"
                             }
                           ]
                         }
