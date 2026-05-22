@@ -300,6 +300,11 @@
                               "field": "repo.updated_at",
                               "label": "",
                               "render": "text"
+                            },
+                            {
+                              "field": "row.lastAction.finalStatus",
+                              "label": "",
+                              "render": "text"
                             }
                           ]
                         }
