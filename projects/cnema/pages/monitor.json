@@ -43,16 +43,6 @@
                   "children": []
                 }
               ]
-            },
-            {
-              "type": "Button",
-              "label": "Click me",
-              "tone": "primary"
-            },
-            {
-              "type": "Text",
-              "content": "Some text",
-              "tone": "warning"
             }
           ],
           "actions": []
@@ -66,17 +56,24 @@
               "lg": 6,
               "children": [
                 {
-                  "type": "Button",
-                  "label": "Redeploy",
-                  "tone": "primary",
-                  "onClick": "reDeploy()"
+                  "type": "Stack",
+                  "direction": "vertical",
+                  "gap": "md",
+                  "children": [
+                    {
+                      "type": "Button",
+                      "label": "Redeploy",
+                      "tone": "primary",
+                      "onClick": "reDeploy()"
+                    },
+                    {
+                      "type": "Button",
+                      "label": "Click me",
+                      "tone": "primary"
+                    }
+                  ]
                 }
               ]
-            },
-            {
-              "type": "Button",
-              "label": "Click me",
-              "tone": "primary"
             }
           ]
         },
