@@ -295,6 +295,11 @@
                               "field": "openPRs",
                               "label": "PRs",
                               "render": "badge"
+                            },
+                            {
+                              "field": "repo.updated_at",
+                              "label": "",
+                              "render": "text"
                             }
                           ]
                         }
