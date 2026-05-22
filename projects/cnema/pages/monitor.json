@@ -303,7 +303,7 @@
                               "render": "badge"
                             }
                           ],
-                          "onRowClick": "openService({service:\"Production\"})"
+                          "onRowClick": "openService({service:row.repo.name})"
                         }
                       ]
                     }
