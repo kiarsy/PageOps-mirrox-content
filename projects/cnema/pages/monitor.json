@@ -21,7 +21,19 @@
         {
           "type": "Row",
           "deck": true,
-          "children": []
+          "children": [
+            {
+              "type": "Col",
+              "lg": 6,
+              "children": [
+                {
+                  "type": "Button",
+                  "label": "Click me",
+                  "tone": "primary"
+                }
+              ]
+            }
+          ]
         },
         {
           "type": "Row",
