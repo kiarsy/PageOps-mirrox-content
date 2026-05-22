@@ -81,7 +81,7 @@
                         }
                       ],
                       "striped": false,
-                      "hover": false,
+                      "hover": true,
                       "bordered": false,
                       "borderless": false,
                       "rowHref": "{{ row.url }}",
@@ -117,7 +117,7 @@
                         }
                       ],
                       "striped": false,
-                      "hover": false,
+                      "hover": true,
                       "bordered": false,
                       "borderless": false,
                       "nowrap": true,
