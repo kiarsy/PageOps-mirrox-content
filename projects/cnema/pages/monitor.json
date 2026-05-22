@@ -364,7 +364,7 @@
               "onClick": "switchEnvironment({environment:\"Production\"})"
             }
           ],
-          "variant": "{{ state.environment=='Staging'?\"outline\":'-' }}"
+          "variant": "{{ state.environment == 'Production' ? '':'solid' }}"
         },
         {
           "type": "Button",
