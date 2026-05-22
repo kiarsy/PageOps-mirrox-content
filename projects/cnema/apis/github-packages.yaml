@@ -2,3 +2,6 @@ name: github-packages
 method: GET
 url: https://api.github.com/orgs/eleos-cnema/packages?package_type={type}&per_page=100&page=1
 auth: GIT_TOKEN
+params:
+  PackageType:
+    in: path
