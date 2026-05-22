@@ -126,7 +126,8 @@
                       "rowHref": "{{ row.html_url }}",
                       "rowOpenInNew": true
                     }
-                  ]
+                  ],
+                  "padded": false
                 }
               ]
             }
