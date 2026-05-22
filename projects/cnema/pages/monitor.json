@@ -304,7 +304,8 @@
                             {
                               "field": "lastAction.finalStatus",
                               "label": "",
-                              "render": "text"
+                              "render": "status",
+                              "tone": "{{ row.lastAction.finalStatus === 'FAILED' ? 'danger' : '' }}"
                             }
                           ]
                         }
