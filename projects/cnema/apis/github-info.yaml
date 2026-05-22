@@ -80,7 +80,7 @@ script: >-
 
       }
     }) : [];
-    result = result.sort(a,b=> a.id - b.id);
+    result = result.sort((a,b)=> a.id - b.id);
     return {
       actions: result,
       totalActions: total,
