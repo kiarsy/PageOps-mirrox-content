@@ -50,46 +50,57 @@ script: >-
   }) : repos;
 
 
+  function parseAction(actions) {
+    var total = actions.total_count;
+
+    actions = (actions && actions.workflow_runs.length > 0) ? actions.workflow_runs.map(action => {
+
+      var failureStates = ['startup_failure', 'failure'];
+      var runningStates = ['in_progress', 'queued'];
+
+      return {
+        id: action.id,
+        name: action.name,
+        head_branch: action.head_branch,
+        display_title: action.display_title,
+        run_number: action.run_number,
+        status: action.status,
+        url: action.html_url,
+        conclusion: action.conclusion,
+        created_at: action.created_at,
+        updated_at: action.updated_at,
+        run_attempt: action.run_attempt,
+        head_commit: action.head_commit?.message,
+        head_branch: action.head_branch,
+        workflow_id: action.workflow_id,
+        finalStatus:
+          failureStates.includes(action.conclusion) ? 'FAILED' :
+            runningStates.includes(action.status) ? 'RUNNING' :
+              'COMPLETED'
+
+      }
+    }) : actions;
+
+
+    return {
+      actions: actions,
+      totalActions: total,
+      runningActions: actions.filter(action => action.finalStatus == 'RUNNING'),
+      failedActions: actions.filter(action => action.finalStatus == 'FAILED'),
+      lastAction: (actions && actions.length > 0) ? actions[0] : {},
+      openPRs: 0
+    }
+  }
+
   const repoWithActions = await Promise.all(
     repos.map(async (it) => {
-      var actions = await api('github-action-top5', { Repo: it.name, limit: 10 });
-      var total = actions.total_count;
-      actions = (actions && actions.workflow_runs.length > 0) ? actions.workflow_runs.map(action => {
-
-        var failureStates = ['startup_failure', 'failure'];
-        var runningStates = ['in_progress', 'queued'];
-
-        return {
-          id: action.id,
-          name: action.name,
-          head_branch: action.head_branch,
-          display_title: action.display_title,
-          run_number: action.run_number,
-          status: action.status,
-          url: action.html_url,
-          conclusion: action.conclusion,
-          created_at: action.created_at,
-          updated_at: action.updated_at,
-          run_attempt: action.run_attempt,
-          head_commit: action.head_commit?.message,
-          head_branch: action.head_branch,
-          workflow_id: action.workflow_id,
-          finalStatus:
-            failureStates.includes(action.conclusion) ? 'FAILED' :
-              runningStates.includes(action.status) ? 'RUNNING' :
-                'COMPLETED'
-
-        }
-      }) : actions;
+      var mainBranchActions = await api('github-action-top5', { Repo: it.name, branch: 'main', limit: 10 });
+      var stagingBranchActions = await api('github-action-top5', { Repo: it.name, branch: 'staging', limit: 10 });
 
       return {
         repo: it,
-        actions: actions,
-        totalActions:total,
-        runningActions: actions.filter(action => action.finalStatus == 'RUNNING'),
-        failedActions: actions.filter(action => action.finalStatus == 'FAILED'),
-        lastAction: (actions && actions.length > 0) ? actions[0] : {},
-        openPRs: 0
+        stagingActions: parseAction(stagingBranchActions),
+        mainActions: parseAction(mainBranchActions),
       };
     })
   );
