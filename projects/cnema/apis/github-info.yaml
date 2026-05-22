@@ -1,16 +1,58 @@
 name: github-info
 kind: script
-script: >
-  const repos = await api('github-repos', { limit: 10 });
-
-  const nuget = await api('github-packages', {PackageType:'nuget', limit: 10 });
-
-  const container = await api('github-repos', { PackageType:'container',limit:
-  10 });
-
-  var repoWithActions = repos.map(it=> {
+script: >-
+  var repos = await api('github-repos', { limit: 10 });
 
 
-  });
+  var nuget = await api('github-packages', { PackageType: 'nuget', limit: 10 });
 
-  return { ok: true,repoWithActions };
+  var container = await api('github-packages', { PackageType: 'container',
+  limit: 10 });
+
+
+  repos = (repos && repos.length > 0) ? repos.map(it => {
+    return {
+      id: it.id,
+      name: it.name,
+      url: it.html_url,
+      created_at: it.created_at,
+      updated_at: it.updated_at,
+      pushed_at: it.pushed_at,
+      created_at: it.created_at,
+    }
+  }) : repos;
+
+
+  const repoWithActions = await Promise.all(
+    repos.map(async (it) => {
+      var actions = await api('github-action-top5', { Repo: it.name, limit: 10 });
+      actions = (actions && actions.workflow_runs.length > 0) ? actions.workflow_runs.map(action => {
+
+
+        return {
+          id: action.id,
+          name: action.name,
+          head_branch: action.head_branch,
+          display_title: action.display_title,
+          run_number: action.run_number,
+          status: action.status,
+          url: action.html_url,
+          conclusion: action.conclusion,
+          created_at: action.created_at,
+          updated_at: action.updated_at,
+          run_attempt: action.run_attempt,
+          head_commit: action.head_commit?.message,
+          head_branch: action.head_branch,
+          workflow_id: action.workflow_id,
+
+        }
+      }) : actions;
+      return {
+        repo: it,
+        actions: actions,
+      };
+    })
+  );
+
+
+  return { ok: true, repoWithActions, nuget, container };
