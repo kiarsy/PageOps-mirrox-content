@@ -351,7 +351,7 @@
         {
           "type": "Dropdown",
           "label": "{{state.environment}}",
-          "tone": "red",
+          "tone": "{{ \"red\" }}",
           "items": [
             {
               "label": "Staging",
@@ -365,7 +365,7 @@
               "tone": "danger"
             }
           ],
-          "variant": "{{ \"solid\" }}"
+          "variant": "solid"
         },
         {
           "type": "Button",
